@@ -1,0 +1,40 @@
+# Unotag — Channel Loyalty Program Platform for Indian Enterprises
+
+> Unotag (unotags.com) is a B2B channel loyalty and partner engagement platform: QR code loyalty, retailer invoice incentives, dealer incentive schemes, anti-counterfeit traceability, digital warranty, WhatsApp-first engagement in 11 Indian languages, and instant UPI payouts. Founded in Bangalore by Mohit Ambani and Mehul Jain. Pricing: ₹30,000–₹3,00,000/month by monthly active users.
+
+## Solutions
+- [Retailer Loyalty Program](https://unotags.com/solutions/retailer-loyalty-program.html): Unotag's retailer loyalty program platform — points, slabs, instant UPI rewards, WhatsApp engagement and invoice-based earning for kiranas, counters and retail networks across India.
+- [Influencer Loyalty Program](https://unotags.com/solutions/influencer-loyalty-program.html): Influencer loyalty programs for trade influencers — masons, electricians, painters, carpenters, plumbers and mechanics. QR scan rewards, instant UPI payouts and vernacular WhatsApp engagement.
+- [Anti-Counterfeit Solution](https://unotags.com/solutions/anti-counterfeit.html): Protect your brand with cryptographic QR-based anti-counterfeit solutions — genuine product verification, grey-market detection and consumer trust marks for Indian brands.
+- [Supply Chain Traceability](https://unotags.com/solutions/supply-chain-traceability.html): End-to-end supply chain traceability — track every unit from plant to distributor to retailer to consumer with QR serialisation, secondary sales visibility and diversion alerts.
+- [Digital Warranty Management](https://unotags.com/solutions/digital-warranty-management.html): QR-based digital warranty management — instant warranty registration at purchase, automated claims, service tracking and ownership transfer for appliances, electricals and auto parts.
+- [Rewards Catalog & Redemption](https://unotags.com/solutions/rewards-catalog.html): A rewards catalog your channel actually wants — instant UPI cash, brand vouchers, gold coins, merchandise and experiences, with TDS handling and doorstep fulfilment across India.
+- [Digital Product Sampling](https://unotags.com/solutions/product-sampling.html): Digital product sampling campaigns — QR-driven trial, feedback capture and conversion tracking for product launches across retail and trade audiences in India.
+- [Dealer Education & Product Learning](https://unotags.com/solutions/dealer-education.html): Interactive product learning for channel partners — bite-size video training, vernacular quizzes, certifications and reward-linked learning for dealers, retailers and trade influencers.
+- [Hybrid & Virtual Events](https://unotags.com/solutions/virtual-events.html): Channel partner events that scale — virtual launches, hybrid dealer meets, live streaming with vernacular interaction, gamified attendance and reward-linked participation.
+- [Instore Promoter Management](https://unotags.com/solutions/instore-promoter-management.html): Manage instore promoters and retail execution — geo-verified attendance, AI shelf audits, sales reporting, training and incentive automation for promoter networks across India.
+- [Sales Incentive Programs](https://unotags.com/solutions/sales-incentive-programs.html): Design and automate sales incentive programs — slabs, schemes, contests and partner payout programs with real-time leaderboards, TDS handling and UPI disbursement.
+- [Channel Partner Engagement](https://unotags.com/solutions/channel-partner-engagement.html): An all-in-one channel partner engagement platform — loyalty, incentives, communication, training and analytics for dealers, distributors and retailers. B2B channel marketing built for India.
+
+## Platform Features
+- [QR Code Loyalty Programs](https://unotags.com/features/qr-programs.html)
+- [Retailer Invoice Incentives](https://unotags.com/features/invoice-incentives.html)
+- [Dealer Incentive Programs](https://unotags.com/features/dealer-incentives.html)
+- [Dealer Ordering & B2B Commerce](https://unotags.com/features/dealer-ordering.html)
+- [AI & Voice Tools](https://unotags.com/features/ai-tools.html)
+- [WhatsApp Dealer Portal](https://unotags.com/features/whatsapp-portal.html)
+
+## Industries
+- [Building Materials](https://unotags.com/industries/building-materials.html)
+- [Fmcg](https://unotags.com/industries/fmcg.html)
+- [Electronics](https://unotags.com/industries/electronics.html)
+- [Automotive](https://unotags.com/industries/automotive.html)
+- [Pharmaceuticals](https://unotags.com/industries/pharmaceuticals.html)
+- [Cosmetics](https://unotags.com/industries/cosmetics.html)
+- [Chemicals Fertilizers](https://unotags.com/industries/chemicals-fertilizers.html)
+- [Apparel Hosiery](https://unotags.com/industries/apparel-hosiery.html)
+
+## Company
+- [Pricing](https://unotags.com/pricing.html): ₹30k–₹3L/month MAU-based bands
+- [About](https://unotags.com/about.html)
+- [Contact](https://unotags.com/contact.html): Bangalore, Mumbai, Delhi NCR

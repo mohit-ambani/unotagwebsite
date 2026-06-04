@@ -10,6 +10,7 @@
   <url><loc>https://unotags.com/features/invoice-incentives.html</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://unotags.com/features/qr-programs.html</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://unotags.com/features/whatsapp-portal.html</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://unotags.com/industries/apparel-hosiery.html</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://unotags.com/industries/automotive.html</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://unotags.com/industries/automotive/batteries.html</loc><changefreq>weekly</changefreq><priority>0.6</priority></url>
   <url><loc>https://unotags.com/industries/automotive/bearings.html</loc><changefreq>weekly</changefreq><priority>0.6</priority></url>
@@ -30,6 +31,8 @@
   <url><loc>https://unotags.com/industries/building-materials/roofing.html</loc><changefreq>weekly</changefreq><priority>0.6</priority></url>
   <url><loc>https://unotags.com/industries/building-materials/sanitaryware.html</loc><changefreq>weekly</changefreq><priority>0.6</priority></url>
   <url><loc>https://unotags.com/industries/building-materials/tiles.html</loc><changefreq>weekly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://unotags.com/industries/chemicals-fertilizers.html</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://unotags.com/industries/cosmetics.html</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://unotags.com/industries/electronics.html</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://unotags.com/industries/electronics/components.html</loc><changefreq>weekly</changefreq><priority>0.6</priority></url>
   <url><loc>https://unotags.com/industries/electronics/consumer-electronics.html</loc><changefreq>weekly</changefreq><priority>0.6</priority></url>
@@ -50,8 +53,21 @@
   <url><loc>https://unotags.com/industries/fmcg/personal-care.html</loc><changefreq>weekly</changefreq><priority>0.6</priority></url>
   <url><loc>https://unotags.com/industries/fmcg/staples.html</loc><changefreq>weekly</changefreq><priority>0.6</priority></url>
   <url><loc>https://unotags.com/industries/fmcg/tobacco.html</loc><changefreq>weekly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://unotags.com/industries/pharmaceuticals.html</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://unotags.com/pricing.html</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://unotags.com/privacy.html</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://unotags.com/security.html</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://unotags.com/solutions/anti-counterfeit.html</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://unotags.com/solutions/channel-partner-engagement.html</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://unotags.com/solutions/dealer-education.html</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://unotags.com/solutions/digital-warranty-management.html</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://unotags.com/solutions/influencer-loyalty-program.html</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://unotags.com/solutions/instore-promoter-management.html</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://unotags.com/solutions/product-sampling.html</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://unotags.com/solutions/retailer-loyalty-program.html</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://unotags.com/solutions/rewards-catalog.html</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://unotags.com/solutions/sales-incentive-programs.html</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://unotags.com/solutions/supply-chain-traceability.html</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://unotags.com/solutions/virtual-events.html</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://unotags.com/terms.html</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
 </urlset>
