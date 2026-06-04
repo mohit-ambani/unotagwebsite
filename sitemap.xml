@@ -2,6 +2,20 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://unotags.com/</loc><changefreq>weekly</changefreq><priority>1.0</priority></url>
   <url><loc>https://unotags.com/about.html</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://unotags.com/blog/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://unotags.com/blog/channel-loyalty-vs-retailer-loyalty.html</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://unotags.com/blog/consumer-loyalty-and-warranty-programs.html</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://unotags.com/blog/dealer-loyalty-program-guide.html</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://unotags.com/blog/distributor-incentive-programs.html</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://unotags.com/blog/electrician-loyalty-programs.html</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://unotags.com/blog/festive-trade-schemes-india.html</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://unotags.com/blog/mason-loyalty-programs.html</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://unotags.com/blog/mechanic-loyalty-programs.html</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://unotags.com/blog/painter-loyalty-programs.html</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://unotags.com/blog/plumber-carpenter-loyalty-programs.html</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://unotags.com/blog/qr-code-loyalty-programs-explained.html</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://unotags.com/blog/retailer-loyalty-program-complete-guide.html</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://unotags.com/blog/sales-incentive-scheme-design.html</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://unotags.com/careers.html</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://unotags.com/contact.html</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://unotags.com/features/ai-tools.html</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
@@ -70,4 +84,5 @@
   <url><loc>https://unotags.com/solutions/supply-chain-traceability.html</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://unotags.com/solutions/virtual-events.html</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://unotags.com/terms.html</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://unotags.com/tools/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
 </urlset>
