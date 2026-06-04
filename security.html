@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"/><meta name="viewport" content="width=device-width,initial-scale=1"/>
+<title>Security &amp; Compliance — Unotag</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;600&display=swap" rel="stylesheet"/>
+<link rel="stylesheet" href="assets/styles.css"/><link rel="stylesheet" href="assets/pages.css"/>
+<style>
+.legal-body{max-width:780px;margin:0 auto}
+.legal-body h2{font-size:24px;margin-top:48px;color:var(--ink)}
+.legal-body p,.legal-body li{font-size:15px;color:var(--text-2);line-height:1.7;margin-top:12px}
+.legal-body ul{padding-left:24px}
+.legal-body a{color:var(--accent);font-weight:500}
+.legal-meta{font-size:13px;color:var(--text-3);margin-top:8px}
+</style>
+</head><body data-screen-label="Security">
+<nav class="nav"><div class="nav-inner">
+<a class="nav-logo" href="index.html"><span class="nav-logo-mark"></span><span>unotag</span></a>
+<div class="nav-links">
+<a href="features/qr-programs.html">Platform</a><a href="pricing.html">Pricing</a><a href="about.html">About</a><a href="careers.html">Careers</a>
+<a class="btn btn-primary" style="padding:10px 18px;font-size:14px" href="contact.html">Talk to Sales</a>
+</div></div></nav>
+
+<section class="page-hero"><div class="container">
+<div class="breadcrumb reveal"><a href="index.html">Home</a><span class="breadcrumb-sep">/</span><span>Security</span></div>
+<div class="reveal" style="max-width:780px"><span class="eyebrow"><span class="eyebrow-dot"></span> Trust</span><h1 class="mt-16">Security &amp; Compliance</h1>
+<p class="legal-meta mt-16">Last updated: 1 January 2026</p></div>
+</div></section>
+
+<section class="section"><div class="container"><div class="legal-body reveal">
+<p>Security is foundational at Unotag. Our customers process payouts of ₹100+ Cr per month through our platform. We engineer, audit and operate the service to enterprise-grade standards.</p>
+<h2>1. Compliance &amp; certifications</h2>
+<ul>
+<li>SOC 2 Type II — attested annually by an independent third-party CPA firm</li>
+<li>ISO/IEC 27001:2022 — Information Security Management System</li>
+<li>ISO/IEC 27701:2019 — Privacy Information Management</li>
+<li>DPDP Act 2023 (India) — fully compliant; data hosted in India</li>
+<li>RBI guidelines for outbound payments — followed via licensed PA/PG partners</li>
+</ul>
+<h2>2. Infrastructure</h2>
+<p>The Unotag platform runs on AWS Mumbai (ap-south-1) with active-active multi-AZ deployment. Production environments are isolated from staging and development; access is gated through least-privilege IAM, hardware MFA and audited bastion hosts.</p>
+<h2>3. Data protection</h2>
+<p>All data is encrypted in transit (TLS 1.3) and at rest (AES-256). Sensitive fields (PAN, bank, Aadhaar last-4) are encrypted at the application layer with AWS KMS-managed keys. Backups are encrypted, geo-redundant and tested quarterly.</p>
+<h2>4. Application security</h2>
+<p>SAST and DAST scans run on every release. Quarterly third-party penetration tests cover web, mobile and API surfaces. Bug-bounty program live since 2023 — disclosure to <a href="mailto:security@unotag.com">security@unotag.com</a>.</p>
+<h2>5. Operational security</h2>
+<p>24×7 SOC monitoring, AWS GuardDuty, anomaly detection on payout rails, role-based access control, and quarterly access reviews. All employees undergo background verification and annual security training.</p>
+<h2>6. Business continuity</h2>
+<p>RPO 15 min · RTO 1 hour. Tabletop disaster-recovery exercises run quarterly. Multi-region failover capability for the payout rail is hot-standby in AWS Hyderabad (ap-south-2).</p>
+<h2>7. Incident response</h2>
+<p>Security incidents are triaged within 1 hour and customers materially impacted are notified within 24 hours per their MSA. For verified vulnerabilities or active incidents, write to <a href="mailto:security@unotag.com">security@unotag.com</a>.</p>
+</div></div></section>
+
+<footer class="footer"><div class="container">
+<div class="footer-grid">
+<div><div class="nav-logo" style="font-size:22px"><span class="nav-logo-mark"></span><span>unotag</span></div><p style="font-size:14px;margin-top:16px;max-width:280px;color:#94A3B8">Channel loyalty, incentives and AI transformation — built for Indian enterprises.</p></div>
+<div><h5>Industries</h5><ul><li><a href="industries/building-materials.html">Building Materials</a></li><li><a href="industries/fmcg.html">FMCG</a></li><li><a href="industries/electronics.html">Electronics</a></li><li><a href="industries/automotive.html">Automotive Parts</a></li></ul></div>
+<div><h5>Platform</h5><ul><li><a href="features/qr-programs.html">QR Programs</a></li><li><a href="features/invoice-incentives.html">Invoice</a></li><li><a href="features/dealer-incentives.html">Dealer Incentives</a></li><li><a href="features/dealer-ordering.html">Ordering</a></li><li><a href="features/ai-tools.html">AI &amp; Voice</a></li></ul></div>
+<div><h5>Company</h5><ul><li><a href="about.html">About</a></li><li><a href="pricing.html">Pricing</a></li><li><a href="careers.html">Careers</a></li><li><a href="contact.html">Contact</a></li></ul></div>
+<div><h5>Legal</h5><ul><li><a href="privacy.html">Privacy</a></li><li><a href="terms.html">Terms</a></li><li><a href="security.html">Security</a></li></ul></div>
+</div>
+<div class="footer-bottom"><span>© 2026 Unotag Technologies Pvt Ltd</span><span>hello@unotag.com</span></div>
+</div></footer>
+<script src="assets/site.js"></script>
+</body></html>

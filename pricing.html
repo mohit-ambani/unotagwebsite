@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"/><meta name="viewport" content="width=device-width,initial-scale=1"/>
+<title>Pricing — Unotag</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;600&display=swap" rel="stylesheet"/>
+<link rel="stylesheet" href="assets/styles.css"/><link rel="stylesheet" href="assets/pages.css"/>
+<style>
+.users-band{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:32px}
+@media (max-width:900px){.users-band{grid-template-columns:1fr 1fr}}
+.users-cell{padding:24px;border:1px solid var(--line);border-radius:14px;background:#fff;box-shadow:var(--shadow-card);transition:.2s}
+.users-cell:hover{border-color:var(--line-2);transform:translateY(-2px);box-shadow:var(--shadow-card-hover)}
+.users-band-num{font-size:22px;font-weight:800;letter-spacing:-0.02em;color:var(--ink)}
+.users-band-detail{font-size:24px;font-weight:800;color:var(--ink);letter-spacing:-0.02em;margin-top:14px;padding-top:14px;border-top:1px solid var(--line)}
+.users-band-suffix{font-size:13px;color:var(--text-3);font-weight:600;margin-left:4px}
+.users-band-per{font-size:13px;color:var(--text-3);margin-top:6px}
+.tier-slider{margin-top:48px;padding:36px;border:1px solid var(--line);border-radius:20px;background:#fff;box-shadow:var(--shadow-card)}
+.slider-track{position:relative;height:8px;border-radius:999px;background:var(--bg-3);margin:32px 0 8px}
+.slider-fill{position:absolute;left:0;height:100%;border-radius:999px;background:var(--grad-1);transition:width .15s}
+.slider-thumb{position:absolute;top:50%;transform:translate(-50%,-50%);width:24px;height:24px;border-radius:50%;background:#fff;border:3px solid var(--accent-2);cursor:pointer;box-shadow:0 4px 10px rgba(0,0,0,0.15);transition:left .15s}
+.tier-readout{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:32px}
+.tier-cell{padding:18px;border:1px solid var(--line);border-radius:12px;background:var(--bg-2)}
+.tier-cell .label{font-size:11px;text-transform:uppercase;letter-spacing:0.1em;color:var(--text-3);font-weight:600}
+.tier-cell .val{font-size:24px;font-weight:800;letter-spacing:-0.02em;margin-top:6px;color:var(--ink)}
+.faq{display:flex;flex-direction:column;gap:10px;max-width:840px;margin:32px auto 0}
+.faq-item{border:1px solid var(--line);border-radius:12px;overflow:hidden;background:#fff;box-shadow:var(--shadow-card)}
+.faq-q{display:flex;justify-content:space-between;padding:20px 24px;font-weight:600;font-size:16px;color:var(--ink)}
+.faq-a{padding:0 24px 22px;color:var(--text-2);font-size:15px;line-height:1.6}
+.addon-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:32px}
+@media (max-width:900px){.addon-grid{grid-template-columns:1fr}}
+.addon-card{padding:22px;border:1px solid var(--line);border-radius:14px;background:#fff;box-shadow:var(--shadow-card)}
+.addon-name{font-weight:700;color:var(--ink);font-size:15px}
+.addon-price{font-size:18px;font-weight:800;letter-spacing:-0.02em;color:var(--accent);margin-top:8px}
+.addon-desc{font-size:13px;color:var(--text-3);margin-top:8px;line-height:1.5}
+</style>
+</head><body data-screen-label="Pricing">
+<nav class="nav"><div class="nav-inner">
+<a class="nav-logo" href="index.html"><span class="nav-logo-mark"></span><span>unotag</span></a>
+<div class="nav-links">
+<div class="nav-dropdown"><span class="nav-dropdown-trigger">Industries <svg width="10" height="10" viewBox="0 0 12 12" fill="none"><path d="M3 4.5L6 7.5L9 4.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></span>
+<div class="nav-dropdown-menu">
+<a class="nav-dd-item" href="industries/building-materials.html"><div class="nav-dd-icon"></div><div><div class="nav-dd-title">Building Materials</div><div class="nav-dd-sub">Paints, cement, tiles, plywood</div></div></a>
+<a class="nav-dd-item" href="industries/fmcg.html"><div class="nav-dd-icon"></div><div><div class="nav-dd-title">FMCG</div><div class="nav-dd-sub">Food, personal care, household</div></div></a>
+<a class="nav-dd-item" href="industries/electronics.html"><div class="nav-dd-icon"></div><div><div class="nav-dd-title">Electronics</div><div class="nav-dd-sub">Appliances, devices, components</div></div></a>
+<a class="nav-dd-item" href="industries/automotive.html"><div class="nav-dd-icon"></div><div><div class="nav-dd-title">Automotive Parts</div><div class="nav-dd-sub">Lubricants, batteries, tyres, spares</div></div></a>
+</div></div>
+<a href="features/qr-programs.html">Platform</a>
+<a href="pricing.html">Pricing</a>
+<a href="about.html">About</a>
+<a href="careers.html">Careers</a>
+<a class="btn btn-primary" style="padding:10px 18px;font-size:14px" href="contact.html">Talk to Sales</a>
+</div></div></nav>
+
+<section class="page-hero"><div class="container">
+<div class="breadcrumb reveal"><a href="index.html">Home</a><span class="breadcrumb-sep">/</span><span>Pricing</span></div>
+<div class="reveal" style="max-width:780px"><span class="eyebrow"><span class="eyebrow-dot"></span> Pricing</span>
+<h1 class="mt-16">Pricing that <span class="gtext">scales with users</span>, not seats.</h1>
+<p class="lead mt-24">Pay for monthly active users on the platform — retailers, dealers, masons, painters, technicians. From ₹30,000/month for early pilots up to ₹3,00,000/month for nation-wide rollouts.</p>
+</div></div></section>
+
+<section class="section"><div class="container">
+<div class="reveal" style="max-width:760px"><span class="eyebrow">By active users</span><h2 class="mt-16">Simple, predictable, MAU-based.</h2>
+<p class="lead mt-16">All bands include the full platform — QR programs, invoice incentives, dealer ordering, AI &amp; voice tools, WhatsApp portal. Pricing is by monthly active users (MAUs).</p></div>
+
+<div class="users-band reveal">
+<div class="users-cell"><div class="users-band-num">Up to 5K MAU</div><div><span class="pill">Pilot</span></div><div class="users-band-detail">₹30,000<span class="users-band-suffix">/month</span></div><div class="users-band-per">~₹6 / MAU</div></div>
+<div class="users-cell"><div class="users-band-num">5K – 25K</div><div><span class="pill pill-cyan">Growth</span></div><div class="users-band-detail">₹75,000<span class="users-band-suffix">/month</span></div><div class="users-band-per">~₹3 / MAU</div></div>
+<div class="users-cell" style="border-color:var(--accent-2);box-shadow:0 8px 24px -8px rgba(37,99,235,0.25)"><div class="users-band-num">25K – 1L</div><div><span class="pill" style="background:#1E40AF;color:#fff;border-color:#1E40AF">Scale</span></div><div class="users-band-detail">₹1,50,000<span class="users-band-suffix">/month</span></div><div class="users-band-per">~₹1.5 / MAU</div></div>
+<div class="users-cell"><div class="users-band-num">1L – 10L+</div><div><span class="pill pill-amber">Enterprise</span></div><div class="users-band-detail">₹3,00,000<span class="users-band-suffix">/month</span></div><div class="users-band-per">Volume rates kick in</div></div>
+</div>
+
+<div class="tier-slider reveal">
+<div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:16px"><h4 style="font-size:18px">Estimate your monthly cost</h4><div style="font-size:13px;color:var(--text-3)">Drag the thumb · MAUs = retailers + dealers + influencers active in 30 days</div></div>
+<div class="slider-track" id="track"><div class="slider-fill" id="fill" style="width:50%"></div><div class="slider-thumb" id="thumb" style="left:50%"></div></div>
+<div style="display:flex;justify-content:space-between;font-size:11px;color:var(--text-3);text-transform:uppercase;letter-spacing:0.1em;font-weight:600"><span>1K</span><span>10K</span><span>50K</span><span>2L</span><span>10L+</span></div>
+<div class="tier-readout">
+<div class="tier-cell"><div class="label">Active users</div><div class="val" id="readMAU">25,000</div></div>
+<div class="tier-cell"><div class="label">Monthly platform fee</div><div class="val" id="readFee" style="color:var(--accent)">₹1,50,000</div></div>
+<div class="tier-cell"><div class="label">Effective per-user</div><div class="val" id="readPer">₹6.00</div></div>
+</div></div>
+</div></section>
+
+<section class="section" style="background:var(--bg-2);padding:90px 0"><div class="container">
+<div class="reveal" style="max-width:760px"><span class="eyebrow">Add-ons</span><h2 class="mt-16">Optional power-ups, billed monthly.</h2></div>
+<div class="addon-grid reveal">
+<div class="addon-card"><div class="addon-name">UPI Payouts</div><div class="addon-price">₹1.50<span style="font-size:12px;color:var(--text-3);font-weight:500"> / payout</span></div><div class="addon-desc">RBI-compliant payout rail with payee KYC, vPA validation and bank-level reconciliation.</div></div>
+<div class="addon-card"><div class="addon-name">Cryptographic QR</div><div class="addon-price">₹0.18<span style="font-size:12px;color:var(--text-3);font-weight:500"> / QR</span></div><div class="addon-desc">Tamper-proof per-pack QR codes with anti-counterfeit verification, including printer integrations.</div></div>
+<div class="addon-card"><div class="addon-name">AI Voice Bot</div><div class="addon-price">₹4.20<span style="font-size:12px;color:var(--text-3);font-weight:500"> / call min</span></div><div class="addon-desc">Outbound calling agent in 11 Indian languages — claim status, scheme push, KYC reminders.</div></div>
+<div class="addon-card"><div class="addon-name">WhatsApp BSP</div><div class="addon-price">Pass-through<span style="font-size:12px;color:var(--text-3);font-weight:500"> Meta rates</span></div><div class="addon-desc">Marketing, utility &amp; auth template messaging at exactly Meta's published Indian rates. No markup.</div></div>
+<div class="addon-card"><div class="addon-name">Photo-AI Audits</div><div class="addon-price">₹2.40<span style="font-size:12px;color:var(--text-3);font-weight:500"> / image</span></div><div class="addon-desc">Computer vision for shelf shares, planogram compliance and visibility audits.</div></div>
+<div class="addon-card"><div class="addon-name">Custom ERP Integration</div><div class="addon-price">₹2L<span style="font-size:12px;color:var(--text-3);font-weight:500"> one-time</span></div><div class="addon-desc">SAP, Oracle, Microsoft Dynamics, Tally, Zoho, Odoo. Production-grade in 4 weeks.</div></div>
+</div></div></section>
+
+<section class="section"><div class="container">
+<div class="reveal" style="max-width:760px"><span class="eyebrow">FAQ</span><h2 class="mt-16">Pricing FAQs</h2></div>
+<div class="faq reveal">
+<div class="faq-item"><div class="faq-q">What counts as a Monthly Active User (MAU)?<span style="color:var(--text-3)">+</span></div><div class="faq-a">Any retailer, dealer, mason, painter, electrician, mechanic or end-influencer who completes a meaningful action — a QR scan, an invoice upload, an order placement, a redemption — in a rolling 30-day window. Internal users (your sales team) are free.</div></div>
+<div class="faq-item"><div class="faq-q">Can we start small and scale up?<span style="color:var(--text-3)">+</span></div><div class="faq-a">Yes. The ₹30,000/month pilot is built for 90-day proof-of-concept rollouts. You move into Growth tier automatically when you cross 5K MAUs and we re-baseline the contract.</div></div>
+<div class="faq-item"><div class="faq-q">Are payouts and SMS/WhatsApp fees extra?<span style="color:var(--text-3)">+</span></div><div class="faq-a">Yes. UPI payouts and WhatsApp template messaging are pass-through volume add-ons. Most enterprise customers see ₹1.5–2L of payout fees per month at scale.</div></div>
+<div class="faq-item"><div class="faq-q">Do you offer annual contracts?<span style="color:var(--text-3)">+</span></div><div class="faq-a">Yes. Annual contracts get a 12% discount, plus dedicated CSM, custom SLA and quarterly business reviews. Three-year contracts get bespoke pricing.</div></div>
+</div></div></section>
+
+<section class="section" style="padding:60px 0 100px"><div class="container">
+<div class="reveal" style="background:#0F172A;color:#fff;border-radius:24px;padding:60px;text-align:center">
+<h2 style="color:#fff">Run a 90-day pilot.</h2>
+<p style="font-size:17px;color:#CBD5E1;margin:16px auto 0;max-width:560px">Tell us your SKUs and channel structure. We'll mirror your program in a sandbox in 48 hours.</p>
+<div class="row mt-32" style="justify-content:center"><a class="btn" style="background:#fff;color:#0F172A" href="contact.html">Talk to Sales →</a></div>
+</div></div></section>
+
+<footer class="footer"><div class="container">
+<div class="footer-grid">
+<div><div class="nav-logo" style="font-size:22px"><span class="nav-logo-mark"></span><span>unotag</span></div><p style="font-size:14px;margin-top:16px;max-width:280px;color:#94A3B8">Channel loyalty, incentives and AI transformation — built for Indian enterprises.</p></div>
+<div><h5>Industries</h5><ul><li><a href="industries/building-materials.html">Building Materials</a></li><li><a href="industries/fmcg.html">FMCG</a></li><li><a href="industries/electronics.html">Electronics</a></li><li><a href="industries/automotive.html">Automotive Parts</a></li></ul></div>
+<div><h5>Platform</h5><ul><li><a href="features/qr-programs.html">QR Programs</a></li><li><a href="features/invoice-incentives.html">Invoice</a></li><li><a href="features/dealer-incentives.html">Dealer Incentives</a></li><li><a href="features/dealer-ordering.html">Ordering</a></li><li><a href="features/ai-tools.html">AI &amp; Voice</a></li></ul></div>
+<div><h5>Company</h5><ul><li><a href="about.html">About</a></li><li><a href="pricing.html">Pricing</a></li><li><a href="careers.html">Careers</a></li><li><a href="contact.html">Contact</a></li></ul></div>
+<div><h5>Legal</h5><ul><li><a href="privacy.html">Privacy</a></li><li><a href="terms.html">Terms</a></li><li><a href="security.html">Security</a></li></ul></div>
+</div>
+<div class="footer-bottom"><span>© 2026 Unotag Technologies Pvt Ltd</span><span>hello@unotag.com</span></div>
+</div></footer>
+<script src="assets/site.js"></script>
+<script>
+(function(){
+  var track=document.getElementById('track'),fill=document.getElementById('fill'),thumb=document.getElementById('thumb');
+  var readMAU=document.getElementById('readMAU'),readFee=document.getElementById('readFee'),readPer=document.getElementById('readPer');
+  if(!track) return;
+  var nFmt=new Intl.NumberFormat('en-IN');
+  function compute(pct){
+    var mau=Math.round(1000 * Math.pow(1000, pct/100));
+    var fee;
+    if(mau<=5000) fee=30000;
+    else if(mau<=25000) fee=75000;
+    else if(mau<=100000) fee=150000;
+    else fee=300000;
+    var per=fee/mau;
+    readMAU.textContent=nFmt.format(mau);
+    readFee.textContent='₹'+nFmt.format(fee);
+    readPer.textContent='₹'+per.toFixed(2);
+    fill.style.width=pct+'%';thumb.style.left=pct+'%';
+  }
+  function fromX(x){var r=track.getBoundingClientRect();return Math.max(0,Math.min(100,(x-r.left)/r.width*100))}
+  var dragging=false;
+  thumb.addEventListener('pointerdown',function(){dragging=true});
+  document.addEventListener('pointerup',function(){dragging=false});
+  document.addEventListener('pointermove',function(e){if(dragging) compute(fromX(e.clientX))});
+  track.addEventListener('click',function(e){compute(fromX(e.clientX))});
+  compute(50);
+})();
+</script>
+</body></html>

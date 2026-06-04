@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"/><meta name="viewport" content="width=device-width,initial-scale=1"/>
+<title>About — Unotag</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;600&display=swap" rel="stylesheet"/>
+<link rel="stylesheet" href="assets/styles.css"/><link rel="stylesheet" href="assets/pages.css"/>
+<style>
+.recog-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:14px;margin-top:32px}
+@media (max-width:1100px){.recog-grid{grid-template-columns:repeat(3,1fr)}}
+@media (max-width:700px){.recog-grid{grid-template-columns:1fr 1fr}}
+.recog-chip{padding:24px 20px;border:1px solid var(--line);border-radius:14px;background:#fff;text-align:center;display:flex;flex-direction:column;align-items:center;gap:10px;min-height:140px;justify-content:center;box-shadow:var(--shadow-card);transition:.2s}
+.recog-chip:hover{border-color:var(--line-2);transform:translateY(-2px);box-shadow:var(--shadow-card-hover)}
+.recog-name{font-size:14px;font-weight:700;color:var(--ink);line-height:1.3}
+.recog-tag{font-size:11px;color:var(--text-3);text-transform:uppercase;letter-spacing:0.1em}
+.recog-mark{width:44px;height:44px;border-radius:10px;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:13px;color:#fff;background:var(--grad-1)}
+.founder-card{display:grid;grid-template-columns:240px 1fr;gap:36px;padding:36px;border:1px solid var(--line);border-radius:20px;background:#fff;align-items:center;margin-top:24px;box-shadow:var(--shadow-card)}
+@media (max-width:800px){.founder-card{grid-template-columns:1fr;text-align:center}}
+.founder-portrait{width:240px;height:240px;border-radius:20px;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:72px;color:#fff;letter-spacing:-0.03em;background:var(--grad-2)}
+@media (max-width:800px){.founder-portrait{margin:0 auto;width:200px;height:200px;font-size:60px}}
+.founder-name{font-size:30px;font-weight:800;letter-spacing:-0.02em;color:var(--ink)}
+.founder-role{font-size:12px;color:var(--accent);text-transform:uppercase;letter-spacing:0.1em;margin-top:6px;font-weight:700}
+.founder-bio{margin-top:16px;color:var(--text-2);line-height:1.65;font-size:15px}
+.founder-tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:14px}
+</style>
+</head><body data-screen-label="About">
+<nav class="nav"><div class="nav-inner">
+<a class="nav-logo" href="index.html"><span class="nav-logo-mark"></span><span>unotag</span></a>
+<div class="nav-links">
+<div class="nav-dropdown"><span class="nav-dropdown-trigger">Industries <svg width="10" height="10" viewBox="0 0 12 12" fill="none"><path d="M3 4.5L6 7.5L9 4.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></span>
+<div class="nav-dropdown-menu">
+<a class="nav-dd-item" href="industries/building-materials.html"><div class="nav-dd-icon"></div><div><div class="nav-dd-title">Building Materials</div><div class="nav-dd-sub">Paints, cement, tiles, plywood</div></div></a>
+<a class="nav-dd-item" href="industries/fmcg.html"><div class="nav-dd-icon"></div><div><div class="nav-dd-title">FMCG</div><div class="nav-dd-sub">Food, personal care, household</div></div></a>
+<a class="nav-dd-item" href="industries/electronics.html"><div class="nav-dd-icon"></div><div><div class="nav-dd-title">Electronics</div><div class="nav-dd-sub">Appliances, devices, components</div></div></a>
+<a class="nav-dd-item" href="industries/automotive.html"><div class="nav-dd-icon"></div><div><div class="nav-dd-title">Automotive Parts</div><div class="nav-dd-sub">Lubricants, batteries, tyres, spares</div></div></a>
+</div></div>
+<a href="features/qr-programs.html">Platform</a>
+<a href="pricing.html">Pricing</a>
+<a href="about.html">About</a>
+<a href="careers.html">Careers</a>
+<a class="btn btn-primary" style="padding:10px 18px;font-size:14px" href="contact.html">Talk to Sales</a>
+</div></div></nav>
+
+<section class="page-hero"><div class="container">
+<div class="breadcrumb reveal"><a href="index.html">Home</a><span class="breadcrumb-sep">/</span><span>About</span></div>
+<div class="reveal" style="max-width:780px"><span class="eyebrow"><span class="eyebrow-dot"></span> About Unotag</span>
+<h1 class="mt-16">Building <span class="gtext">Bharat-tested</span> infrastructure for channel sales.</h1>
+<p class="lead mt-24">We're an Indian SaaS company building loyalty, incentives and AI tools that work in Tier 4 mandi towns as well as they do in metros — with UPI-native payouts, WhatsApp-first interfaces and 11 Indian languages.</p>
+</div></div></section>
+
+<section class="section"><div class="container">
+<div class="grid-2" style="gap:60px">
+<div class="reveal"><span class="eyebrow">Our story</span><h2 class="mt-16">Started in 2021. Built for Bharat.</h2>
+<p class="mt-16" style="font-size:16px">Unotag began as a paint-industry pilot for QR-based mason loyalty in Hyderabad. Two years in, we now power channel programs for some of India's largest enterprises across building materials, FMCG, electronics and automotive.</p>
+<p class="mt-16" style="font-size:16px">Our thesis is simple: India's distribution stack runs on WhatsApp, UPI, and 600+ million pin-code-aware retailers. Software that ignores any of those three doesn't ship in Bharat. We built ours from day one assuming all three.</p></div>
+<div class="reveal" style="display:grid;grid-template-columns:1fr 1fr;gap:14px">
+<div class="kpi"><div class="stat-num">2021</div><div class="stat-label">Founded in Hyderabad</div></div>
+<div class="kpi"><div class="stat-num">100+</div><div class="stat-label">Enterprise customers</div></div>
+<div class="kpi"><div class="stat-num">28</div><div class="stat-label">States &amp; UTs covered</div></div>
+<div class="kpi"><div class="stat-num">85</div><div class="stat-label">Team members</div></div>
+</div></div></div></section>
+
+<section class="section" style="background:var(--bg-2)"><div class="container">
+<div class="reveal" style="max-width:760px"><span class="eyebrow">Founders</span><h2 class="mt-16">A team that has shipped to <span class="gtext">retail India</span> before.</h2></div>
+
+<div class="founder-card reveal">
+<div class="founder-portrait">MA</div>
+<div><div class="founder-name">Mohit Ambani</div><div class="founder-role">Co-founder &amp; CEO</div>
+<p class="founder-bio">Previously built and scaled channel programs at Asian Paints and Pidilite. Engineer-turned-operator obsessed with making distribution software that works for the Tier 3 retailer who has 30 SKUs of patience and five seconds of attention.</p>
+<div class="founder-tags"><span class="pill">15 yrs CPG &amp; Paints</span><span class="pill pill-cyan">IIT Bombay</span></div></div></div>
+
+<div class="founder-card reveal">
+<div class="founder-portrait" style="background:linear-gradient(135deg,#1E40AF 0%,#0E7490 100%)">MJ</div>
+<div><div class="founder-name">Mehul Jain</div><div class="founder-role">Co-founder &amp; CTO</div>
+<p class="founder-bio">Engineering leader from Razorpay's payouts org. Designed our cryptographic QR stack, the OCR pipeline that handles 1.4M+ Indian invoice formats, and our LLM-driven multilingual voice layer. Bias toward shipping over presenting.</p>
+<div class="founder-tags"><span class="pill">Ex-Razorpay</span><span class="pill pill-cyan">BITS Pilani</span></div></div></div></section>
+
+<section class="section" style="padding:60px 0 100px"><div class="container">
+<div class="reveal" style="background:#0F172A;color:#fff;border-radius:24px;padding:60px;text-align:center">
+<h2 style="color:#fff">Want to build with us?</h2>
+<p style="font-size:17px;color:#CBD5E1;margin:16px auto 0;max-width:560px">We're hiring across product, engineering, field sales and customer success — pan-India.</p>
+<div class="row mt-32" style="justify-content:center"><a class="btn" style="background:#fff;color:#0F172A" href="careers.html">View Open Roles →</a><a class="btn" style="border:1px solid rgba(255,255,255,0.3);color:#fff" href="contact.html">Contact us</a></div>
+</div></div></section>
+
+<footer class="footer"><div class="container">
+<div class="footer-grid">
+<div><div class="nav-logo" style="font-size:22px"><span class="nav-logo-mark"></span><span>unotag</span></div><p style="font-size:14px;margin-top:16px;max-width:280px;color:#94A3B8">Channel loyalty, incentives and AI transformation — built for Indian enterprises.</p></div>
+<div><h5>Industries</h5><ul><li><a href="industries/building-materials.html">Building Materials</a></li><li><a href="industries/fmcg.html">FMCG</a></li><li><a href="industries/electronics.html">Electronics</a></li><li><a href="industries/automotive.html">Automotive Parts</a></li></ul></div>
+<div><h5>Platform</h5><ul><li><a href="features/qr-programs.html">QR Programs</a></li><li><a href="features/invoice-incentives.html">Invoice</a></li><li><a href="features/dealer-incentives.html">Dealer Incentives</a></li><li><a href="features/dealer-ordering.html">Ordering</a></li><li><a href="features/ai-tools.html">AI &amp; Voice</a></li></ul></div>
+<div><h5>Company</h5><ul><li><a href="about.html">About</a></li><li><a href="pricing.html">Pricing</a></li><li><a href="careers.html">Careers</a></li><li><a href="contact.html">Contact</a></li></ul></div>
+<div><h5>Legal</h5><ul><li><a href="privacy.html">Privacy</a></li><li><a href="terms.html">Terms</a></li><li><a href="security.html">Security</a></li></ul></div>
+</div>
+<div class="footer-bottom"><span>© 2026 Unotag Technologies Pvt Ltd</span><span>hello@unotag.com</span></div>
+</div></footer>
+<script src="assets/site.js"></script>
+</body></html>

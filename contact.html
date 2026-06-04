@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"/><meta name="viewport" content="width=device-width,initial-scale=1"/>
+<title>Contact — Unotag</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;600&display=swap" rel="stylesheet"/>
+<link rel="stylesheet" href="assets/styles.css"/><link rel="stylesheet" href="assets/pages.css"/>
+<style>
+.form-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+@media (max-width:700px){.form-grid{grid-template-columns:1fr}}
+.field label{display:block;font-size:13px;font-weight:600;color:var(--ink);margin-bottom:8px}
+.field input,.field select,.field textarea{width:100%;padding:13px 16px;background:#fff;border:1px solid var(--line-2);border-radius:10px;color:var(--ink);font-family:inherit;font-size:15px;transition:border-color .2s,box-shadow .2s}
+.field input:focus,.field select:focus,.field textarea:focus{outline:none;border-color:var(--accent-2);box-shadow:0 0 0 3px rgba(37,99,235,0.12)}
+.field textarea{min-height:120px;resize:vertical}
+.field-full{grid-column:1/-1}
+.checks{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;margin-top:8px}
+.check-card{display:flex;gap:10px;padding:12px 14px;border:1px solid var(--line-2);border-radius:10px;cursor:pointer;font-size:14px;background:#fff;color:var(--text)}
+.check-card input{margin-top:2px;accent-color:var(--accent-2)}
+.check-card:has(input:checked){border-color:var(--accent-2);background:var(--accent-soft);color:var(--accent)}
+.contact-grid{display:grid;grid-template-columns:1.4fr 1fr;gap:60px;align-items:start}
+@media (max-width:1000px){.contact-grid{grid-template-columns:1fr}}
+.office{padding:24px;border:1px solid var(--line);border-radius:14px;background:#fff;box-shadow:var(--shadow-card)}
+.office h4{font-size:17px;margin-bottom:6px;color:var(--ink)}
+.office p{font-size:14px;color:var(--text-3);line-height:1.55}
+.office-tag{display:inline-block;font-size:11px;text-transform:uppercase;letter-spacing:0.1em;color:var(--accent);font-weight:700;margin-bottom:8px}
+</style>
+</head><body data-screen-label="Contact">
+<nav class="nav"><div class="nav-inner">
+<a class="nav-logo" href="index.html"><span class="nav-logo-mark"></span><span>unotag</span></a>
+<div class="nav-links">
+<div class="nav-dropdown"><span class="nav-dropdown-trigger">Industries <svg width="10" height="10" viewBox="0 0 12 12" fill="none"><path d="M3 4.5L6 7.5L9 4.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></span>
+<div class="nav-dropdown-menu">
+<a class="nav-dd-item" href="industries/building-materials.html"><div class="nav-dd-icon"></div><div><div class="nav-dd-title">Building Materials</div><div class="nav-dd-sub">Paints, cement, tiles, plywood</div></div></a>
+<a class="nav-dd-item" href="industries/fmcg.html"><div class="nav-dd-icon"></div><div><div class="nav-dd-title">FMCG</div><div class="nav-dd-sub">Food, personal care, household</div></div></a>
+<a class="nav-dd-item" href="industries/electronics.html"><div class="nav-dd-icon"></div><div><div class="nav-dd-title">Electronics</div><div class="nav-dd-sub">Appliances, devices, components</div></div></a>
+<a class="nav-dd-item" href="industries/automotive.html"><div class="nav-dd-icon"></div><div><div class="nav-dd-title">Automotive Parts</div><div class="nav-dd-sub">Lubricants, batteries, tyres, spares</div></div></a>
+</div></div>
+<a href="features/qr-programs.html">Platform</a>
+<a href="pricing.html">Pricing</a>
+<a href="about.html">About</a>
+<a href="careers.html">Careers</a>
+<a class="btn btn-primary" style="padding:10px 18px;font-size:14px" href="contact.html">Talk to Sales</a>
+</div></div></nav>
+
+<section class="page-hero"><div class="container">
+<div class="breadcrumb reveal"><a href="index.html">Home</a><span class="breadcrumb-sep">/</span><span>Contact</span></div>
+<div class="reveal" style="max-width:780px"><span class="eyebrow"><span class="eyebrow-dot"></span> Talk to Sales</span>
+<h1 class="mt-16">Tell us about your <span class="gtext">channel program.</span></h1>
+<p class="lead mt-24">We'll respond within one business day with a tailored 30-minute walkthrough — and if it makes sense, a 90-day pilot scoped to your SKUs and geographies.</p>
+</div></div></section>
+
+<section class="section"><div class="container">
+<div class="contact-grid">
+<form class="reveal" style="background:#fff;border:1px solid var(--line);border-radius:20px;padding:40px;box-shadow:var(--shadow-card)" onsubmit="event.preventDefault();this.querySelector('button[type=submit]').textContent='Sent — we will be in touch'">
+<h3>Request a demo</h3>
+<p style="font-size:14px;color:var(--text-3);margin-top:6px">All fields required unless noted.</p>
+<div class="form-grid mt-24">
+<div class="field"><label>First name</label><input required placeholder="Rahul"/></div>
+<div class="field"><label>Last name</label><input required placeholder="Sharma"/></div>
+<div class="field"><label>Work email</label><input type="email" required placeholder="rahul@company.com"/></div>
+<div class="field"><label>Phone (with country code)</label><input required placeholder="+91 98xxxxxxxx"/></div>
+<div class="field"><label>Company</label><input required placeholder="Acme Industries Ltd"/></div>
+<div class="field"><label>Role</label><select required><option value="">Select…</option><option>Head of Sales</option><option>Head of Trade Marketing</option><option>VP Channels</option><option>CMO</option><option>CIO / Head of IT</option><option>Founder / CEO</option><option>Other</option></select></div>
+<div class="field field-full"><label>Industry</label><div class="checks">
+<label class="check-card"><input type="radio" name="ind"/>Building Materials</label>
+<label class="check-card"><input type="radio" name="ind"/>FMCG</label>
+<label class="check-card"><input type="radio" name="ind"/>Electronics</label>
+<label class="check-card"><input type="radio" name="ind"/>Automotive Parts</label>
+</div></div>
+<div class="field field-full"><label>What are you looking to solve?</label><textarea placeholder="e.g. Mason loyalty for 12 SKUs of cement across South India; we currently rely on quarterly schemes through 18 distributors."></textarea></div>
+</div>
+<button class="btn btn-primary mt-24" style="width:100%;justify-content:center" type="submit">Submit request →</button>
+</form>
+
+<div class="reveal" style="display:flex;flex-direction:column;gap:14px">
+<div class="office"><div class="office-tag">Headquarters</div><h4>Bangalore</h4><p>Embassy TechVillage, Outer Ring Road, Devarabeesanahalli<br/>Bangalore 560103, Karnataka<br/><span style="color:var(--accent)">+91 80 4123 4567</span></p></div>
+<div class="office"><div class="office-tag">West India</div><h4>Mumbai</h4><p>Birla Centurion, Worli Naka<br/>Mumbai 400030, Maharashtra<br/><span style="color:var(--accent)">+91 22 6234 5678</span></p></div>
+<div class="office"><div class="office-tag">North India</div><h4>Delhi NCR</h4><p>DLF Cyber Hub, Phase III<br/>Gurugram 122002, Haryana<br/><span style="color:var(--accent)">+91 124 678 9012</span></p></div>
+<div class="office" style="background:var(--bg-2)"><div class="office-tag">General</div><h4>Email &amp; support</h4><p>Sales: <a style="color:var(--accent)" href="mailto:hello@unotag.com">hello@unotag.com</a><br/>Support: <a style="color:var(--accent)" href="mailto:support@unotag.com">support@unotag.com</a><br/>Press: <a style="color:var(--accent)" href="mailto:press@unotag.com">press@unotag.com</a></p></div>
+</div>
+</div></div></section>
+
+<footer class="footer"><div class="container">
+<div class="footer-grid">
+<div><div class="nav-logo" style="font-size:22px"><span class="nav-logo-mark"></span><span>unotag</span></div><p style="font-size:14px;margin-top:16px;max-width:280px;color:#94A3B8">Channel loyalty, incentives and AI transformation — built for Indian enterprises.</p></div>
+<div><h5>Industries</h5><ul><li><a href="industries/building-materials.html">Building Materials</a></li><li><a href="industries/fmcg.html">FMCG</a></li><li><a href="industries/electronics.html">Electronics</a></li><li><a href="industries/automotive.html">Automotive Parts</a></li></ul></div>
+<div><h5>Platform</h5><ul><li><a href="features/qr-programs.html">QR Programs</a></li><li><a href="features/invoice-incentives.html">Invoice</a></li><li><a href="features/dealer-incentives.html">Dealer Incentives</a></li><li><a href="features/dealer-ordering.html">Ordering</a></li><li><a href="features/ai-tools.html">AI &amp; Voice</a></li></ul></div>
+<div><h5>Company</h5><ul><li><a href="about.html">About</a></li><li><a href="pricing.html">Pricing</a></li><li><a href="careers.html">Careers</a></li><li><a href="contact.html">Contact</a></li></ul></div>
+<div><h5>Legal</h5><ul><li><a href="privacy.html">Privacy</a></li><li><a href="terms.html">Terms</a></li><li><a href="security.html">Security</a></li></ul></div>
+</div>
+<div class="footer-bottom"><span>© 2026 Unotag Technologies Pvt Ltd</span><span>hello@unotag.com</span></div>
+</div></footer>
+<script src="assets/site.js"></script>
+</body></html>

@@ -1,0 +1,20 @@
+/* Page-specific styles for industry/sub/feature pages */
+.industry-hero{padding:90px 0 70px;position:relative;overflow:hidden}
+.industry-hero h1{font-size:clamp(40px,5vw,64px)}
+.subcategory-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+@media (max-width:900px){.subcategory-grid{grid-template-columns:1fr}}
+@media (max-width:1200px){.subcategory-grid{grid-template-columns:repeat(2,1fr)}}
+.subcat-card{background:#fff;border:1px solid var(--line);border-radius:14px;padding:24px;transition:.2s;display:block;position:relative;box-shadow:var(--shadow-card)}
+.subcat-card:hover{border-color:var(--line-2);transform:translateY(-2px);box-shadow:var(--shadow-card-hover)}
+.subcat-card .cat-icon{width:44px;height:44px;border-radius:10px;display:flex;align-items:center;justify-content:center;background:var(--accent-soft);border:1px solid #DBEAFE;margin-bottom:16px}
+.subcat-card .cat-icon svg{width:20px;height:20px;color:var(--accent-2)}
+.subcat-card h4{font-size:18px;color:var(--ink)}
+.subcat-card p{font-size:14px;color:var(--text-3);margin-top:8px;line-height:1.5}
+.subcat-card .row-tags{margin-top:16px;gap:6px}
+.feat-card{background:#fff;border:1px solid var(--line);border-radius:16px;padding:30px;position:relative;box-shadow:var(--shadow-card)}
+.kpi-row{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:48px}
+@media (max-width:900px){.kpi-row{grid-template-columns:repeat(2,1fr)}}
+.kpi{padding:24px;border:1px solid var(--line);border-radius:14px;background:#fff;box-shadow:var(--shadow-card)}
+.usecase-list{display:flex;flex-direction:column;gap:12px}
+.usecase{display:flex;gap:16px;padding:20px 22px;border:1px solid var(--line);border-radius:12px;background:#fff;box-shadow:var(--shadow-card)}
+.usecase-num{flex:0 0 32px;height:32px;border-radius:8px;background:var(--ink);display:flex;align-items:center;justify-content:center;font-weight:700;font-size:13px;color:#fff}
