@@ -68,3 +68,13 @@
 - [Channel Loyalty Glossary](https://unotags.com/glossary/): 32 plain-language definitions
 - [Genefied alternative comparison](https://unotags.com/compare/genefied-alternative.html)
 - [Almonds AI alternative comparison](https://unotags.com/compare/almonds-ai-alternative.html)
+
+## Retailer & Dealer Programs
+- [Retailer Incentives](https://unotags.com/solutions/retailer-incentives.html)
+- [Retailer Schemes](https://unotags.com/solutions/retailer-schemes.html)
+- [Retailer DMS Software](https://unotags.com/solutions/retailer-dms-software.html)
+- [Retailer Tracking](https://unotags.com/solutions/retailer-tracking-software.html)
+- [Dealer Rewards](https://unotags.com/solutions/dealer-rewards.html)
+- [Channel Partner Software](https://unotags.com/solutions/channel-partner-management-software.html)
+- [Scheme Audit](https://unotags.com/solutions/scheme-audit.html)
+- [Scheme Implementation](https://unotags.com/solutions/scheme-implementation.html)
