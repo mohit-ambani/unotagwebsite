@@ -56,3 +56,15 @@
 - [Qr Code Loyalty Programs Explained](https://unotags.com/blog/qr-code-loyalty-programs-explained.html)
 - [Retailer Loyalty Program Complete Guide](https://unotags.com/blog/retailer-loyalty-program-complete-guide.html)
 - [Sales Incentive Scheme Design](https://unotags.com/blog/sales-incentive-scheme-design.html)
+
+## Free Tools
+- [Scheme Ideas Generator](https://unotags.com/tools/)
+- [Loyalty ROI Calculator](https://unotags.com/tools/roi-calculator.html)
+- [Section 194R TDS Calculator](https://unotags.com/tools/tds-calculator.html)
+- [QR Serialisation Cost Estimator](https://unotags.com/tools/qr-cost-estimator.html)
+- [Festive Scheme Calendar](https://unotags.com/tools/festive-calendar.html)
+
+## Reference
+- [Channel Loyalty Glossary](https://unotags.com/glossary/): 32 plain-language definitions
+- [Genefied alternative comparison](https://unotags.com/compare/genefied-alternative.html)
+- [Almonds AI alternative comparison](https://unotags.com/compare/almonds-ai-alternative.html)
