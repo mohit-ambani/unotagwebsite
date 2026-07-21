@@ -1,0 +1,180 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"/><meta name="viewport" content="width=device-width,initial-scale=1"/>
+<title>UPI Reward Payouts: The Engine Room of Indian Loyalty Programs</title>
+<meta name="description" content="How UPI reward payouts work in Indian loyalty programs — instant rails, name-match and PAN checks, failure handling, bank reconciliation, leakage detection, TDS 194R, cost per payout and when vouchers beat cash."/>
+<meta name="keywords" content="UPI reward payouts, instant UPI payout loyalty program, IMPS reward disbursement, loyalty payout reconciliation, UPI name match verification, TDS on loyalty rewards, 194R TDS payouts, prepaid instrument rewards, gift voucher vs cash rewards, payout failure retry, RBI PPI loyalty, cost per UPI payout"/>
+<link rel="canonical" href="https://unotags.com/blog/upi-reward-payouts-guide.html"/>
+<meta property="og:title" content="UPI Reward Payouts: The Engine Room of Indian Loyalty Programs"/>
+<meta property="og:description" content="Instant payout rails, name-match and PAN checks, failure retries, bank reconciliation, leakage detection, TDS at source and voucher-vs-cash economics for Indian trade loyalty."/>
+<meta property="og:url" content="https://unotags.com/blog/upi-reward-payouts-guide.html"/>
+<meta property="og:type" content="article"/>
+<meta property="og:site_name" content="Unotag"/>
+<meta property="og:image" content="https://unotags.com/assets/unotag-logo.jpg"/>
+<meta name="twitter:card" content="summary_large_image"/>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "UPI Reward Payouts: The Engine Room of Indian Loyalty Programs", "description": "How UPI reward payouts work in Indian loyalty programs — instant rails, name-match and PAN checks, failure handling, bank reconciliation, leakage detection, TDS 194R, cost per payout and when vouchers beat cash.", "datePublished": "2026-07-21", "dateModified": "2026-07-21", "author": {"@type": "Person", "name": "Mehul Jain", "jobTitle": "Co-founder", "worksFor": {"@type": "Organization", "name": "Unotag", "url": "https://unotags.com/"}, "url": "https://unotags.com/about.html"}, "publisher": {"@type": "Organization", "name": "Unotag", "url": "https://unotags.com/"}, "mainEntityOfPage": "https://unotags.com/blog/upi-reward-payouts-guide.html"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://unotags.com/"}, {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://unotags.com/blog/"}, {"@type": "ListItem", "position": 3, "name": "UPI Reward Payouts Guide", "item": "https://unotags.com/blog/upi-reward-payouts-guide.html"}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How fast is a UPI reward payout after a QR scan?", "acceptedAnswer": {"@type": "Answer", "text": "Under normal NPCI conditions, 5–30 seconds from validated scan to money in the recipient's bank account. The platform validates the code, applies fraud rules, then fires a payout API call to its banking partner, which pushes an UPI credit to the beneficiary's VPA or account. Failures and bank downtime move a small percentage of transactions into a retry queue that settles within minutes to hours."}}, {"@type": "Question", "name": "What does a UPI payout cost per transaction?", "acceptedAnswer": {"@type": "Answer", "text": "Banking partners and payout aggregators typically charge ₹1–3 per UPI transfer at trade-program volumes, with IMPS slightly higher (₹2–5). On a ₹25 average reward, that is a 4–12% processing overhead — which is why platforms batch micro-earnings into wallet balances and let users redeem at thresholds like ₹50 or ₹100 instead of paying out every scan."}}, {"@type": "Question", "name": "Why do loyalty platforms do name-match checks before paying?", "acceptedAnswer": {"@type": "Answer", "text": "Name-match compares the beneficiary name returned by the bank against the registered member's name and PAN. It is the single most effective mule-account control: fraud rings register hundreds of member accounts but route payouts to a handful of operator UPI handles. A fuzzy-match threshold with manual review on mismatches stops most organised leakage before money leaves."}}, {"@type": "Question", "name": "How does TDS under Section 194R apply to UPI reward payouts?", "acceptedAnswer": {"@type": "Answer", "text": "Once a recipient's cumulative benefits — cash payouts, redeemed points, vouchers, gifts, trips — cross ₹20,000 in a financial year, the brand must deduct 10% TDS on further benefits. The platform must aggregate across all schemes per PAN, deduct at payout, and feed the quarterly TDS return. Ignoring this is the most common compliance gap in spreadsheet-run programs."}}, {"@type": "Question", "name": "When do vouchers make more sense than UPI cash?", "acceptedAnswer": {"@type": "Answer", "text": "Vouchers win when the brand wants budget control (unredeemed vouchers lapse, cash never does), softer 194R optics for borderline benefit values, aspirational perceived value (a ₹500 brand voucher can feel bigger than ₹400 cash), or category steering. Cash wins for trade audiences who treat rewards as income — retailers and influencers overwhelmingly prefer UPI, and forcing vouchers on them suppresses participation."}}, {"@type": "Question", "name": "How should payout data be reconciled against bank statements?", "acceptedAnswer": {"@type": "Answer", "text": "Every payout needs a unique transaction reference stored in the platform and echoed in the bank statement narration. Monthly reconciliation matches platform records to statement lines three ways: successful payouts that debited, failures that must not have debited, and reversals that credited back. Unmatched debits are leakage until proven otherwise; unmatched platform successes are status bugs that overstate spend."}}, {"@type": "Question", "name": "What are prepaid instruments (PPIs) and do loyalty programs need one?", "acceptedAnswer": {"@type": "Answer", "text": "PPIs are RBI-regulated wallets and prepaid cards issued by licensed entities. A loyalty program does not need its own PPI licence if it pays rewards directly to bank accounts via UPI/IMPS through a banking partner, or issues third-party gift vouchers within their terms. A PPI partner becomes relevant when the brand wants a stored-value wallet with its own card — then RBI KYC limits and interoperability rules apply."}}]}</script>
+<link rel="icon" type="image/svg+xml" href="../favicon.svg"/>
+<link rel="preconnect" href="https://fonts.googleapis.com"/><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;600&display=swap" rel="stylesheet"/>
+<link rel="stylesheet" href="../assets/styles.css"/><link rel="stylesheet" href="../assets/pages.css"/>
+<script defer src="/_vercel/insights/script.js"></script>
+</head><body data-screen-label="Blog · UPI Payouts">
+<nav class="nav">
+  <div class="nav-inner">
+    <a class="nav-logo" href="../index.html"><span class="nav-logo-mark"></span><span>unotag</span></a>
+    <div class="nav-links">
+      <div class="nav-dropdown">
+        <span class="nav-dropdown-trigger">Industries <svg width="10" height="10" viewBox="0 0 12 12" fill="none"><path d="M3 4.5L6 7.5L9 4.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></span>
+        <div class="nav-dropdown-menu">
+          <a class="nav-dd-item" href="../industries/building-materials.html"><div class="nav-dd-icon"></div><div><div class="nav-dd-title">Building Materials</div><div class="nav-dd-sub">Paints, cement, tiles, plywood</div></div></a>
+          <a class="nav-dd-item" href="../industries/fmcg.html"><div class="nav-dd-icon"></div><div><div class="nav-dd-title">FMCG</div><div class="nav-dd-sub">Food, personal care, household</div></div></a>
+          <a class="nav-dd-item" href="../industries/electronics.html"><div class="nav-dd-icon"></div><div><div class="nav-dd-title">Electronics</div><div class="nav-dd-sub">Appliances, devices, components</div></div></a>
+          <a class="nav-dd-item" href="../industries/automotive.html"><div class="nav-dd-icon"></div><div><div class="nav-dd-title">Automotive Parts</div><div class="nav-dd-sub">Lubricants, batteries, tyres, spares</div></div></a>
+          <a class="nav-dd-item" href="../industries/pharmaceuticals.html"><div class="nav-dd-icon"></div><div><div class="nav-dd-title">Pharmaceuticals</div><div class="nav-dd-sub">Chemists, stockists, OTC</div></div></a>
+          <a class="nav-dd-item" href="../industries/cosmetics.html"><div class="nav-dd-icon"></div><div><div class="nav-dd-title">Cosmetics</div><div class="nav-dd-sub">Salons, advisors, counters</div></div></a>
+          <a class="nav-dd-item" href="../industries/chemicals-fertilizers.html"><div class="nav-dd-icon"></div><div><div class="nav-dd-title">Chemicals &amp; Fertilizers</div><div class="nav-dd-sub">Agro-dealers, krishi kendras</div></div></a>
+          <a class="nav-dd-item" href="../industries/apparel-hosiery.html"><div class="nav-dd-icon"></div><div><div class="nav-dd-title">Apparel &amp; Hosiery</div><div class="nav-dd-sub">MBOs, wholesalers, EBOs</div></div></a>
+        </div>
+      </div>
+      <a href="../features/qr-programs.html">Platform</a>
+      <a href="../pricing.html">Pricing</a>
+      <a href="../about.html">About</a>
+      <a href="../careers.html">Careers</a>
+      <a href="../blog/index.html">Blog</a>
+      <a href="../case-studies/index.html">Case Studies</a>
+      <a class="btn btn-primary" style="padding:10px 18px;font-size:14px" href="../contact.html">Talk to Sales</a>
+    </div>
+  </div>
+</nav>
+<article>
+<section class="industry-hero" style="padding-bottom:40px">
+  <div class="hero-bg"><div class="grid-bg"></div></div>
+  <div class="container" style="position:relative;z-index:1;max-width:860px">
+    <div class="breadcrumb"><a href="../index.html">Home</a><span class="breadcrumb-sep">/</span><a href="index.html">Blog</a><span class="breadcrumb-sep">/</span><span style="color:var(--text)">UPI Reward Payouts</span></div>
+    <span class="eyebrow"><span class="eyebrow-dot"></span> Technology</span>
+    <h1 class="mt-24" style="font-size:clamp(32px,4.4vw,48px)">UPI reward payouts: <span class="gtext">the engine room</span> of Indian loyalty programs</h1>
+    <p class="lead mt-24">Everything visible in a trade loyalty program — the QR scan, the scratch reveal, the leaderboard — is theatre compared to the machinery underneath: getting ₹27 into a retailer's bank account in eight seconds, ten thousand times a day, without paying mules, double-paying failures, or forgetting the taxman. This is the operator's guide to that machinery: rails, verification, retries, reconciliation, leakage, TDS and the voucher-vs-cash decision — the layer that makes or breaks every <a href="../features/qr-programs.html">QR scan-to-earn program</a>.</p>
+    <div class="post-byline" style="margin-top:18px;font-size:13.5px;color:var(--text-3)">By <a href="../about.html" style="color:var(--accent-2);font-weight:600;text-decoration:none">Mehul Jain</a>, Co-founder, Unotag &middot; Updated 21 July 2026</div>
+  </div>
+</section>
+<section class="section" style="padding-top:30px">
+  <div class="container" style="max-width:860px">
+
+    <h2 class="mt-48" style="font-size:26px">Why instant payout changed trade loyalty</h2>
+    <div class="mt-16" style="font-size:16px;line-height:1.75;color:var(--text-2,#334155)">
+      <p>Before UPI, trade rewards travelled the slowest road in Indian business: quarterly credit notes through distributor ledgers, cheques that took a month, or gift catalogues fulfilled in six weeks. A retailer on 8–12% margins and an electrician earning ₹700–1,000 a day do not value promises; they value money that has arrived. The behavioural evidence is consistent across categories: programs that moved from deferred settlement to scan-triggered instant UPI typically see active participation climb from the 25–35% band into the 70–90% band. The reward did not get bigger — it got <em>certain</em>, and certainty is what builds the scanning habit.</p>
+      <p class="mt-16">Instant payout also disciplines the brand. A credit-note scheme can quietly run late; a UPI scheme fails loudly, in the member's hand, within seconds. That pressure forces exactly the operational rigour this article describes.</p>
+    </div>
+
+    <h2 class="mt-48" style="font-size:26px">The payout rails: what actually moves the money</h2>
+    <div class="usecase-list mt-24">
+      <div class="usecase"><div class="usecase-num">1</div><div><h4 style="font-size:17px">UPI (the default)</h4><p style="font-size:14px;color:var(--text-3);margin-top:6px;line-height:1.65">The platform holds a funded account (or an escrow-style nodal arrangement) with a banking partner or payout aggregator and fires an API call per reward: beneficiary VPA or account+IFSC, amount, unique reference. NPCI routes the credit in seconds, 24×7 including bank holidays. Cost at trade volumes: <strong>₹1–3 per transaction</strong>. Practical ceiling per transaction is generous for loyalty amounts; the real constraints are partner-side velocity limits and beneficiary-bank downtime windows.</p></div></div>
+      <div class="usecase"><div class="usecase-num">2</div><div><h4 style="font-size:17px">IMPS / NEFT (the fallback)</h4><p style="font-size:14px;color:var(--text-3);margin-top:6px;line-height:1.65">When a member has no active VPA or a UPI credit fails repeatedly, IMPS to account+IFSC settles in seconds at ₹2–5 per transfer; NEFT in batches for larger, non-urgent settlements such as monthly slab payouts to dealers. Every serious platform keeps IMPS as an automatic secondary route — rural and older members disproportionately register bank details rather than VPAs.</p></div></div>
+      <div class="usecase"><div class="usecase-num">3</div><div><h4 style="font-size:17px">Prepaid instruments (PPIs)</h4><p style="font-size:14px;color:var(--text-3);margin-top:6px;line-height:1.65">RBI-regulated wallets and prepaid cards issued by licensed banks and non-banks. Loyalty programs do not need a PPI licence to pay UPI rewards through a banking partner — the PPI route matters when the brand wants a branded stored-value wallet or card. Then RBI's PPI framework applies: minimum-KYC instruments carry low balance ceilings, full-KYC instruments raise them to ₹2 lakh, and interoperability, expiry and escrow rules bind the issuer. Most trade programs avoid this complexity; know it exists so a vendor cannot dress up a wallet liability as a feature.</p></div></div>
+      <div class="usecase"><div class="usecase-num">4</div><div><h4 style="font-size:17px">Brand vouchers and gift cards</h4><p style="font-size:14px;color:var(--text-3);margin-top:6px;line-height:1.65">Third-party gift vouchers (e-commerce, fuel, groceries, gold) delivered as codes over WhatsApp/SMS. Procurement runs at 2–8% discount to face value at volume, and 5–15% of issued vouchers typically lapse unredeemed — both of which quietly reduce true cost per rupee of perceived reward. Fulfilment is instant and no money touches a bank account, which changes both the fraud surface and the optics.</p></div></div>
+      <div class="usecase"><div class="usecase-num">5</div><div><h4 style="font-size:17px">Physical gift catalogues</h4><p style="font-size:14px;color:var(--text-3);margin-top:6px;line-height:1.65">The legacy rail — points redeemed against mixers, watches, gold coins shipped to the member. Still valued for high-tier, high-emotion redemptions (a gold coin at a felicitation beats ₹40,000 in an account, socially), but logistics cost 8–15% of item value and delivery disputes are the top support-ticket generator. Best reserved for the top of a <a href="../solutions/rewards-catalog.html">rewards catalogue</a>, not the daily engine.</p></div></div>
+    </div>
+
+    <h2 class="mt-48" style="font-size:26px">Verification before the money moves: name-match and PAN</h2>
+    <div class="mt-16" style="font-size:16px;line-height:1.75;color:var(--text-2,#334155)">
+      <p>The cheapest fraud to prevent is the payout you never send. Two checks do most of the work:</p>
+      <p class="mt-16"><strong>Beneficiary name-match.</strong> On registration (or first payout), the platform runs a penny-drop or name-lookup: the bank returns the account-holder name for the given VPA/account, and the platform fuzzy-matches it against the member's registered name. This is the decisive mule-account control. The classic ring: one operator registers 200 "electricians" with harvested phone numbers and routes every payout to five UPI handles. A name-match threshold (with manual review on borderline scores, since bank-side name formats vary wildly) collapses the ring at enrolment. Payouts to a VPA whose holder name shares nothing with the member should simply never fire.</p>
+      <p class="mt-16"><strong>PAN capture and validation.</strong> PAN serves two masters: 194R aggregation (below) and identity dedup — one person enrolling five times across schemes shows up the moment PANs collide. Validate PAN format and name against the income-tax lookup at enrolment for high-earning tiers; make PAN mandatory before cumulative earnings reach the ₹20,000 TDS threshold rather than at first scan, so onboarding friction stays low for casual members.</p>
+      <p class="mt-16">Layer on the standard scan-side fraud engine — geo-clustering, velocity caps, device fingerprints, cooling periods on fresh accounts — covered in depth in <a href="loyalty-program-fraud-prevention.html">loyalty program fraud prevention</a>. Payout-side and scan-side controls catch different rings; you need both.</p>
+    </div>
+
+    <h2 class="mt-48" style="font-size:26px">Failure handling: the unglamorous 3–8%</h2>
+    <div class="mt-16" style="font-size:16px;line-height:1.75;color:var(--text-2,#334155)">
+      <p>At scale, 3–8% of payout attempts fail on first try: beneficiary bank down, dormant account, invalid VPA, NPCI timeouts, partner-side throttling. The engineering that separates a serious platform from a demo:</p>
+      <ul class="mt-16">
+        <li><strong>Idempotency.</strong> Every payout carries a unique reference; retries reuse it. Without this, a timeout retried naively becomes a double payment — and double payments at 10,000 transactions a day are a budget haemorrhage nobody notices for a quarter.</li>
+        <li><strong>Status truth, not status hope.</strong> A timeout is not a failure — the money may have moved. The platform must poll the partner's check-status API until a terminal state returns, and treat "deemed approved", gateway-pending and reversal codes correctly. Misclassifying money-moved states as failed, then re-firing, is the classic leakage bug: the member gets paid twice and the books say once.</li>
+        <li><strong>Retry ladder.</strong> Automatic retries at growing intervals (2 min, 30 min, 6 h), then route-switch to IMPS, then park in a manual queue with a WhatsApp nudge asking the member to re-verify bank details. Members should see an honest in-app status — "credited", "processing", "action needed" — because "where is my money" tickets are the top destroyer of program trust.</li>
+        <li><strong>Reversal handling.</strong> Credits that bounce back days later (closed accounts) must re-open the liability and notify the member, not vanish into the bank statement.</li>
+      </ul>
+    </div>
+
+    <h2 class="mt-48" style="font-size:26px">Reconciliation: platform truth vs bank truth</h2>
+    <div class="mt-16" style="font-size:16px;line-height:1.75;color:var(--text-2,#334155)">
+      <p>Every month, someone in finance must prove that what the platform says it paid equals what left the bank. The method: every payout's unique reference must be recoverable from the bank statement narration (insist on this when choosing a banking partner — some rails truncate narrations brutally). Reconciliation then runs three matches:</p>
+      <ul class="mt-16">
+        <li><strong>Success-to-debit:</strong> every platform "success" finds exactly one statement debit. Platform successes with no debit are status bugs overstating spend.</li>
+        <li><strong>Failure-to-absence:</strong> platform "failures" must have no debit — a debit against a "failed" row is either a misclassified success (member paid, books wrong) or leakage.</li>
+        <li><strong>Reversal pairing:</strong> every reversal credit pairs with its original debit; unpaired reversal credits mean members who were told "paid" but never received money.</li>
+      </ul>
+      <p class="mt-16">Unmatched bank debits are the red-alert category: money left the account with no corresponding reward record. Causes range from partner-fee lines and TDS remittances (legitimate, tag them) to compromised API credentials (not legitimate). A program disbursing ₹50 lakh a month should expect reconciliation to surface a 0.5–2% discrepancy band in early months, converging to near-zero once status-code handling matures. Budget the analyst time; this is where leakage hides.</p>
+    </div>
+
+    <h2 class="mt-48" style="font-size:26px">TDS under Section 194R: deduct at the source, not at the audit</h2>
+    <div class="mt-16" style="font-size:16px;line-height:1.75;color:var(--text-2,#334155)">
+      <p>Section 194R requires the benefit provider to deduct <strong>10% TDS once a recipient's cumulative benefits cross ₹20,000 in a financial year</strong> — and "benefits" spans UPI cash, redeemed points, vouchers, gold coins, trips and free goods, aggregated per PAN across every scheme the brand runs. The operational implications:</p>
+      <ul class="mt-16">
+        <li>Track a running benefit ledger per PAN, not per scheme. The electrician who earned ₹15,000 in scan rewards and then won a ₹12,000 scheme prize crossed the threshold mid-year.</li>
+        <li>Deduct from cash payouts directly (pay ₹90 on a ₹100 reward past threshold, remit ₹10). For non-cash benefits (vouchers, gifts, trips), either gross up the benefit or collect the tax before release — the trip winner who must pay ₹5,000 tax to board the flight needs to hear that at win time, not at the airport.</li>
+        <li>Warn members as they approach ₹20,000 and enforce PAN capture before crossing. Quarterly TDS returns need the PAN anyway.</li>
+        <li>Do not "solve" 194R by splitting payouts across family members' accounts on request — that is structuring, and name-match should be blocking it regardless.</li>
+      </ul>
+      <p class="mt-16">Run the numbers for your slab structure in the <a href="../tools/tds-calculator.html">TDS calculator</a>. The full compliance picture is in the <a href="tds-194r-loyalty-programs-guide.html">194R guide for loyalty programs</a>.</p>
+    </div>
+
+    <h2 class="mt-48" style="font-size:26px">Cost per payout — and the batching decision</h2>
+    <div class="mt-16" style="font-size:16px;line-height:1.75;color:var(--text-2,#334155)">
+      <p><strong>Worked example.</strong> A wire brand pays ₹12 average per coil scan, 6 lakh scans a month. Paying every scan individually: 6,00,000 × ₹2 processing = <strong>₹12 lakh a month of pure rails cost</strong> against ₹72 lakh of rewards — a 16.7% overhead. Instead: scans accrue to an in-program wallet, redeemable to UPI at a ₹100 threshold or weekly auto-sweep. Average redemption rises to ~₹140, so the same ₹72 lakh of rewards moves in roughly 51,000 payouts (₹72 lakh ÷ ₹140) costing ~₹1 lakh: <strong>overhead falls from 16.7% to 1.4%</strong> while the member still sees earnings land within days. The design rule: <em>credit instantly, disburse at thresholds</em> — the psychology of instant earning survives, the rails cost does not. Keep the threshold low (₹50–100); high thresholds recreate the old distrust that killed coupon schemes.</p>
+      <p class="mt-16">Full program economics — rewards, rails, platform, field costs — can be modelled in the <a href="../tools/loyalty-program-cost-calculator.html">loyalty program cost calculator</a>.</p>
+    </div>
+
+    <h2 class="mt-48" style="font-size:26px">When vouchers beat cash</h2>
+    <div class="mt-16" style="font-size:16px;line-height:1.75;color:var(--text-2,#334155)">
+      <p>Cash is king with the trade — but four situations favour vouchers:</p>
+      <ul class="mt-16">
+        <li><strong>Budget control.</strong> Voucher breakage (5–15% lapse) plus procurement discounts (2–8%) mean ₹100 of perceived reward costs ₹80–93. Cash costs ₹100 plus rails, always.</li>
+        <li><strong>194R optics.</strong> Cash rewards to trade partners look like disguised margin and attract scrutiny; structured voucher and merchandise programs read as marketing spend. Tax treatment under 194R is the same — the optics with the trade's own accountants and with dealer principals differ.</li>
+        <li><strong>Perceived value.</strong> A ₹500 gold-jewellery voucher at a festival, or a family-brand voucher an influencer hands to his wife, carries emotional weight ₹400 of UPI does not. Festive windows are where voucher mixes spike — see the gifting economics in <a href="diwali-corporate-gifting-channel-partners.html">Diwali gifting for channel partners</a>.</li>
+        <li><strong>Audience steering.</strong> Consumer-facing warranty programs and one-time promotions tolerate vouchers well; habitual trade earners do not. A practical mix for trade programs: 80–90% of value on UPI, vouchers and merchandise reserved for tier bonuses, festivals and felicitations.</li>
+      </ul>
+    </div>
+
+    <h2 class="mt-48" style="font-size:26px">Frequently asked questions</h2>
+    <div class="mt-16">
+      <div class="feat-card" style="margin-top:14px"><h3 style="font-size:17px">How fast is a UPI reward payout after a QR scan?</h3><p style="font-size:14px;margin-top:8px;color:var(--text-3);line-height:1.6">Under normal NPCI conditions, 5–30 seconds from validated scan to money in the recipient's bank account. The platform validates the code, applies fraud rules, then fires a payout API call to its banking partner, which pushes an UPI credit to the beneficiary's VPA or account. Failures and bank downtime move a small percentage of transactions into a retry queue that settles within minutes to hours.</p></div>
+      <div class="feat-card" style="margin-top:14px"><h3 style="font-size:17px">What does a UPI payout cost per transaction?</h3><p style="font-size:14px;margin-top:8px;color:var(--text-3);line-height:1.6">Banking partners and payout aggregators typically charge ₹1–3 per UPI transfer at trade-program volumes, with IMPS slightly higher (₹2–5). On a ₹25 average reward, that is a 4–12% processing overhead — which is why platforms batch micro-earnings into wallet balances and let users redeem at thresholds like ₹50 or ₹100 instead of paying out every scan.</p></div>
+      <div class="feat-card" style="margin-top:14px"><h3 style="font-size:17px">Why do loyalty platforms do name-match checks before paying?</h3><p style="font-size:14px;margin-top:8px;color:var(--text-3);line-height:1.6">Name-match compares the beneficiary name returned by the bank against the registered member's name and PAN. It is the single most effective mule-account control: fraud rings register hundreds of member accounts but route payouts to a handful of operator UPI handles. A fuzzy-match threshold with manual review on mismatches stops most organised leakage before money leaves.</p></div>
+      <div class="feat-card" style="margin-top:14px"><h3 style="font-size:17px">How does TDS under Section 194R apply to UPI reward payouts?</h3><p style="font-size:14px;margin-top:8px;color:var(--text-3);line-height:1.6">Once a recipient's cumulative benefits — cash payouts, redeemed points, vouchers, gifts, trips — cross ₹20,000 in a financial year, the brand must deduct 10% TDS on further benefits. The platform must aggregate across all schemes per PAN, deduct at payout, and feed the quarterly TDS return. Ignoring this is the most common compliance gap in spreadsheet-run programs.</p></div>
+      <div class="feat-card" style="margin-top:14px"><h3 style="font-size:17px">When do vouchers make more sense than UPI cash?</h3><p style="font-size:14px;margin-top:8px;color:var(--text-3);line-height:1.6">Vouchers win when the brand wants budget control (unredeemed vouchers lapse, cash never does), softer 194R optics for borderline benefit values, aspirational perceived value (a ₹500 brand voucher can feel bigger than ₹400 cash), or category steering. Cash wins for trade audiences who treat rewards as income — retailers and influencers overwhelmingly prefer UPI, and forcing vouchers on them suppresses participation.</p></div>
+      <div class="feat-card" style="margin-top:14px"><h3 style="font-size:17px">How should payout data be reconciled against bank statements?</h3><p style="font-size:14px;margin-top:8px;color:var(--text-3);line-height:1.6">Every payout needs a unique transaction reference stored in the platform and echoed in the bank statement narration. Monthly reconciliation matches platform records to statement lines three ways: successful payouts that debited, failures that must not have debited, and reversals that credited back. Unmatched debits are leakage until proven otherwise; unmatched platform successes are status bugs that overstate spend.</p></div>
+      <div class="feat-card" style="margin-top:14px"><h3 style="font-size:17px">What are prepaid instruments (PPIs) and do loyalty programs need one?</h3><p style="font-size:14px;margin-top:8px;color:var(--text-3);line-height:1.6">PPIs are RBI-regulated wallets and prepaid cards issued by licensed entities. A loyalty program does not need its own PPI licence if it pays rewards directly to bank accounts via UPI/IMPS through a banking partner, or issues third-party gift vouchers within their terms. A PPI partner becomes relevant when the brand wants a stored-value wallet with its own card — then RBI KYC limits and interoperability rules apply.</p></div>
+    </div>
+
+    <div class="mt-48 reveal cta-banner">
+      <h3>Payouts that survive an audit</h3>
+      <p>Unotag runs instant UPI and IMPS rewards with name-match verification, idempotent retries, automated bank reconciliation and per-PAN 194R deduction built into the payout engine.</p>
+      <div class="row mt-24" style="justify-content:center"><a class="btn btn-light" href="../contact.html">Talk to Sales →</a><a class="btn btn-ghost" href="../tools/tds-calculator.html">Try the TDS calculator</a></div>
+    </div>
+
+    <h2 class="mt-48" style="font-size:22px">Related reading</h2>
+    <div class="grid-3 mt-24">
+      <a class="card" href="tds-194r-loyalty-programs-guide.html" style="display:block"><span class="eyebrow" style="font-size:11px">Compliance</span><h4 style="margin-top:10px;font-size:16px">TDS 194R Guide for Loyalty Programs</h4><div style="margin-top:12px;color:var(--accent-2);font-size:13px;font-weight:600">Read →</div></a>
+      <a class="card" href="loyalty-program-fraud-prevention.html" style="display:block"><span class="eyebrow" style="font-size:11px">Fraud Control</span><h4 style="margin-top:10px;font-size:16px">Loyalty Program Fraud Prevention</h4><div style="margin-top:12px;color:var(--accent-2);font-size:13px;font-weight:600">Read →</div></a>
+      <a class="card" href="loyalty-points-vs-instant-cashback.html" style="display:block"><span class="eyebrow" style="font-size:11px">Program Design</span><h4 style="margin-top:10px;font-size:16px">Loyalty Points vs Instant Cashback</h4><div style="margin-top:12px;color:var(--accent-2);font-size:13px;font-weight:600">Read →</div></a>
+      <a class="card" href="digital-scratch-cards-vs-in-pack-coupons.html" style="display:block"><span class="eyebrow" style="font-size:11px">Program Design</span><h4 style="margin-top:10px;font-size:16px">Digital Scratch Cards vs In-Pack Coupons</h4><div style="margin-top:12px;color:var(--accent-2);font-size:13px;font-weight:600">Read →</div></a>
+      <a class="card" href="loyalty-rewards-catalog-design.html" style="display:block"><span class="eyebrow" style="font-size:11px">Rewards</span><h4 style="margin-top:10px;font-size:16px">Loyalty Rewards Catalogue Design</h4><div style="margin-top:12px;color:var(--accent-2);font-size:13px;font-weight:600">Read →</div></a>
+      <a class="card" href="../solutions/rewards-catalog.html" style="display:block"><span class="eyebrow" style="font-size:11px">Platform</span><h4 style="margin-top:10px;font-size:16px">Unotag Rewards Catalogue</h4><div style="margin-top:12px;color:var(--accent-2);font-size:13px;font-weight:600">Explore →</div></a>
+    </div>
+  </div>
+</section>
+</article>
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div><div class="nav-logo" style="font-size:22px"><span class="nav-logo-mark"></span><span>unotag</span></div><p style="font-size:14px;margin-top:16px;max-width:280px;color:#94A3B8">Channel loyalty, incentives and AI transformation — built for Indian enterprises.</p></div>
+      <div><h5>Industries</h5><ul><li><a href="../industries/building-materials.html">Building Materials</a></li><li><a href="../industries/fmcg.html">FMCG</a></li><li><a href="../industries/electronics.html">Electronics</a></li><li><a href="../industries/automotive.html">Automotive Parts</a></li><li><a href="../industries/pharmaceuticals.html">Pharmaceuticals</a></li><li><a href="../industries/cosmetics.html">Cosmetics</a></li><li><a href="../industries/chemicals-fertilizers.html">Chemicals &amp; Fertilizers</a></li><li><a href="../industries/apparel-hosiery.html">Apparel &amp; Hosiery</a></li></ul></div>
+      <div><h5>Platform</h5><ul><li><a href="../features/qr-programs.html">QR Programs</a></li><li><a href="../features/invoice-incentives.html">Invoice Incentives</a></li><li><a href="../features/dealer-incentives.html">Dealer Incentives</a></li><li><a href="../features/dealer-ordering.html">Dealer Ordering</a></li><li><a href="../features/ai-tools.html">AI &amp; Voice</a></li><li><a href="../features/whatsapp-portal.html">WhatsApp Portal</a></li></ul></div>
+      <div><h5>Solutions</h5><ul><li><a href="../solutions/retailer-loyalty-program.html">Retailer Loyalty</a></li><li><a href="../solutions/influencer-loyalty-program.html">Influencer Loyalty</a></li><li><a href="../solutions/anti-counterfeit.html">Anti-Counterfeit</a></li><li><a href="../solutions/supply-chain-traceability.html">Traceability</a></li><li><a href="../solutions/digital-warranty-management.html">Digital Warranty</a></li><li><a href="../solutions/sales-incentive-programs.html">Sales Incentives</a></li><li><a href="../solutions/channel-partner-engagement.html">Partner Engagement</a></li></ul></div>
+      <div><h5>Company</h5><ul><li><a href="../about.html">About</a></li><li><a href="../pricing.html">Pricing</a></li><li><a href="../careers.html">Careers</a></li><li><a href="../contact.html">Contact</a></li><li><a href="../blog/index.html">Blog</a></li><li><a href="../case-studies/index.html">Case Studies</a></li><li><a href="../tools/index.html">Free Tools</a></li><li><a href="../glossary/index.html">Glossary</a></li><li><a href="../privacy.html">Privacy</a></li><li><a href="../terms.html">Terms</a></li><li><a href="../security.html">Security</a></li></ul></div>
+    </div>
+    <div class="footer-bottom"><span>© 2026 Unotag Technologies Pvt Ltd</span><span>support@unomok.com</span></div>
+  </div>
+</footer>
+<script src="../assets/site.js"></script>
+</body></html>

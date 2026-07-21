@@ -1,0 +1,240 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"/><meta name="viewport" content="width=device-width,initial-scale=1"/>
+<title>Loyalty Program Launch Checklist — 90-Day Interactive Checklist for Channel Programs | Unotag</title>
+<meta name="description" content="Free interactive 90-day launch checklist for Indian channel loyalty programs: strategy, reward economics, TDS 194R review, QR serialisation, KYC, pilot design, war room and hypercare — 40+ expert steps with your progress saved in the browser."/>
+<meta name="keywords" content="loyalty program launch checklist, channel loyalty program launch plan, retailer loyalty program checklist, dealer scheme launch plan, QR loyalty program rollout, trade scheme launch checklist India, loyalty program implementation plan, 90 day loyalty launch, TDS 194R loyalty program"/>
+<link rel="canonical" href="https://unotags.com/tools/launch-checklist.html"/>
+<meta property="og:title" content="Loyalty Program Launch Checklist — 90-Day Interactive Checklist for Channel Programs | Unotag"/>
+<meta property="og:description" content="40+ expert steps across Strategy, Build, Pilot and Launch — the exact sequence Indian brands follow to take a channel loyalty program live in 90 days. Progress saves automatically."/>
+<meta property="og:url" content="https://unotags.com/tools/launch-checklist.html"/>
+<meta property="og:type" content="website"/>
+<meta property="og:site_name" content="Unotag"/>
+<meta property="og:image" content="https://unotags.com/assets/unotag-logo.jpg"/>
+<meta name="twitter:card" content="summary_large_image"/>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Loyalty Program Launch Checklist", "url": "https://unotags.com/tools/launch-checklist.html", "applicationCategory": "BusinessApplication", "operatingSystem": "Web", "description": "Free interactive 90-day launch checklist for channel loyalty programs in India — 40+ steps across strategy and design, build, pilot and launch-and-scale, with progress saved locally in the browser.", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "INR"}, "provider": {"@type": "Organization", "name": "Unotag", "url": "https://unotags.com/"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://unotags.com/"}, {"@type": "ListItem", "position": 2, "name": "Tools", "item": "https://unotags.com/tools/"}, {"@type": "ListItem", "position": 3, "name": "Loyalty Program Launch Checklist", "item": "https://unotags.com/tools/launch-checklist.html"}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How long does it take to launch a channel loyalty program in India?", "acceptedAnswer": {"@type": "Answer", "text": "With a modern platform, 90 days from kick-off to scaled launch is realistic: roughly 3 weeks of strategy and design, 4 weeks of build (QR serialisation, KYC, comms, fraud rules), 3-4 weeks of district pilot, then a staged national launch with a war room and hypercare."}}, {"@type": "Question", "name": "What is the most commonly missed step before launch?", "acceptedAnswer": {"@type": "Answer", "text": "The TDS 194R and compliance review. Since July 2022, benefits and perquisites to channel partners above ₹20,000 per recipient per financial year attract 10% TDS under Section 194R — reward economics, gross-up policy and PAN collection must be designed before launch, not after."}}, {"@type": "Question", "name": "Should I pilot before a national launch?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. A 3-4 week pilot in 2-3 districts with matched control districts is the cheapest insurance you can buy: it validates scan rates, payout success, fraud rules and field training before you commit national reward budget and pan-India QR printing."}}]}</script>
+<link rel="icon" type="image/svg+xml" href="../favicon.svg"/>
+<link rel="preconnect" href="https://fonts.googleapis.com"/><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;600&display=swap" rel="stylesheet"/>
+<link rel="stylesheet" href="../assets/styles.css"/><link rel="stylesheet" href="../assets/pages.css"/>
+<style>
+.progress-shell{background:#fff;border:1px solid var(--line);border-radius:14px;padding:22px;box-shadow:var(--shadow-card)}
+.progress-track{height:10px;border-radius:999px;background:var(--bg-2);border:1px solid var(--line);overflow:hidden}
+.progress-fill{height:100%;border-radius:999px;background:linear-gradient(90deg,#4F46E5,#818CF8);width:0%;transition:width .35s ease}
+.progress-pct{font-family:'JetBrains Mono',monospace;font-weight:700;color:var(--accent);font-size:26px;letter-spacing:-0.02em}
+.phase{background:#fff;border:1px solid var(--line);border-radius:14px;box-shadow:var(--shadow-card);margin-top:22px;overflow:hidden}
+.phase-head{padding:20px 22px;border-bottom:1px solid var(--line);background:var(--bg-2)}
+.phase-head h3{font-size:17px}
+.phase-days{font-size:11px;text-transform:uppercase;letter-spacing:0.1em;color:var(--text-3);font-weight:700}
+.phase-count{font-family:'JetBrains Mono',monospace;font-size:13px;font-weight:600;color:var(--text-2)}
+.phase-track{height:6px;border-radius:999px;background:#fff;border:1px solid var(--line);overflow:hidden;margin-top:12px}
+.phase-fill{height:100%;background:linear-gradient(90deg,#0D9488,#2DD4BF);width:0%;transition:width .35s ease}
+.check-item{display:flex;gap:14px;padding:15px 22px;border-top:1px solid var(--line);align-items:flex-start;cursor:pointer}
+.check-item:first-of-type{border-top:none}
+.check-item:hover{background:var(--bg-2)}
+.check-item input[type=checkbox]{width:19px;height:19px;margin-top:2px;accent-color:#4F46E5;flex:0 0 auto;cursor:pointer}
+.check-title{font-size:14.5px;font-weight:700;color:var(--ink);line-height:1.4}
+.check-desc{font-size:13px;color:var(--text-3);margin-top:4px;line-height:1.55}
+.check-item.done .check-title{color:var(--text-3);text-decoration:line-through;text-decoration-thickness:1px}
+.btn-reset{border:1px solid var(--line);background:#fff;color:var(--text-2);border-radius:10px;padding:10px 18px;font-family:inherit;font-size:13.5px;font-weight:700;cursor:pointer}
+.btn-reset:hover{border-color:#FCA5A5;color:#B91C1C}
+.note{font-size:13px;color:var(--text-3);line-height:1.6;background:var(--bg-2);border:1px solid var(--line);border-radius:10px;padding:14px 16px}
+</style>
+<script defer src="/_vercel/insights/script.js"></script>
+</head><body data-screen-label="Tools · Loyalty Program Launch Checklist">
+<nav class="nav">
+  <div class="nav-inner">
+    <a class="nav-logo" href="../index.html"><span class="nav-logo-mark"></span><span>unotag</span></a>
+    <div class="nav-links">
+      <div class="nav-dropdown">
+        <span class="nav-dropdown-trigger">Industries <svg width="10" height="10" viewBox="0 0 12 12" fill="none"><path d="M3 4.5L6 7.5L9 4.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></span>
+        <div class="nav-dropdown-menu">
+          <a class="nav-dd-item" href="../industries/building-materials.html"><div class="nav-dd-icon"></div><div><div class="nav-dd-title">Building Materials</div><div class="nav-dd-sub">Paints, cement, tiles, plywood</div></div></a>
+          <a class="nav-dd-item" href="../industries/fmcg.html"><div class="nav-dd-icon"></div><div><div class="nav-dd-title">FMCG</div><div class="nav-dd-sub">Food, personal care, household</div></div></a>
+          <a class="nav-dd-item" href="../industries/electronics.html"><div class="nav-dd-icon"></div><div><div class="nav-dd-title">Electronics</div><div class="nav-dd-sub">Appliances, devices, components</div></div></a>
+          <a class="nav-dd-item" href="../industries/automotive.html"><div class="nav-dd-icon"></div><div><div class="nav-dd-title">Automotive Parts</div><div class="nav-dd-sub">Lubricants, batteries, tyres, spares</div></div></a>
+          <a class="nav-dd-item" href="../industries/pharmaceuticals.html"><div class="nav-dd-icon"></div><div><div class="nav-dd-title">Pharmaceuticals</div><div class="nav-dd-sub">Chemists, stockists, OTC</div></div></a>
+          <a class="nav-dd-item" href="../industries/cosmetics.html"><div class="nav-dd-icon"></div><div><div class="nav-dd-title">Cosmetics</div><div class="nav-dd-sub">Salons, advisors, counters</div></div></a>
+          <a class="nav-dd-item" href="../industries/chemicals-fertilizers.html"><div class="nav-dd-icon"></div><div><div class="nav-dd-title">Chemicals &amp; Fertilizers</div><div class="nav-dd-sub">Agro-dealers, krishi kendras</div></div></a>
+          <a class="nav-dd-item" href="../industries/apparel-hosiery.html"><div class="nav-dd-icon"></div><div><div class="nav-dd-title">Apparel &amp; Hosiery</div><div class="nav-dd-sub">MBOs, wholesalers, EBOs</div></div></a>
+        </div>
+      </div>
+      <a href="../features/qr-programs.html">Platform</a>
+      <a href="../pricing.html">Pricing</a>
+      <a href="../about.html">About</a>
+      <a href="../careers.html">Careers</a>
+      <a href="../blog/index.html">Blog</a>
+      <a href="../case-studies/index.html">Case Studies</a>
+      <a class="btn btn-primary" style="padding:10px 18px;font-size:14px" href="../contact.html">Talk to Sales</a>
+    </div>
+  </div>
+</nav>
+
+<section class="page-hero"><div class="container">
+  <div class="breadcrumb"><a href="../index.html">Home</a><span class="breadcrumb-sep">/</span><a href="index.html">Tools</a><span class="breadcrumb-sep">/</span><span style="color:var(--text)">Launch Checklist</span></div>
+  <div style="max-width:820px;position:relative;z-index:1">
+    <span class="eyebrow"><span class="eyebrow-dot"></span> Free tool</span>
+    <h1 class="mt-24">The 90-day loyalty program <span class="gtext">launch checklist.</span></h1>
+    <p class="lead mt-24">Every step Indian brands actually follow to take a channel loyalty program from idea to scaled launch — strategy, reward economics, TDS 194R, QR serialisation, pilot districts, war room. Tick items off as you go; your progress is saved in this browser.</p>
+  </div>
+</div></section>
+
+<section class="section" style="padding:64px 0 100px"><div class="container" style="max-width:900px">
+
+  <div class="progress-shell">
+    <div style="display:flex;justify-content:space-between;align-items:baseline;gap:16px;flex-wrap:wrap">
+      <div>
+        <div style="font-size:12px;text-transform:uppercase;letter-spacing:0.1em;color:var(--text-3);font-weight:700">Overall progress</div>
+        <div class="progress-pct" style="margin-top:6px"><span id="overallPct">0</span>% <span style="font-size:14px;color:var(--text-3);font-weight:600;font-family:'Plus Jakarta Sans',sans-serif" id="overallCount"></span></div>
+      </div>
+      <button class="btn-reset" id="resetBtn" type="button">Reset checklist</button>
+    </div>
+    <div class="progress-track mt-16"><div class="progress-fill" id="overallFill"></div></div>
+  </div>
+
+  <div id="phases"></div>
+
+  <div class="note mt-24">Timelines assume a configurable platform like Unotag (sandbox in 48 hours) rather than custom development, which typically adds 3-6 months. Days overlap deliberately — Build starts while Strategy sign-offs close, and Launch prep starts during Pilot.</div>
+
+  <div class="mt-48 cta-banner" style="padding:44px 40px">
+    <h3 style="color:#fff;font-size:22px">Want a partner who has run this checklist 100+ times?</h3>
+    <p style="color:#CBD5E1;margin:12px auto 0;max-width:520px;font-size:15px">Unotag mirrors your channel, schemes and payouts in a sandbox within 48 hours — and walks the launch with you, from serialisation trials to war-room dashboards.</p>
+    <div class="row mt-24" style="justify-content:center"><a class="btn" style="background:var(--accent,#4338CA);color:#fff" href="../contact.html">Talk to Sales →</a></div>
+  </div>
+
+  <h2 class="mt-48" style="font-size:22px">Go deeper on each phase</h2>
+  <div class="grid-3 mt-24">
+    <a class="card" href="../blog/loyalty-program-budget-planning.html" style="display:block"><h4>Loyalty Program Budget Planning</h4><p style="font-size:14px;margin-top:8px">How to size rewards, platform and printing lines before you ask for sign-off.</p><div style="margin-top:14px;color:var(--accent-2);font-size:14px;font-weight:600">Read →</div></a>
+    <a class="card" href="slab-designer.html" style="display:block"><h4>Scheme Slab Designer</h4><p style="font-size:14px;margin-top:8px">Design purchase slabs with healthy marginal payout rates — before Strategy sign-off.</p><div style="margin-top:14px;color:var(--accent-2);font-size:14px;font-weight:600">Open tool →</div></a>
+    <a class="card" href="tds-calculator.html" style="display:block"><h4>TDS 194R Calculator</h4><p style="font-size:14px;margin-top:8px">Check TDS applicability on channel rewards and compute the gross-up cost.</p><div style="margin-top:14px;color:var(--accent-2);font-size:14px;font-weight:600">Open tool →</div></a>
+  </div>
+
+</div></section>
+
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div><div class="nav-logo" style="font-size:22px"><span class="nav-logo-mark"></span><span>unotag</span></div><p style="font-size:14px;margin-top:16px;max-width:280px">Channel loyalty, incentives and AI transformation — built for Indian enterprises.</p></div>
+      <div><h5>Industries</h5><ul><li><a href="../industries/building-materials.html">Building Materials</a></li><li><a href="../industries/fmcg.html">FMCG</a></li><li><a href="../industries/electronics.html">Electronics</a></li><li><a href="../industries/automotive.html">Automotive Parts</a></li><li><a href="../industries/pharmaceuticals.html">Pharmaceuticals</a></li><li><a href="../industries/cosmetics.html">Cosmetics</a></li><li><a href="../industries/chemicals-fertilizers.html">Chemicals &amp; Fertilizers</a></li><li><a href="../industries/apparel-hosiery.html">Apparel &amp; Hosiery</a></li></ul></div>
+      <div><h5>Platform</h5><ul><li><a href="../features/qr-programs.html">QR Programs</a></li><li><a href="../features/invoice-incentives.html">Invoice Incentives</a></li><li><a href="../features/dealer-incentives.html">Dealer Incentives</a></li><li><a href="../features/dealer-ordering.html">Dealer Ordering</a></li><li><a href="../features/ai-tools.html">AI &amp; Voice</a></li><li><a href="../features/whatsapp-portal.html">WhatsApp Portal</a></li></ul></div>
+      <div><h5>Solutions</h5><ul><li><a href="../solutions/retailer-loyalty-program.html">Retailer Loyalty</a></li><li><a href="../solutions/influencer-loyalty-program.html">Influencer Loyalty</a></li><li><a href="../solutions/anti-counterfeit.html">Anti-Counterfeit</a></li><li><a href="../solutions/supply-chain-traceability.html">Traceability</a></li><li><a href="../solutions/digital-warranty-management.html">Digital Warranty</a></li><li><a href="../solutions/sales-incentive-programs.html">Sales Incentives</a></li><li><a href="../solutions/channel-partner-engagement.html">Partner Engagement</a></li></ul></div>
+      <div><h5>Company</h5><ul><li><a href="../about.html">About</a></li><li><a href="../pricing.html">Pricing</a></li><li><a href="../careers.html">Careers</a></li><li><a href="../contact.html">Contact</a></li><li><a href="../blog/index.html">Blog</a></li><li><a href="../case-studies/index.html">Case Studies</a></li><li><a href="index.html">Free Tools</a></li><li><a href="../glossary/index.html">Glossary</a></li><li><a href="../privacy.html">Privacy</a></li><li><a href="../terms.html">Terms</a></li><li><a href="../security.html">Security</a></li></ul></div>
+    </div>
+    <div class="footer-bottom"><span>© 2026 Unotag Technologies Pvt Ltd</span><span>support@unomok.com</span></div>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var KEY='unotag-launch-checklist-v1';
+  var PHASES=[
+    {name:'Phase 1 · Strategy &amp; Design',days:'Days 1–21',items:[
+      ['obj','Define 2–3 measurable objectives','Pick from: volume uplift, premium-mix shift, counterfeit reduction, channel data capture. A program chasing five goals hits none.'],
+      ['aud','Choose audience tiers and eligibility','Decide who earns — dealers, retailers/sub-dealers, electricians/painters/mechanics — and whether tiers stack or exclude each other.'],
+      ['universe','Map the counter universe','Estimate reachable counters and influencers per state from distributor beat lists; this number drives budget, KYC load and field-team sizing.'],
+      ['econ','Set reward economics','Benchmark: 1–4% of unit value per scan, landing at 10–30% of the counter’s per-unit margin. Below that band the reward is ignored; above it, gamed.'],
+      ['earnmodel','Choose the earning model','QR scan-to-earn (verified, fraud-resistant) vs invoice upload vs distributor claims. Verified earning outperforms claim-based schemes materially.'],
+      ['slabs','Design slabs and bonus structures','Purchase slabs, milestone bonuses, festive multipliers. Check marginal payout rates at every slab edge before sign-off.'],
+      ['budget','Model total budget and get sign-off','Three lines: reward outflow (largest), platform fee (₹30,000–₹3,00,000/month by MAU), QR printing (₹0.02–₹0.25/unit). Add 10% contingency.'],
+      ['tds','Complete the TDS 194R and compliance review','Rewards above ₹20,000 per recipient per FY attract 10% TDS under Section 194R. Decide gross-up vs deduction, PAN collection, and lottery-law positioning of any lucky draws.'],
+      ['fraud0','Run a fraud-risk assessment','List the ways your channel could game the design — bill-pooling, dealer self-scanning, code harvesting from unsold stock — and note the control for each.'],
+      ['kpi','Freeze KPIs and success gates','Scan rate, enrolment, payout success rate, uplift vs control. Write the numbers down now; gates decided after results are not gates.'],
+      ['brand','Name the program and create its identity','A memorable vernacular-friendly name and visual identity that the trade will actually say out loud to peers.']
+    ]},
+    {name:'Phase 2 · Build',days:'Days 15–45',items:[
+      ['platform','Select the platform and open a sandbox','Configurable loyalty platforms stand up a mirrored sandbox in days; custom builds take months. Evaluate on payout rails, fraud engine and vernacular support.'],
+      ['qr','Run QR serialisation trials with your printer','Test unique-code print on the actual packaging line — inline print, TIJ or labels — and verify scannability after lamination, curvature and warehouse abrasion.'],
+      ['skumap','Map SKUs to points','Configure reward value per SKU — weight hero and premium SKUs higher to drive mix, not just volume. Pilot with 5–20 hero SKUs before extending.'],
+      ['kyc','Build KYC and onboarding flows','Mobile-OTP signup, PAN capture (needed for 194R), UPI handle verification via penny drop, and role tagging (retailer vs influencer) at enrolment.'],
+      ['payout','Configure payout rails and failure handling','Instant UPI payout is the single biggest driver of engagement. Define retry logic, failure queues and reconciliation for the 2–5% of transfers that bounce.'],
+      ['comms','Set up WhatsApp and vernacular communications','Enrolment nudges, scan confirmations, payout receipts and scheme reminders in the user’s language — Hindi plus regional languages for field audiences.'],
+      ['catalog','Configure the reward catalog','UPI cash converts best for trade audiences; add goods, vouchers and milestone gifts for aspiration. Price catalog items honestly against point value.'],
+      ['fraudrules','Configure fraud rules','Velocity limits per user/day, geo-fencing against dealer-counter clusters, duplicate-device detection, and caps that make bulk self-scanning uneconomic.'],
+      ['dash','Build dashboards for sales and leadership','State/district scan heatmaps, enrolment funnels, payout status and scheme cost burn — live, not month-end Excel.'],
+      ['tandc','Publish T&amp;C and get legal vetting','Eligibility, earning rules, reward validity, TDS treatment, and the brand’s right to withhold payouts on verified fraud — vetted before a single counter enrols.'],
+      ['support','Stand up the helpline','A phone/WhatsApp support line with agents briefed on enrolment, scan failures and payout queries — most launch-week tickets are these three.'],
+      ['trainmat','Prepare field training material','One-page vernacular leaflets, a 2-minute demo video and an FAQ script for the sales team — the field force sells the program before the trade uses it.']
+    ]},
+    {name:'Phase 3 · Pilot',days:'Days 40–65',items:[
+      ['districts','Select 2–3 pilot districts','Pick districts that represent your channel mix — one strong, one average, one competitive-pressure market — not just your best territory.'],
+      ['control','Define matched control districts','Comparable districts with no program. Without a control you will never separate program uplift from season and market noise.'],
+      ['seed','Print and seed pilot stock','Serialise pilot-quantity stock, push through the pilot distributors, and physically verify codes scan at the counter before training day.'],
+      ['train','Train the field team and run enrolment drives','Beat-wise enrolment targets per sales rep, on-the-spot KYC help, and a first-scan-bonus to get every enrolled counter to experience a payout.'],
+      ['monitor','Monitor scan and enrolment weekly','Watch scan rate (influencer 20–45%, retailer 10–25% of units), enrolment vs universe and payout success. Diagnose weekly, not at pilot end.'],
+      ['firstpayout','Verify the first payout cycle end-to-end','Follow real users from scan to bank credit. Payout friction found here costs a district; found at national scale it costs the program.'],
+      ['fraudreview','Review fraud signals from pilot data','Bulk-scan clusters at dealer locations, midnight scan spikes, single-device multi-user patterns — tune rules while the blast radius is small.'],
+      ['gates','Hold the go/no-go gate review','Compare pilot vs control against the gates frozen in Phase 1. Pass: scale. Miss: fix design and re-pilot — never scale a broken pilot on hope.']
+    ]},
+    {name:'Phase 4 · Launch &amp; Scale',days:'Days 60–90',items:[
+      ['tradecomms','Ship the trade communication pack','Launch letters to distributors, counter-top standees, WhatsApp broadcast sequences and a scheme one-pager the sales team can forward.'],
+      ['enrol','Run enrolment drives at scale','District-wise launch weeks with rep-level enrolment targets and leaderboards; enrolment in the first 30 days predicts program-lifetime engagement.'],
+      ['warroom','Open a launch war room','Daily 30-minute stand-up for the first 2 weeks: enrolment, scan rate, payout failures, support tickets, fraud alerts — with owners and same-day fixes.'],
+      ['leadershipdash','Put dashboards in front of leadership','Weekly scheme-health snapshot to the CXO sponsor: burn vs budget, uplift vs control, state league tables. Visible programs keep their funding.'],
+      ['hypercare','Run 30 days of hypercare','Elevated support staffing, payout-failure SLAs in hours not days, and proactive outreach to enrolled-but-inactive counters.'],
+      ['weeklyreview','Institute the weekly scheme-health review','Standing review of scan rate, cost per incremental sale, fraud flags and slab distribution — schemes drift; unreviewed schemes drift expensively.'],
+      ['fieldincent','Incentivise the field force on activation','Pay reps on active scanners, not enrolment forms — enrolment without a first scan is a vanity metric.'],
+      ['month1','Publish the Month-1 review vs gates','Honest read-out against the Phase 1 gates, with control-district comparison and a costed list of design tweaks.'],
+      ['scale2','Lock the scale roadmap','Phase-2 SKU extensions, new states, tier upgrades and festive calendar alignment — planned from data, funded from demonstrated ROI.']
+    ]}
+  ];
+
+  var $=function(id){return document.getElementById(id)};
+  var state={};
+  try{state=JSON.parse(localStorage.getItem(KEY)||'{}')||{}}catch(e){state={}}
+
+  var total=0; PHASES.forEach(function(p){total+=p.items.length});
+
+  var h='';
+  PHASES.forEach(function(p,pi){
+    h+='<div class="phase"><div class="phase-head">';
+    h+='<div style="display:flex;justify-content:space-between;align-items:baseline;gap:12px;flex-wrap:wrap"><div><div class="phase-days">'+p.days+'</div><h3 style="margin-top:4px">'+p.name+'</h3></div><span class="phase-count" id="pc'+pi+'"></span></div>';
+    h+='<div class="phase-track"><div class="phase-fill" id="pf'+pi+'"></div></div></div>';
+    p.items.forEach(function(it){
+      h+='<label class="check-item" id="row-'+it[0]+'"><input type="checkbox" data-id="'+it[0]+'" data-phase="'+pi+'"'+(state[it[0]]?' checked':'')+'/><span><span class="check-title">'+it[1]+'</span><span class="check-desc" style="display:block">'+it[2]+'</span></span></label>';
+    });
+    h+='</div>';
+  });
+  $('phases').innerHTML=h;
+
+  function update(){
+    var done=0;
+    PHASES.forEach(function(p,pi){
+      var pd=0;
+      p.items.forEach(function(it){
+        var on=!!state[it[0]];
+        if(on)pd++;
+        $('row-'+it[0]).classList.toggle('done',on);
+      });
+      done+=pd;
+      $('pc'+pi).textContent=pd+' / '+p.items.length;
+      $('pf'+pi).style.width=(pd/p.items.length*100)+'%';
+    });
+    $('overallPct').textContent=Math.round(done/total*100);
+    $('overallCount').textContent='· '+done+' of '+total+' steps done';
+    $('overallFill').style.width=(done/total*100)+'%';
+  }
+
+  $('phases').addEventListener('change',function(e){
+    var t=e.target;
+    if(t&&t.dataset&&t.dataset.id){
+      if(t.checked)state[t.dataset.id]=1;else delete state[t.dataset.id];
+      try{localStorage.setItem(KEY,JSON.stringify(state))}catch(err){}
+      update();
+    }
+  });
+
+  $('resetBtn').addEventListener('click',function(){
+    if(!confirm('Clear all ticked items and start over?'))return;
+    state={};
+    try{localStorage.removeItem(KEY)}catch(err){}
+    var boxes=document.querySelectorAll('#phases input[type=checkbox]');
+    for(var i=0;i<boxes.length;i++)boxes[i].checked=false;
+    update();
+  });
+
+  update();
+})();
+</script>
+<script src="../assets/site.js"></script>
+</body></html>

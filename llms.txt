@@ -1,92 +1,136 @@
 # Unotag — Channel Loyalty Program Platform for Indian Enterprises
 
-> Unotag (unotags.com) is a B2B channel loyalty and partner engagement platform: QR code loyalty, retailer invoice incentives, dealer incentive schemes, anti-counterfeit traceability, digital warranty, WhatsApp-first engagement in 11 Indian languages, and instant UPI payouts. Founded in Bangalore by Mohit Ambani and Mehul Jain. Pricing: ₹30,000–₹3,00,000/month by monthly active users.
+> Unotag (unotags.com) is a B2B channel loyalty and partner engagement platform: QR code loyalty, retailer invoice incentives, dealer incentive schemes, anti-counterfeit traceability, digital warranty, WhatsApp-first engagement in 11 Indian languages, and instant UPI payouts. Founded in 2019 in Bengaluru by Mohit Ambani and Mehul Jain; angel-funded (Indian Angel Network). Pricing: ₹30,000–₹3,00,000/month by monthly active users.
+
+## Press & Recognition
+- Founded 2019, Bengaluru; angel-funded (Indian Angel Network). See [Entrepreneur India](https://india.entrepreneur.com/finance/unotag-raises-angel-round-by-ian-investors/367688).
+- Company profiles: [YourStory](https://yourstory.com/companies/unotag), [Tracxn](https://tracxn.com/d/companies/unotag), [LinkedIn](https://www.linkedin.com/company/unotagloyalty).
 
 ## Solutions
-- [Retailer Loyalty Program](https://unotags.com/solutions/retailer-loyalty-program.html): Unotag's retailer loyalty program platform — points, slabs, instant UPI rewards, WhatsApp engagement and invoice-based earning for kiranas, counters and retail networks across India.
-- [Influencer Loyalty Program](https://unotags.com/solutions/influencer-loyalty-program.html): Influencer loyalty programs for trade influencers — masons, electricians, painters, carpenters, plumbers and mechanics. QR scan rewards, instant UPI payouts and vernacular WhatsApp engagement.
-- [Anti-Counterfeit Solution](https://unotags.com/solutions/anti-counterfeit.html): Protect your brand with cryptographic QR-based anti-counterfeit solutions — genuine product verification, grey-market detection and consumer trust marks for Indian brands.
-- [Supply Chain Traceability](https://unotags.com/solutions/supply-chain-traceability.html): End-to-end supply chain traceability — track every unit from plant to distributor to retailer to consumer with QR serialisation, secondary sales visibility and diversion alerts.
-- [Digital Warranty Management](https://unotags.com/solutions/digital-warranty-management.html): QR-based digital warranty management — instant warranty registration at purchase, automated claims, service tracking and ownership transfer for appliances, electricals and auto parts.
-- [Rewards Catalog & Redemption](https://unotags.com/solutions/rewards-catalog.html): A rewards catalog your channel actually wants — instant UPI cash, brand vouchers, gold coins, merchandise and experiences, with TDS handling and doorstep fulfilment across India.
-- [Digital Product Sampling](https://unotags.com/solutions/product-sampling.html): Digital product sampling campaigns — QR-driven trial, feedback capture and conversion tracking for product launches across retail and trade audiences in India.
-- [Dealer Education & Product Learning](https://unotags.com/solutions/dealer-education.html): Interactive product learning for channel partners — bite-size video training, vernacular quizzes, certifications and reward-linked learning for dealers, retailers and trade influencers.
-- [Hybrid & Virtual Events](https://unotags.com/solutions/virtual-events.html): Channel partner events that scale — virtual launches, hybrid dealer meets, live streaming with vernacular interaction, gamified attendance and reward-linked participation.
-- [Instore Promoter Management](https://unotags.com/solutions/instore-promoter-management.html): Manage instore promoters and retail execution — geo-verified attendance, AI shelf audits, sales reporting, training and incentive automation for promoter networks across India.
-- [Sales Incentive Programs](https://unotags.com/solutions/sales-incentive-programs.html): Design and automate sales incentive programs — slabs, schemes, contests and partner payout programs with real-time leaderboards, TDS handling and UPI disbursement.
-- [Channel Partner Engagement](https://unotags.com/solutions/channel-partner-engagement.html): An all-in-one channel partner engagement platform — loyalty, incentives, communication, training and analytics for dealers, distributors and retailers. B2B channel marketing built for India.
-
-## Platform Features
-- [QR Code Loyalty Programs](https://unotags.com/features/qr-programs.html)
-- [Retailer Invoice Incentives](https://unotags.com/features/invoice-incentives.html)
-- [Dealer Incentive Programs](https://unotags.com/features/dealer-incentives.html)
-- [Dealer Ordering & B2B Commerce](https://unotags.com/features/dealer-ordering.html)
-- [AI & Voice Tools](https://unotags.com/features/ai-tools.html)
-- [WhatsApp Dealer Portal](https://unotags.com/features/whatsapp-portal.html)
-
-## Industries
-- [Building Materials](https://unotags.com/industries/building-materials.html)
-- [Fmcg](https://unotags.com/industries/fmcg.html)
-- [Electronics](https://unotags.com/industries/electronics.html)
-- [Automotive](https://unotags.com/industries/automotive.html)
-- [Pharmaceuticals](https://unotags.com/industries/pharmaceuticals.html)
-- [Cosmetics](https://unotags.com/industries/cosmetics.html)
-- [Chemicals Fertilizers](https://unotags.com/industries/chemicals-fertilizers.html)
-- [Apparel Hosiery](https://unotags.com/industries/apparel-hosiery.html)
-
-## Company
-- [Pricing](https://unotags.com/pricing.html): ₹30k–₹3L/month MAU-based bands
-- [About](https://unotags.com/about.html)
-- [Contact](https://unotags.com/contact.html): Bangalore, Mumbai, Delhi NCR
-
-## Tools
-- [Scheme Ideas Generator](https://unotags.com/tools/): free interactive tool — scheme designs, redemption mixes and promotion plans by industry, audience and goal
-
-## Blog
-- [Channel Loyalty Vs Retailer Loyalty](https://unotags.com/blog/channel-loyalty-vs-retailer-loyalty.html)
-- [Consumer Loyalty And Warranty Programs](https://unotags.com/blog/consumer-loyalty-and-warranty-programs.html)
-- [Dealer Loyalty Program Guide](https://unotags.com/blog/dealer-loyalty-program-guide.html)
-- [Distributor Incentive Programs](https://unotags.com/blog/distributor-incentive-programs.html)
-- [Electrician Loyalty Programs](https://unotags.com/blog/electrician-loyalty-programs.html)
-- [Festive Trade Schemes India](https://unotags.com/blog/festive-trade-schemes-india.html)
-- [Mason Loyalty Programs](https://unotags.com/blog/mason-loyalty-programs.html)
-- [Mechanic Loyalty Programs](https://unotags.com/blog/mechanic-loyalty-programs.html)
-- [Painter Loyalty Programs](https://unotags.com/blog/painter-loyalty-programs.html)
-- [Plumber Carpenter Loyalty Programs](https://unotags.com/blog/plumber-carpenter-loyalty-programs.html)
-- [Qr Code Loyalty Programs Explained](https://unotags.com/blog/qr-code-loyalty-programs-explained.html)
-- [Retailer Loyalty Program Complete Guide](https://unotags.com/blog/retailer-loyalty-program-complete-guide.html)
-- [Sales Incentive Scheme Design](https://unotags.com/blog/sales-incentive-scheme-design.html)
+- [Anti-Counterfeit Solution — QR Product Authentication & Genuine Mark | Unotag](https://unotags.com/solutions/anti-counterfeit.html): Protect your brand with cryptographic QR-based anti-counterfeit solutions — genuine product verification, grey-market detection and consumer trust marks for Indian brands.
+- [Cashback Programs & Rebate Management for Brands | Unotag](https://unotags.com/solutions/cashback-rebate-programs.html): Run cashback and rebate programs — instant UPI consumer cashback, trade rebates with slab accruals, claim-free settlement and full liability tracking.
+- [Channel Partner Engagement Platform — B2B Channel Marketing | Unotag](https://unotags.com/solutions/channel-partner-engagement.html): An all-in-one channel partner engagement platform — loyalty, incentives, communication, training and analytics for dealers, distributors and retailers. B2B channel marketing built for India.
+- [Channel Partner Management Software for Dealers & Distributors | Unotag](https://unotags.com/solutions/channel-partner-management-software.html): One software for the dealer and distributor lifecycle — onboarding, portals, schemes, ordering, claims, communication and analytics. WhatsApp-first, ERP-native.
+- [Consumer Reward Programs & Promotions — Scratch, Win, Cashback | Unotag](https://unotags.com/solutions/consumer-promotions.html): Consumer reward programs and promotions — QR scratch-and-win, instant cashback, scan-to-win contests and UGC campaigns with anti-fraud controls and full-funnel analytics.
+- [Dealer Education Programs & Interactive Product Learning | Unotag](https://unotags.com/solutions/dealer-education.html): Interactive product learning for channel partners — bite-size video training, vernacular quizzes, certifications and reward-linked learning for dealers, retailers and trade influencers.
+- [Dealer Rewards Programs — Slabs, Gold, Travel & Instant Payouts | Unotag](https://unotags.com/solutions/dealer-rewards.html): Dealer rewards that build loyalty — quarterly slabs, growth bonuses, gold and travel tiers, platinum clubs and instant settlement with TDS automated.
+- [Digital Warranty Management & QR Warranty Registration | Unotag](https://unotags.com/solutions/digital-warranty-management.html): QR-based digital warranty management — instant warranty registration at purchase, automated claims, service tracking and ownership transfer for appliances, electricals and auto parts.
+- [Gift Debit Cards for Channel Partners & Dealers — Loadable Reward Cards | Unotag](https://unotags.com/solutions/gift-debit-cards.html): Unotag Gift Debit Cards: physical debit cards for channel partners and dealers, with a reloadable reward wallet usable for bill payments and purchases on any e-commerce site — a fintech-partnered reward that feels like status, not just money.
+- [Gifts & Rewards Delivery for Channel Partners — 10,000+ Products, Prices Better than Amazon | Unotag](https://unotags.com/solutions/gifts-rewards-delivery.html): Doorstep gift and reward delivery for channel partners, dealers and retailers across India — a 10,000+ product catalogue at prices better than Amazon, with tracked fulfilment, TDS handling and WhatsApp redemption.
+- [Influencer Loyalty Programs — Masons, Electricians, Painters, Mechanics | Unotag](https://unotags.com/solutions/influencer-loyalty-program.html): Influencer loyalty programs for trade influencers — masons, electricians, painters, carpenters, plumbers and mechanics. QR scan rewards, instant UPI payouts and vernacular WhatsApp engagement.
+- [Instore Promoter Management & Retail Execution | Unotag](https://unotags.com/solutions/instore-promoter-management.html): Manage instore promoters and retail execution — geo-verified attendance, AI shelf audits, sales reporting, training and incentive automation for promoter networks across India.
+- [Loyalty Program Software — AI-Driven Channel Loyalty for India | Unotag](https://unotags.com/solutions/loyalty-program-software.html): Loyalty program software with dual wallets, gamification, tier-based progression, referrals and loyalty reports — for dealers, distributors, retailers and influencers across India.
+- [Meet Management Software — Dealer Meets, Influencer Melas & Events | Unotag](https://unotags.com/solutions/meet-management-software.html): Meet management software for dealer meets, influencer melas and channel events — invitations, QR check-in, attendance-linked rewards, expense tracking and post-meet analytics.
+- [Digital Product Sampling & Launch Programs | Unotag](https://unotags.com/solutions/product-sampling.html): Digital product sampling campaigns — QR-driven trial, feedback capture and conversion tracking for product launches across retail and trade audiences in India.
+- [Retailer DMS Software — Distribution Management with Loyalty Built In | Unotag](https://unotags.com/solutions/retailer-dms-software.html): Retailer DMS software for Indian brands — outlet masters, ordering, secondary sales capture, scheme engine and loyalty in one stack. ERP-native with SAP/Tally connectors.
+- [Retailer Incentive Programs — Design, Automation & UPI Payouts | Unotag](https://unotags.com/solutions/retailer-incentives.html): Run retailer incentive programs that move the counter — invoice and QR-based earning, slab schemes, display contests, instant UPI payouts and outlet-level ROI tracking.
+- [Retailer Loyalty Program Platform for Indian Brands | Unotag](https://unotags.com/solutions/retailer-loyalty-program.html): Unotag's retailer loyalty program platform — points, slabs, instant UPI rewards, WhatsApp engagement and invoice-based earning for kiranas, counters and retail networks across India.
+- [Retailer Schemes — Trade Scheme Management Software for India | Unotag](https://unotags.com/solutions/retailer-schemes.html): Design, run and settle retailer schemes — slab schemes, QPS, display schemes, festive offers — with transparent rules, automated verification and 7-day settlement.
+- [Retailer Tracking Software — Outlet-Level Secondary Sales Visibility | Unotag](https://unotags.com/solutions/retailer-tracking-software.html): Track every retail outlet — secondary sales, scheme participation, stock movement, geo-verified activity and dead-counter alerts. Outlet-level truth for Indian distribution.
+- [Reward Program Software & Rewards-as-a-Service — UPI, Vouchers, Gold | Unotag](https://unotags.com/solutions/reward-program-software.html): Reward program software and rewards-as-a-service — instant UPI, 300+ voucher brands, digital gold and merchandise with API delivery, TDS automation and doorstep fulfilment.
+- [Rewards Catalog & Redemption Platform — UPI, Vouchers, Merchandise | Unotag](https://unotags.com/solutions/rewards-catalog.html): A rewards catalog your channel actually wants — instant UPI cash, brand vouchers, gold coins, merchandise and experiences, with TDS handling and doorstep fulfilment across India.
+- [Sales Incentive Programs & Partner Payout Automation | Unotag](https://unotags.com/solutions/sales-incentive-programs.html): Design and automate sales incentive programs — slabs, schemes, contests and partner payout programs with real-time leaderboards, TDS handling and UPI disbursement.
+- [Sales Tracking App — Field Force & Secondary Sales Tracking | Unotag](https://unotags.com/solutions/sales-tracking-app.html): Sales tracking app for field teams and channel sales — geo-verified visits, beat-route compliance, daily sales logging, secondary sales capture and incentive automation.
+- [Retailer & Dealer Scheme Audit — Find the Leakage in Your Trade Spend | Unotag](https://unotags.com/solutions/scheme-audit.html): Audit your retailer and dealer schemes — payout verification, gaming and leakage detection, claim forensics and settlement reconciliation. Typically recovers 15–25% of trade spend.
+- [Retailer & Dealer Scheme Implementation — Design to Settlement in 4 Weeks | Unotag](https://unotags.com/solutions/scheme-implementation.html): End-to-end trade scheme implementation — scheme design, slab math, platform configuration, channel onboarding, launch execution and first settlement in 4 weeks.
+- [Supply Chain Traceability & Visibility Platform | Unotag](https://unotags.com/solutions/supply-chain-traceability.html): End-to-end supply chain traceability — track every unit from plant to distributor to retailer to consumer with QR serialisation, secondary sales visibility and diversion alerts.
+- [Trade Loyalty Programs — Distributors, Dealers, Retailers, Influencers | Unotag](https://unotags.com/solutions/trade-loyalty-programs.html): Trade loyalty programs across every channel tier — distributor schemes, dealer slabs, retailer points and influencer QR rewards on one platform with verified earning and instant payouts.
+- [Hybrid & Virtual Events for Channel Partners | Unotag](https://unotags.com/solutions/virtual-events.html): Channel partner events that scale — virtual launches, hybrid dealer meets, live streaming with vernacular interaction, gamified attendance and reward-linked participation.
 
 ## Free Tools
-- [Scheme Ideas Generator](https://unotags.com/tools/)
-- [Loyalty ROI Calculator](https://unotags.com/tools/roi-calculator.html)
-- [Section 194R TDS Calculator](https://unotags.com/tools/tds-calculator.html)
-- [QR Serialisation Cost Estimator](https://unotags.com/tools/qr-cost-estimator.html)
-- [Festive Scheme Calendar](https://unotags.com/tools/festive-calendar.html)
+- [Festive Scheme Calendar India — Festival Windows for Trade Schemes | Unotag](https://unotags.com/tools/festive-calendar.html)
+- [Loyalty Program Launch Checklist — 90-Day Interactive Checklist for Channel Programs | Unotag](https://unotags.com/tools/launch-checklist.html)
+- [Loyalty Program Cost Calculator — What Will Your Channel Program Cost? | Unotag](https://unotags.com/tools/loyalty-program-cost-calculator.html)
+- [QR Serialisation Cost Estimator — Loyalty & Anti-Counterfeit | Unotag](https://unotags.com/tools/qr-cost-estimator.html)
+- [Loyalty Program ROI Calculator — Free Tool for Indian Brands | Unotag](https://unotags.com/tools/roi-calculator.html)
+- [Scheme Slab Designer — Design Purchase Slabs That Move Behaviour | Unotag](https://unotags.com/tools/slab-designer.html)
+- [Section 194R TDS Calculator for Dealer & Channel Incentives | Unotag](https://unotags.com/tools/tds-calculator.html)
 
-## Reference
-- [Channel Loyalty Glossary](https://unotags.com/glossary/): 32 plain-language definitions
-- [Genefied alternative comparison](https://unotags.com/compare/genefied-alternative.html)
-- [Almonds AI alternative comparison](https://unotags.com/compare/almonds-ai-alternative.html)
+## Industries
+- [Retailer Loyalty for Apparel & Hosiery Brands](https://unotags.com/industries/apparel-hosiery.html)
+- [Loyalty Programs for Automotive Parts & Auto Ancillaries](https://unotags.com/industries/automotive.html)
+- [Channel Loyalty Programs for Building Materials — Paints, Cement, Plywood](https://unotags.com/industries/building-materials.html)
+- [Channel Programs for Agro-Chemicals & Fertilizer Brands](https://unotags.com/industries/chemicals-fertilizers.html)
+- [Channel Loyalty for Cosmetics & Beauty Brands](https://unotags.com/industries/cosmetics.html)
+- [Channel Loyalty for Electronics & Electrical Equipment Brands](https://unotags.com/industries/electronics.html)
+- [Retailer Loyalty Programs for FMCG Brands in India](https://unotags.com/industries/fmcg.html)
+- [Channel Loyalty & Anti-Counterfeit for Pharmaceuticals](https://unotags.com/industries/pharmaceuticals.html)
 
-## Retailer & Dealer Programs
-- [Retailer Incentives](https://unotags.com/solutions/retailer-incentives.html)
-- [Retailer Schemes](https://unotags.com/solutions/retailer-schemes.html)
-- [Retailer DMS Software](https://unotags.com/solutions/retailer-dms-software.html)
-- [Retailer Tracking](https://unotags.com/solutions/retailer-tracking-software.html)
-- [Dealer Rewards](https://unotags.com/solutions/dealer-rewards.html)
-- [Channel Partner Software](https://unotags.com/solutions/channel-partner-management-software.html)
-- [Scheme Audit](https://unotags.com/solutions/scheme-audit.html)
-- [Scheme Implementation](https://unotags.com/solutions/scheme-implementation.html)
+## Comparisons
+- [Almonds AI Alternative: Unotag vs Almonds for Channel Partner Engagement](https://unotags.com/compare/almonds-ai-alternative.html)
+- [Genefied Alternative: Unotag vs Genefied for QR Loyalty & Anti-Counterfeit](https://unotags.com/compare/genefied-alternative.html)
 
-## Case Studies
-- [21 retailer & influencer loyalty case studies](https://unotags.com/case-studies/) — RR Global, Nuvoco, Pidilite, Berger, PepsiCo, ITC, Reckitt, Bajaj Finserv and more
+## Blog — 70 in-depth guides (full descriptions in llms-full.txt)
+- [50 Retailer Scheme Examples in India — Real Brand-Style Schemes Across Every Industry](https://unotags.com/blog/50-retailer-scheme-examples-india.html)
+- [Anti-Counterfeit + Loyalty on One QR: Two Problems, One Code](https://unotags.com/blog/anti-counterfeit-plus-loyalty-one-qr.html)
+- [Getting Low-Literacy Trade Users to Adopt Your App: Voice, Vernacular & WhatsApp](https://unotags.com/blog/app-adoption-low-literacy-users.html)
+- [The Best Rewards for Electricians, Plumbers, Painters & Mechanics — What Trade Influencers Actually Redeem](https://unotags.com/blog/best-rewards-for-trade-influencers.html)
+- [Channel Loyalty Program vs Retailer Loyalty Program: What's the Difference?](https://unotags.com/blog/channel-loyalty-vs-retailer-loyalty.html)
+- [Consumer Loyalty & Warranty Registration Programs for Product Brands](https://unotags.com/blog/consumer-loyalty-and-warranty-programs.html)
+- [Contractor Loyalty Programs: Engaging the Projects Channel](https://unotags.com/blog/contractor-loyalty-programs.html)
+- [25 Dealer Engagement Ideas Beyond Discounts](https://unotags.com/blog/dealer-engagement-ideas.html)
+- [Dealer Loyalty Programs in India: Design, Slabs & Payouts That Work](https://unotags.com/blog/dealer-loyalty-program-guide.html)
+- [Digital Scratch Cards vs Physical In-Pack Coupons: The Shift in Trade Promotions](https://unotags.com/blog/digital-scratch-cards-vs-in-pack-coupons.html)
+- [Distributor Incentive Programs: Secondary-Sales-Linked Schemes Explained](https://unotags.com/blog/distributor-incentive-programs.html)
+- [Diwali Gifting for Channel Partners: From Dry Fruits to Digital Gold](https://unotags.com/blog/diwali-corporate-gifting-channel-partners.html)
+- [DMS vs Loyalty Platform: What's the Difference and Why Brands Need Both](https://unotags.com/blog/dms-vs-loyalty-platform.html)
+- [Electrician Loyalty Programs for Wires, Cables & Electrical Brands](https://unotags.com/blog/electrician-loyalty-programs.html)
+- [Festive Trade Schemes in India: Diwali, Regional Festivals & Season Design](https://unotags.com/blog/festive-trade-schemes-india.html)
+- [Gamification in Trade Loyalty: Spin Wheels, Streaks and Leaderboards That Move Sales](https://unotags.com/blog/gamification-trade-loyalty.html)
+- [How to Implement a Loyalty Program: From Approved Design to Live Scans](https://unotags.com/blog/how-to-implement-a-loyalty-program.html)
+- [How to Launch a Loyalty Program in India: The 90-Day Playbook](https://unotags.com/blog/how-to-launch-a-loyalty-program.html)
+- [How to Make Carpenters Happy: A Guide for Plywood, Laminate & Hardware Brands](https://unotags.com/blog/how-to-make-carpenters-happy.html)
+- [How to Make Electricians Happy: A Brand's Guide to India's 10 Lakh+ Wiremen](https://unotags.com/blog/how-to-make-electricians-happy.html)
+- [How to Make Masons Happy: Cement, AAC & Construction Chemical Brands' Guide](https://unotags.com/blog/how-to-make-masons-happy.html)
+- [How to Make Mechanics Happy: Engaging India's Garage Owners and Technicians](https://unotags.com/blog/how-to-make-mechanics-happy.html)
+- [How to Make Painters Happy: Beyond Per-Litre Points](https://unotags.com/blog/how-to-make-painters-happy.html)
+- [How to Make Plumbers Happy: Winning the Trust of India's Pipe & Fitting Specifiers](https://unotags.com/blog/how-to-make-plumbers-happy.html)
+- [How to Revive a Failing Loyalty Program](https://unotags.com/blog/how-to-revive-a-failing-loyalty-program.html)
+- [How to Run Electrician, Plumber & Painter Meets That Actually Work](https://unotags.com/blog/how-to-run-influencer-meets.html)
+- [The Indian Channel Partner & Retailer Ecosystem — The Complete Guide (2026)](https://unotags.com/blog/indian-channel-partner-retailer-ecosystem.html)
+- [Training & Certification as Loyalty: Why Skilling Beats Points for Trade Influencers](https://unotags.com/blog/influencer-training-certification-programs.html)
+- [Points vs Instant Cashback: Which Works Better in Trade Loyalty?](https://unotags.com/blog/loyalty-points-vs-instant-cashback.html)
+- [Loyalty Program Budgeting: How Much Should a Brand Spend?](https://unotags.com/blog/loyalty-program-budget-planning.html)
+- [Loyalty Program Fraud: How Brands Get Gamed and How to Stop It](https://unotags.com/blog/loyalty-program-fraud-prevention.html)
+- [Loyalty Program KPIs: The Metrics That Actually Matter](https://unotags.com/blog/loyalty-program-kpis-metrics.html)
+- [Loyalty Program Compliance in India: GST, TDS, PPI and Prize Rules](https://unotags.com/blog/loyalty-program-legal-compliance-india.html)
+- [15 Mistakes That Kill Trade Loyalty Programs (and the Fix for Each)](https://unotags.com/blog/loyalty-program-mistakes.html)
+- [How to Pilot a Loyalty Program Before National Rollout](https://unotags.com/blog/loyalty-program-pilot-design.html)
+- [How to Calculate the ROI of a Loyalty Program (Full Worked Model)](https://unotags.com/blog/loyalty-program-roi-calculation.html)
+- [How to Choose a Loyalty Platform Vendor: RFP Checklist for Indian Brands](https://unotags.com/blog/loyalty-program-vendor-selection-rfp.html)
+- [Loyalty Programs for Agri-Input Brands: Dealers, Retailers and Farmers](https://unotags.com/blog/loyalty-programs-agri-input-brands.html)
+- [Loyalty Programs for Battery Brands: Retailers, Mechanics and Warranty Loops](https://unotags.com/blog/loyalty-programs-battery-brands.html)
+- [Loyalty Programs for Fan & Small-Appliance Brands: Retailers and Electricians](https://unotags.com/blog/loyalty-programs-fan-appliance-brands.html)
+- [Loyalty Programs for Lubricant Brands: Winning Mechanics and Spare-Parts Counters](https://unotags.com/blog/loyalty-programs-lubricant-brands.html)
+- [Loyalty Programs for Plywood & Laminate Brands: Dealers, Carpenters and OEMs](https://unotags.com/blog/loyalty-programs-plywood-laminate-brands.html)
+- [Loyalty Programs for Sanitaryware & Bath-Fittings Brands — Showrooms, Plumbers & Architects](https://unotags.com/blog/loyalty-programs-sanitaryware-brands.html)
+- [Loyalty Programs for Solar Brands: Installers, Integrators and Electricians](https://unotags.com/blog/loyalty-programs-solar-brands.html)
+- [Loyalty Programs for Steel & TMT Brands: Dealers, Masons and IHB Buyers](https://unotags.com/blog/loyalty-programs-steel-tmt-brands.html)
+- [Loyalty Programs for Tile Brands: Dealers, Masons and Architects](https://unotags.com/blog/loyalty-programs-tile-brands.html)
+- [Loyalty Programs for Tyre Brands: Dealers, Fitters and Fleet Buyers](https://unotags.com/blog/loyalty-programs-tyre-brands.html)
+- [Designing a Rewards Catalog Trade Partners Actually Redeem From](https://unotags.com/blog/loyalty-rewards-catalog-design.html)
+- [Mason Loyalty Programs for Cement, Paints & Building Materials](https://unotags.com/blog/mason-loyalty-programs.html)
+- [Mechanic Loyalty Programs for Lubricants, Batteries & Auto Parts](https://unotags.com/blog/mechanic-loyalty-programs.html)
+- [Painter & Contractor Loyalty Programs for Paint Brands](https://unotags.com/blog/painter-loyalty-programs.html)
+- [Plumber & Carpenter Loyalty Programs: Pipes, Sanitaryware & Plywood](https://unotags.com/blog/plumber-carpenter-loyalty-programs.html)
+- [QR Code Loyalty Programs Explained: Serialisation, Scanning & Instant Rewards](https://unotags.com/blog/qr-code-loyalty-programs-explained.html)
+- [Retailer Loyalty Programs: The Complete Guide for Indian Brands (2026)](https://unotags.com/blog/retailer-loyalty-program-complete-guide.html)
+- [The Retailer Onboarding Playbook: From Unknown Counter to Active Scanner](https://unotags.com/blog/retailer-onboarding-playbook.html)
+- [Rural Trade Loyalty: Running Programs in Tier-3 Towns and Villages](https://unotags.com/blog/rural-trade-loyalty-programs.html)
+- [Sales Incentive Scheme Design: Slabs, Contests & Payouts That Move Numbers](https://unotags.com/blog/sales-incentive-scheme-design.html)
+- [Secondary Sales Tracking: How Brands See What Dealers Actually Sell](https://unotags.com/blog/secondary-sales-tracking-guide.html)
+- [TDS Section 194R and Loyalty Programs: The Complete Compliance Guide](https://unotags.com/blog/tds-194r-loyalty-programs-guide.html)
+- [Trade Marketing Strategies for Indian Brands: The Complete Playbook](https://unotags.com/blog/trade-marketing-strategies-india.html)
+- [How to Communicate Trade Schemes So Retailers Actually Participate](https://unotags.com/blog/trade-scheme-communication-plan.html)
+- [Types of Retailer Schemes for Cement & Building Materials Brands](https://unotags.com/blog/types-of-retailer-schemes-building-materials.html)
+- [Types of Retailer Schemes for Electrical Brands (Wires, Cables, Switchgear & Lighting)](https://unotags.com/blog/types-of-retailer-schemes-electrical.html)
+- [Types of Retailer Schemes for FMCG Brands (Kirana & General Trade)](https://unotags.com/blog/types-of-retailer-schemes-fmcg.html)
+- [Types of Retailer Schemes for Paint Brands (Dealers & Sub-Dealers)](https://unotags.com/blog/types-of-retailer-schemes-paints.html)
+- [Types of Retailer Schemes for Plumbing Brands (Pipes, Fittings & Sanitaryware)](https://unotags.com/blog/types-of-retailer-schemes-plumbing.html)
+- [UPI Reward Payouts: The Engine Room of Indian Loyalty Programs](https://unotags.com/blog/upi-reward-payouts-guide.html)
+- [What Is a Channel Loyalty Program? The Definitive Guide](https://unotags.com/blog/what-is-a-channel-loyalty-program.html)
+- [What Retailers Actually Want From Brands (It's Not Just Margin)](https://unotags.com/blog/what-retailers-want-from-brands.html)
+- [WhatsApp Loyalty Programs: Running Trade Rewards Where Users Already Are](https://unotags.com/blog/whatsapp-loyalty-programs.html)
 
-## Software & Programs
-- [Loyalty Program Software](https://unotags.com/solutions/loyalty-program-software.html)
-- [Reward Program Software](https://unotags.com/solutions/reward-program-software.html)
-- [Sales Tracking App](https://unotags.com/solutions/sales-tracking-app.html)
-- [Meet Management](https://unotags.com/solutions/meet-management-software.html)
-- [Consumer Promotions](https://unotags.com/solutions/consumer-promotions.html)
-- [Cashback & Rebates](https://unotags.com/solutions/cashback-rebate-programs.html)
-- [Trade Loyalty Programs](https://unotags.com/solutions/trade-loyalty-programs.html)
+## Full index
+- [llms-full.txt](https://unotags.com/llms-full.txt): every URL with full descriptions
