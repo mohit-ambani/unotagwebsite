@@ -23,3 +23,36 @@
 .cta-banner p{color:var(--text-2)!important;margin:12px auto 0;max-width:520px;font-size:15px;position:relative;z-index:1}
 .cta-banner .btn-light{background:var(--accent,#4338CA);color:#fff}
 .cta-banner .btn-ghost{border:1px solid var(--line,#DDE3F5);color:var(--ink)}
+
+/* Comparison / benchmark tables used in the 2026 blog clusters. */
+.data-table{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden;box-shadow:var(--shadow-card)}
+.data-table thead th{background:var(--surface-2);color:var(--text);font-weight:700;text-align:left;padding:12px 16px;border-bottom:1px solid var(--line);font-size:13.5px;letter-spacing:.01em}
+.data-table td{padding:12px 16px;border-bottom:1px solid var(--line);color:var(--text-2);vertical-align:top;line-height:1.6}
+.data-table tbody tr:last-child td{border-bottom:none}
+.data-table tbody tr:nth-child(even) td{background:#FBFCFE}
+.data-table td:first-child{color:var(--text);font-weight:600}
+
+/* In-prose links were inheriting body colour with no underline, which made every
+   internal link in an article invisible. Scoped to unclassed links inside article
+   copy so nav, footer, cards and buttons are untouched. */
+article p > a:not([class]),
+article li > a:not([class]),
+article figcaption > a:not([class]),
+article .feat-card p > a:not([class]),
+article .usecase p > a:not([class]),
+article td > a:not([class]){
+  color:var(--accent-2,#4F46E5);
+  font-weight:600;
+  text-decoration:underline;
+  text-decoration-thickness:1px;
+  text-underline-offset:2px;
+  text-decoration-color:rgba(79,70,229,.35);
+}
+article p > a:not([class]):hover,
+article li > a:not([class]):hover,
+article .feat-card p > a:not([class]):hover,
+article .usecase p > a:not([class]):hover,
+article td > a:not([class]):hover{
+  color:var(--accent,#4338CA);
+  text-decoration-color:currentColor;
+}

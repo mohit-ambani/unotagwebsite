@@ -23,16 +23,19 @@
 .field input:focus,.field select:focus,.field textarea:focus{outline:none;border-color:var(--accent-2);box-shadow:0 0 0 3px rgba(37,99,235,0.12)}
 .field textarea{min-height:120px;resize:vertical}
 .field-full{grid-column:1/-1}
-.checks{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;margin-top:8px}
-.check-card{display:flex;gap:10px;padding:12px 14px;border:1px solid var(--line-2);border-radius:10px;cursor:pointer;font-size:14px;background:#fff;color:var(--text)}
-.check-card input{margin-top:2px;accent-color:var(--accent-2)}
-.check-card:has(input:checked){border-color:var(--accent-2);background:var(--accent-soft);color:var(--accent)}
 .contact-grid{display:grid;grid-template-columns:1.4fr 1fr;gap:60px;align-items:start}
 @media (max-width:1000px){.contact-grid{grid-template-columns:1fr}}
 .office{padding:24px;border:1px solid var(--line);border-radius:14px;background:#fff;box-shadow:var(--shadow-card)}
 .office h4{font-size:17px;margin-bottom:6px;color:var(--ink)}
 .office p{font-size:14px;color:var(--text-3);line-height:1.55}
 .office-tag{display:inline-block;font-size:11px;text-transform:uppercase;letter-spacing:0.1em;color:var(--accent);font-weight:700;margin-bottom:8px}
+.form-status{display:none;margin-top:16px;padding:13px 16px;border-radius:10px;font-size:14px;line-height:1.5}
+.form-status.is-shown{display:block}
+.form-status.is-ok{background:#F0FDF4;border:1px solid #BBF7D0;color:#166534}
+.form-status.is-err{background:#FEF2F2;border:1px solid #FECACA;color:#991B1B}
+.form-status a{color:inherit;font-weight:600;text-decoration:underline}
+.field input[aria-invalid="true"],.field select[aria-invalid="true"],.field textarea[aria-invalid="true"]{border-color:#DC2626;box-shadow:0 0 0 3px rgba(220,38,38,0.10)}
+#lf-submit[disabled]{opacity:.6;pointer-events:none}
 </style>
 <script defer src="/_vercel/insights/script.js"></script>
 </head><body data-screen-label="Contact">
@@ -68,32 +71,26 @@
 
 <section class="section"><div class="container">
 <div class="contact-grid">
-<form class="reveal" style="background:#fff;border:1px solid var(--line);border-radius:20px;padding:40px;box-shadow:var(--shadow-card)" onsubmit="event.preventDefault();this.querySelector('button[type=submit]').textContent='Sent — we will be in touch'">
+<form id="lead-form" class="reveal" style="background:#fff;border:1px solid var(--line);border-radius:20px;padding:40px;box-shadow:var(--shadow-card)" novalidate>
 <h3>Request a demo</h3>
-<p style="font-size:14px;color:var(--text-3);margin-top:6px">All fields required unless noted.</p>
+<p style="font-size:14px;color:var(--text-3);margin-top:6px">Takes under a minute. All fields required.</p>
 <div class="form-grid mt-24">
-<div class="field"><label>First name</label><input required placeholder="Rahul"/></div>
-<div class="field"><label>Last name</label><input required placeholder="Sharma"/></div>
-<div class="field"><label>Work email</label><input type="email" required placeholder="rahul@company.com"/></div>
-<div class="field"><label>Phone (with country code)</label><input required placeholder="+91 98xxxxxxxx"/></div>
-<div class="field"><label>Company</label><input required placeholder="Acme Industries Ltd"/></div>
-<div class="field"><label>Role</label><select required><option value="">Select…</option><option>Head of Sales</option><option>Head of Trade Marketing</option><option>VP Channels</option><option>CMO</option><option>CIO / Head of IT</option><option>Founder / CEO</option><option>Other</option></select></div>
-<div class="field field-full"><label>Industry</label><div class="checks">
-<label class="check-card"><input type="radio" name="ind"/>Building Materials</label>
-<label class="check-card"><input type="radio" name="ind"/>FMCG</label>
-<label class="check-card"><input type="radio" name="ind"/>Electronics</label>
-<label class="check-card"><input type="radio" name="ind"/>Automotive Parts</label>
-</div></div>
-<div class="field field-full"><label>What are you looking to solve?</label><textarea placeholder="e.g. Mason loyalty for 12 SKUs of cement across South India; we currently rely on quarterly schemes through 18 distributors."></textarea></div>
+<div class="field"><label for="lf-name">Name</label><input id="lf-name" name="Name" required autocomplete="name" placeholder="Rahul Sharma"/></div>
+<div class="field"><label for="lf-company">Company name</label><input id="lf-company" name="Company" required autocomplete="organization" placeholder="Acme Industries Ltd"/></div>
+<div class="field"><label for="lf-email">Official email</label><input id="lf-email" type="email" name="email" required autocomplete="email" placeholder="rahul@company.com"/></div>
+<div class="field"><label for="lf-phone">Mobile number</label><input id="lf-phone" type="tel" name="Mobile" required autocomplete="tel" placeholder="+91 98xxxxxxxx"/></div>
+<div class="field field-full"><label for="lf-msg">Your query</label><textarea id="lf-msg" name="Query" required placeholder="e.g. Mason loyalty for 12 SKUs of cement across South India; we currently rely on quarterly schemes through 18 distributors."></textarea></div>
 </div>
-<button class="btn btn-primary mt-24" style="width:100%;justify-content:center" type="submit">Submit request →</button>
+<input type="text" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;opacity:0"/>
+<button id="lf-submit" class="btn btn-primary mt-24" style="width:100%;justify-content:center" type="submit">Submit request →</button>
+<p id="lf-status" class="form-status" role="status" aria-live="polite"></p>
 </form>
 
 <div class="reveal" style="display:flex;flex-direction:column;gap:14px">
-<div class="office"><div class="office-tag">Headquarters</div><h4>Bangalore</h4><p>Embassy TechVillage, Outer Ring Road, Devarabeesanahalli<br/>Bangalore 560103, Karnataka<br/><span style="color:var(--accent)">+91 80 4123 4567</span></p></div>
-<div class="office"><div class="office-tag">West India</div><h4>Mumbai</h4><p>Birla Centurion, Worli Naka<br/>Mumbai 400030, Maharashtra<br/><span style="color:var(--accent)">+91 22 6234 5678</span></p></div>
-<div class="office"><div class="office-tag">North India</div><h4>Delhi NCR</h4><p>DLF Cyber Hub, Phase III<br/>Gurugram 122002, Haryana<br/><span style="color:var(--accent)">+91 124 678 9012</span></p></div>
-<div class="office" style="background:var(--bg-2)"><div class="office-tag">General</div><h4>Email &amp; support</h4><p>Sales: <a style="color:var(--accent)" href="mailto:support@unomok.com">support@unomok.com</a><br/>Support: <a style="color:var(--accent)" href="mailto:support@unotag.com">support@unotag.com</a><br/>Press: <a style="color:var(--accent)" href="mailto:press@unotag.com">press@unotag.com</a></p></div>
+<div class="office"><div class="office-tag">Headquarters</div><h4>Bangalore</h4><p>Embassy TechVillage, Outer Ring Road, Devarabeesanahalli<br/>Bangalore 560103, Karnataka<br/><a style="color:var(--accent)" href="tel:+917809940419">+91 7809940419</a></p></div>
+<div class="office"><div class="office-tag">West India</div><h4>Mumbai</h4><p>Birla Centurion, Worli Naka<br/>Mumbai 400030, Maharashtra<br/><a style="color:var(--accent)" href="tel:+917809940419">+91 7809940419</a></p></div>
+<div class="office"><div class="office-tag">North India</div><h4>Delhi NCR</h4><p>DLF Cyber Hub, Phase III<br/>Gurugram 122002, Haryana<br/><a style="color:var(--accent)" href="tel:+917809940419">+91 7809940419</a></p></div>
+<div class="office" style="background:var(--bg-2)"><div class="office-tag">General</div><h4>Email &amp; support</h4><p>Sales, support and press enquiries:<br/><a style="color:var(--accent)" href="mailto:support@unomok.com">support@unomok.com</a><br/><a style="color:var(--accent)" href="tel:+917809940419">+91 7809940419</a></p></div>
 </div>
 </div></div></section>
 
@@ -110,4 +107,79 @@
   </div>
 </footer>
 <script src="assets/site.js"></script>
+<script>
+(function(){
+  var ENDPOINT = 'https://formsubmit.co/ajax/mohit@unomok.com';
+  var FALLBACK = 'support@unomok.com';
+  var form = document.getElementById('lead-form');
+  if(!form) return;
+  var btn = document.getElementById('lf-submit');
+  var status = document.getElementById('lf-status');
+  var label = btn.textContent;
+
+  function say(kind, html){
+    status.className = 'form-status is-shown ' + kind;
+    status.innerHTML = html;
+  }
+  function failed(){
+    say('is-err', 'We could not submit that automatically. Please email us directly at <a href="mailto:' + FALLBACK + '">' + FALLBACK + '</a> and we will pick it up straight away.');
+  }
+
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    if(btn.disabled) return;
+
+    var invalid = null;
+    Array.prototype.forEach.call(form.querySelectorAll('[required]'), function(el){
+      var ok = el.value.trim() !== '' && el.checkValidity();
+      el.setAttribute('aria-invalid', ok ? 'false' : 'true');
+      if(!ok && !invalid) invalid = el;
+    });
+    if(invalid){
+      say('is-err', 'Please complete the highlighted fields before submitting.');
+      invalid.focus();
+      return;
+    }
+
+    var payload = {
+      _subject: 'New demo request — unotags.com',
+      _template: 'table',
+      _captcha: 'false',
+      'Submitted from': window.location.href
+    };
+    new FormData(form).forEach(function(v, k){
+      if(k === '_honey'){ payload[k] = v; return; }
+      if(typeof v === 'string' && v.trim() !== '') payload[k] = v.trim();
+    });
+
+    btn.disabled = true;
+    btn.textContent = 'Sending…';
+    status.className = 'form-status';
+
+    fetch(ENDPOINT, {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
+      body: JSON.stringify(payload)
+    })
+    .then(function(r){ return r.json().catch(function(){ return {}; }).then(function(d){ return { ok: r.ok, data: d }; }); })
+    .then(function(res){
+      var success = res.ok && String(res.data.success) !== 'false';
+      if(success){
+        form.querySelectorAll('.form-grid').forEach(function(g){ g.style.display = 'none'; });
+        btn.style.display = 'none';
+        say('is-ok', 'Thank you — your request has reached our team. We will respond within one business day.');
+      } else {
+        failed();
+        btn.disabled = false;
+        btn.textContent = label;
+      }
+    })
+    .catch(function(){
+      failed();
+      btn.disabled = false;
+      btn.textContent = label;
+    });
+  });
+})();
+</script>
 </body></html>
