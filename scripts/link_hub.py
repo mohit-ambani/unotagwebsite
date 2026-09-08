@@ -23,9 +23,12 @@ MAP = {
         ("unique-qr-codes-serialisation-guide", "Technology", "Unique QR Codes and Serialisation"),
     ]),
     "solutions/anti-counterfeit.html": ("Further reading on anti-counterfeit", [
+        ("anti-counterfeit-code", "Brand Protection", "What Is an Anti-Counterfeit Code?"),
+        ("anti-counterfeit-qr-code", "Brand Protection", "Anti-Counterfeit QR Codes Explained"),
+        ("product-authentication-solutions", "Buyer's Guide", "Product Authentication Solutions Compared"),
         ("anti-counterfeit-software", "Brand Protection", "Anti-Counterfeit Software: The Complete Guide"),
         ("image-based-product-authentication", "Brand Protection", "Image-Based Product Authentication"),
-        ("anti-counterfeit-without-qr-codes", "Brand Protection", "Anti-Counterfeit Without QR Codes"),
+        ("cost-of-counterfeits-to-your-brand", "Brand Protection", "How Much Do Counterfeits Cost Your Brand?"),
     ]),
     "solutions/supply-chain-traceability.html": ("Further reading on brand protection", [
         ("anti-counterfeit-software", "Brand Protection", "Anti-Counterfeit Software: The Complete Guide"),
@@ -36,7 +39,10 @@ MAP = {
     "features/dealer-incentives.html": ("Further reading on channel incentives", [
         ("channel-incentive-programs", "Fundamentals", "Channel Incentive Programs: The Complete Guide"),
         ("dealer-incentive-programs", "Program Design", "Dealer Incentive Programs"),
-        ("channel-incentive-program-examples", "Program Design", "18 Channel Incentive Program Examples"),
+        ("sales-incentive-for-dealers", "Program Design", "15 Sales Incentive Structures for Dealers"),
+        ("live-incentive-program-examples", "Program Design", "25 Live Incentive Program Examples"),
+        ("qps-scheme-quantity-purchase-scheme", "Fundamentals", "QPS Scheme: Full Form and How It Works"),
+        ("incentive-slab", "Program Design", "Incentive Slab Design"),
     ]),
     "solutions/sales-incentive-programs.html": ("Further reading on incentive design", [
         ("channel-incentive-programs", "Fundamentals", "Channel Incentive Programs: The Complete Guide"),
@@ -54,9 +60,64 @@ MAP = {
         ("retailer-coupon-schemes-india", "Coupon Mechanics", "Retailer Coupon Schemes in India"),
     ]),
     "solutions/digital-warranty-management.html": ("Further reading on warranty", [
+        ("how-to-digitize-warranty-management", "How-To Guide", "How to Digitize Warranty Management"),
+        ("warranty-management-system-india", "Buyer's Guide", "Warranty Management Systems in India"),
+        ("warranty-scanner", "Fundamentals", "What Is a Warranty Scanner?"),
+        ("warranty-claim-tracking-portal-automotive", "Automotive", "Warranty Claim Tracking Portals for Automotive"),
         ("qr-code-warranty-registration", "Program Design", "QR Code Warranty Registration"),
         ("consumer-loyalty-and-warranty-programs", "Program Design", "Consumer Loyalty and Warranty Programs"),
-        ("installer-incentive-programs", "Influencer Loyalty", "Installer Incentive Programs"),
+    ]),
+    "solutions/distributor-rewards-platform.html": ("Further reading on distributor programs", [
+        ("distributor-rewards-program", "Distributor Loyalty", "Distributor Rewards Program: The Complete Guide"),
+        ("distributor-rewards-software", "Buyer's Guide", "Distributor Rewards Software and Platforms"),
+        ("distributor-educational-package", "Distributor Loyalty", "Distributor Educational Package"),
+        ("distributor-incentive-programs", "Program Design", "Distributor Incentive Programs"),
+        ("channel-rewards-program", "Program Design", "Channel Rewards Programs"),
+        ("secondary-sales-tracking-guide", "Technology", "Secondary Sales Tracking Guide"),
+    ]),
+    "solutions/cashback-rebate-programs.html": ("Further reading on rebates", [
+        ("how-to-manage-rebate-claims", "How-To Guide", "How to Manage Rebate Claims"),
+        ("rebate-management-companies-india", "Buyer's Guide", "Rebate Management Companies and Software in India"),
+        ("automotive-parts-customer-rebate-management", "Automotive", "Automotive Parts Rebate Management"),
+        ("sales-claim-program", "Program Design", "Sales Claim Programs"),
+    ]),
+    "solutions/retailer-schemes.html": ("Further reading on schemes", [
+        ("qps-scheme-quantity-purchase-scheme", "Fundamentals", "QPS Scheme: Full Form and How It Works"),
+        ("scheme-management-software", "Buyer's Guide", "Scheme Management Software"),
+        ("incentive-slab", "Program Design", "Incentive Slab Design"),
+        ("live-incentive-program-examples", "Program Design", "25 Live Incentive Program Examples"),
+        ("50-retailer-scheme-examples-india", "Program Design", "50 Retailer Scheme Examples"),
+        ("sales-claim-program", "Program Design", "Sales Claim Programs"),
+    ]),
+    "solutions/instore-promoter-management.html": ("Further reading on in-store execution", [
+        ("in-store-promoter-management-software", "Buyer's Guide", "In-Store Promoter Management Software and Apps"),
+        ("retailer-onboarding-playbook", "Retailer Loyalty", "Retailer Onboarding Playbook"),
+        ("what-retailers-want-from-brands", "Retailer Loyalty", "What Retailers Want From Brands"),
+    ]),
+    "solutions/channel-partner-engagement.html": ("Further reading on partner engagement", [
+        ("channel-partner-engagement-tools", "Technology", "12 Channel Partner Engagement Tools"),
+        ("channel-rewards-program", "Program Design", "Channel Rewards Programs"),
+        ("dealer-engagement-ideas", "Program Design", "Dealer Engagement Ideas"),
+    ]),
+    "solutions/loyalty-program-software.html": ("Further reading on loyalty software", [
+        ("cloud-loyalty-program", "Technology", "Cloud Loyalty Program Software in India"),
+        ("best-channel-loyalty-platforms-india", "Buyer's Guide", "Best Channel Loyalty Platforms in India"),
+        ("build-vs-buy-channel-loyalty-platform", "Technology", "Build vs Buy a Loyalty Platform"),
+    ]),
+    "industries/automotive.html": ("Further reading for automotive brands", [
+        ("auto-repair-shop-loyalty-reward-app", "Automotive", "Auto Repair Shop Loyalty Reward Apps"),
+        ("automotive-parts-customer-rebate-management", "Automotive", "Automotive Parts Rebate Management"),
+        ("warranty-claim-tracking-portal-automotive", "Automotive", "Warranty Claim Tracking for Automotive Consumers"),
+    ]),
+    "industries/electronics.html": ("Further reading for electronics brands", [
+        ("electronics-referral-program", "Program Design", "Electronics Referral Programs"),
+        ("how-to-digitize-warranty-management", "How-To Guide", "How to Digitize Warranty Management"),
+        ("loyalty-programs-fan-appliance-brands", "Industry Playbook", "Loyalty Programs for Fan and Appliance Brands"),
+    ]),
+    "industries/chemicals-fertilizers.html": ("Further reading for agri-input brands", [
+        ("ag-retail-rewards", "Retailer Loyalty", "Ag Retail Rewards"),
+        ("loyalty-programs-agri-input-brands", "Industry Playbook", "Loyalty Programs for Agri-Input Brands"),
+        ("rural-trade-loyalty-programs", "Program Design", "Rural Trade Loyalty Programs"),
     ]),
     "pricing.html": ("Understanding the numbers", [
         ("qr-code-program-cost-india", "Buyer's Guide", "QR Code Program Cost in India"),

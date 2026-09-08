@@ -21,6 +21,9 @@ import posts_qr
 import posts_incentive
 import posts_anticounterfeit
 import posts_aeo
+import posts_gsc_protect
+import posts_gsc_distributor
+import posts_gsc_schemes
 
 ALL = (
     posts_plumber.POSTS
@@ -32,6 +35,9 @@ ALL = (
     + posts_incentive.POSTS
     + posts_anticounterfeit.POSTS
     + posts_aeo.POSTS
+    + posts_gsc_protect.POSTS
+    + posts_gsc_distributor.POSTS
+    + posts_gsc_schemes.POSTS
 )
 
 DATE = "2026-08-01"
@@ -81,7 +87,7 @@ def update_llms():
     or it is invisible to answer engines even after it is indexed.
     """
     lines = ["<!--CLUSTER2026-->", "",
-             f"## Blog — 2026 clusters ({len(ALL)} articles): plumber, electrician, installer, coupons, competitors, QR code programs, channel incentives",
+             f"## Blog — 2026 clusters ({len(ALL)} articles): plumber, electrician, installer, coupons, competitors, QR code programs, channel incentives, anti-counterfeit codes, warranty management, distributor rewards, QPS and rebate schemes",
              ""]
     for p in ALL:
         lines.append(f"- [{blogkit.strip_tags(p['title'])}]({SITE}/blog/{p['slug']}.html): "

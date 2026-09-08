@@ -1,0 +1,196 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"/><meta name="viewport" content="width=device-width,initial-scale=1"/>
+<title>Rebate Calculator for Distributors and Dealers (Tiered Rebate Accrual) | Unotag</title>
+<meta name="description" content="Free rebate calculator for distributors and dealers: tiered rebate accrual, next-tier gap, growth bonus and 194R TDS. Manage rebate claims without leakage."/>
+<meta name="keywords" content="channel loyalty program, retailer loyalty program, dealer loyalty program, loyalty management platform, dealer incentive programs, trade loyalty programs, QR code loyalty program, loyalty rewards program India, rebate calculator, manage rebate claims, rebate management, claims rebate management, distributor rebate, dealer rebate accrual, tiered rebate"/>
+<link rel="canonical" href="https://unotags.com/tools/rebate-calculator.html"/>
+<meta property="og:title" content="Rebate Calculator for Distributors and Dealers (Tiered Rebate Accrual) | Unotag"/>
+<meta property="og:description" content="Free rebate calculator for distributors and dealers: tiered rebate accrual, next-tier gap, growth bonus and 194R TDS. Manage rebate claims without leakage."/>
+<meta property="og:url" content="https://unotags.com/tools/rebate-calculator.html"/>
+<meta property="og:type" content="website"/>
+<meta property="og:site_name" content="Unotag"/>
+<meta property="og:image" content="https://unotags.com/assets/unotag-logo.jpg"/>
+<meta name="twitter:card" content="summary_large_image"/>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Rebate Calculator for Distributors and Dealers (Tiered Rebate Accrual)", "url": "https://unotags.com/tools/rebate-calculator.html", "applicationCategory": "BusinessApplication", "operatingSystem": "Web", "description": "Free rebate calculator for distributors and dealers: tiered rebate accrual, next-tier gap, growth bonus and 194R TDS. Manage rebate claims without leakage.", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "INR"}, "provider": {"@type": "Organization", "name": "Unotag", "url": "https://unotags.com/"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://unotags.com/"}, {"@type": "ListItem", "position": 2, "name": "Tools", "item": "https://unotags.com/tools/"}, {"@type": "ListItem", "position": 3, "name": "Rebate Calculator", "item": "https://unotags.com/tools/rebate-calculator.html"}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How do you manage rebate claims for distributors and dealers?", "acceptedAnswer": {"@type": "Answer", "text": "Define eligible purchases at invoice level, accrue the rebate monthly against tiers, show each partner a running statement, settle at fixed dates by credit note or payout, and keep one ledger per partner across schemes. Most disputes come from mismatched invoice lists, so share the list monthly."}}, {"@type": "Question", "name": "What is rebate management?", "acceptedAnswer": {"@type": "Answer", "text": "Rebate management is the process of setting rebate tiers, tracking each partner's purchases against them, accruing the liability through the year, validating claims and settling them by credit note or payout. Done well it turns a year-end argument into a monthly statement both sides trust."}}, {"@type": "Question", "name": "What is the difference between a retroactive and an incremental rebate?", "acceptedAnswer": {"@type": "Answer", "text": "A retroactive rebate applies the rate of the tier reached to all purchases in the year. An incremental rebate applies each rate only to purchases above that tier's threshold. Retroactive tiers motivate strongly and cost more; incremental tiers are smoother and cheaper."}}, {"@type": "Question", "name": "Should rebates be paid by credit note or cash?", "acceptedAnswer": {"@type": "Answer", "text": "Credit notes keep the rebate inside the trade account and may allow GST adjustment where the rebate was agreed before supply and linked to invoices. Cash or UPI payouts are felt more by the partner but may attract Section 194R TDS above ₹20,000 a year. Confirm with your advisor."}}, {"@type": "Question", "name": "Does Section 194R TDS apply to distributor rebates?", "acceptedAnswer": {"@type": "Answer", "text": "Section 194R covers benefits or perquisites above ₹20,000 per recipient per financial year at 10 percent. Pure trade discounts on invoice are generally treated differently from cash payouts or gifts. This calculator applies 194R only to cash settlement; confirm the facts of your scheme with your advisor."}}, {"@type": "Question", "name": "How often should rebates be accrued and settled?", "acceptedAnswer": {"@type": "Answer", "text": "Accrue monthly, so finance carries an accurate liability and partners can see progress. Settle quarterly or annually, depending on cash flow and scheme rules, and publish the settlement calendar in the scheme circular. Across programs Unotag runs, monthly statements cut claim disputes to under 2 percent of value."}}]}</script>
+<link rel="icon" type="image/svg+xml" href="../favicon.svg"/>
+<link rel="preconnect" href="https://fonts.googleapis.com"/><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;600&display=swap" rel="stylesheet"/>
+<link rel="stylesheet" href="../assets/styles.css"/><link rel="stylesheet" href="../assets/pages.css"/>
+<style>
+.tool-input{width:100%;padding:13px 14px;border:1px solid var(--line);border-radius:10px;font-family:inherit;font-size:15px;background:#fff;color:var(--ink);font-weight:600}
+.tool-input:focus{outline:none;border-color:#A5B4FC;box-shadow:0 0 0 3px #E0E7FF}
+.tool-label{font-size:12px;text-transform:uppercase;letter-spacing:0.1em;color:var(--text-3);font-weight:700;margin-bottom:8px;display:block}
+.tool-hint{font-size:12px;color:var(--text-3);margin-top:6px;line-height:1.45;display:block}
+.tool-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
+@media(max-width:800px){.tool-grid{grid-template-columns:1fr}}
+.slab-row{display:grid;grid-template-columns:64px 1fr 1fr;gap:12px;align-items:start;margin-top:12px}
+.slab-tag{font-size:12px;font-weight:800;color:var(--accent);font-family:'JetBrains Mono',monospace;letter-spacing:0.04em;padding-top:14px}
+.result-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+@media(max-width:800px){.result-grid{grid-template-columns:repeat(2,1fr)}.result-num{font-size:20px}.result-card{padding:16px 12px}}
+.result-card{background:#fff;border:1px solid var(--line);border-radius:14px;padding:22px;box-shadow:var(--shadow-card);text-align:center}
+.result-num{font-size:26px;font-weight:800;color:var(--accent);font-family:'JetBrains Mono',monospace;letter-spacing:-0.02em;word-break:break-word}
+.result-label{font-size:12px;color:var(--text-3);margin-top:6px;text-transform:uppercase;letter-spacing:0.06em;font-weight:600}
+.note{font-size:13px;color:var(--text-3);line-height:1.6;background:var(--bg-2);border:1px solid var(--line);border-radius:10px;padding:14px 16px}
+.tbl-wrap{overflow-x:auto;margin-top:16px}
+.data-table{width:100%;border-collapse:separate;border-spacing:0;font-size:14px;min-width:560px}
+.data-table td,.data-table th{white-space:nowrap}
+.tag-ok{color:#047857;font-weight:700}.tag-warn{color:#B45309;font-weight:700}.tag-bad{color:#B91C1C;font-weight:700}
+.explain h2{font-size:24px;margin-top:48px}.explain h3{font-size:18px;margin-top:28px}
+.explain p,.explain li{font-size:15px;line-height:1.75;color:var(--text-2);margin-top:14px}
+.explain ul,.explain ol{padding-left:22px}.explain li{margin-top:8px}
+.explain a{color:var(--accent);font-weight:600}
+</style>
+<script defer src="/_vercel/insights/script.js"></script>
+</head><body data-screen-label="Tools · Rebate Calculator">
+<nav class="nav">
+  <div class="nav-inner">
+    <a class="nav-logo" href="../index.html"><span class="nav-logo-mark"></span><span>unotag</span></a>
+    <div class="nav-links">
+      <div class="nav-dropdown">
+        <span class="nav-dropdown-trigger">Industries <svg width="10" height="10" viewBox="0 0 12 12" fill="none"><path d="M3 4.5L6 7.5L9 4.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></span>
+        <div class="nav-dropdown-menu">
+          <a class="nav-dd-item" href="../industries/building-materials.html"><div class="nav-dd-icon"></div><div><div class="nav-dd-title">Building Materials</div><div class="nav-dd-sub">Paints, cement, tiles, plywood</div></div></a>
+          <a class="nav-dd-item" href="../industries/fmcg.html"><div class="nav-dd-icon"></div><div><div class="nav-dd-title">FMCG</div><div class="nav-dd-sub">Food, personal care, household</div></div></a>
+          <a class="nav-dd-item" href="../industries/electronics.html"><div class="nav-dd-icon"></div><div><div class="nav-dd-title">Electronics</div><div class="nav-dd-sub">Appliances, devices, components</div></div></a>
+          <a class="nav-dd-item" href="../industries/automotive.html"><div class="nav-dd-icon"></div><div><div class="nav-dd-title">Automotive Parts</div><div class="nav-dd-sub">Lubricants, batteries, tyres, spares</div></div></a>
+          <a class="nav-dd-item" href="../industries/pharmaceuticals.html"><div class="nav-dd-icon"></div><div><div class="nav-dd-title">Pharmaceuticals</div><div class="nav-dd-sub">Chemists, stockists, OTC</div></div></a>
+          <a class="nav-dd-item" href="../industries/cosmetics.html"><div class="nav-dd-icon"></div><div><div class="nav-dd-title">Cosmetics</div><div class="nav-dd-sub">Salons, advisors, counters</div></div></a>
+          <a class="nav-dd-item" href="../industries/chemicals-fertilizers.html"><div class="nav-dd-icon"></div><div><div class="nav-dd-title">Chemicals &amp; Fertilizers</div><div class="nav-dd-sub">Agro-dealers, krishi kendras</div></div></a>
+          <a class="nav-dd-item" href="../industries/apparel-hosiery.html"><div class="nav-dd-icon"></div><div><div class="nav-dd-title">Apparel &amp; Hosiery</div><div class="nav-dd-sub">MBOs, wholesalers, EBOs</div></div></a>
+        </div>
+      </div>
+      <a href="../features/qr-programs.html">Platform</a>
+      <a href="../pricing.html">Pricing</a>
+      <a href="../about.html">About</a>
+      <a href="../careers.html">Careers</a>
+      <a href="../blog/index.html">Blog</a>
+      <a href="../case-studies/index.html">Case Studies</a>
+      <a class="btn btn-primary" style="padding:10px 18px;font-size:14px" href="../contact.html">Talk to Sales</a>
+    </div>
+  </div>
+</nav>
+<section class="industry-hero" style="padding-bottom:40px">
+  <div class="hero-bg"><div class="grid-bg"></div></div>
+  <div class="container" style="position:relative;z-index:1">
+    <div class="breadcrumb"><a href="../index.html">Home</a><span class="breadcrumb-sep">/</span><a href="index.html">Tools</a><span class="breadcrumb-sep">/</span><span style="color:var(--text)">Rebate Calculator</span></div>
+    <div style="max-width:820px">
+      <span class="eyebrow"><span class="eyebrow-dot"></span> Free tool</span>
+      <h1 class="mt-24" style="font-size:clamp(30px,4.2vw,46px)">Rebate calculator for distributors and dealers: <span class="gtext">tiered rebate accrual</span>, next-tier gap and TDS</h1>
+      <p class="lead mt-24">Enter the partner's annual target, purchases to date and up to four rebate tiers. The calculator projects year-end purchases at the current run rate, shows the rebate accrued and projected, the purchases needed for the next tier and what it unlocks, and the 194R TDS if you settle in cash.</p>
+    </div>
+  </div>
+</section>
+<section class="section" style="padding-top:30px">
+  <div class="container" style="max-width:1040px">
+<div class="tool-grid"><div><label class="tool-label" for="r-target">Annual purchase target for this partner (₹)</label><input class="tool-input" id="r-target" type="number" value="12000000" min="0" step="any"/><span class="tool-hint">The number the rebate tiers are measured against.</span></div><div><label class="tool-label" for="r-ytd">Actual purchases year to date (₹)</label><input class="tool-input" id="r-ytd" type="number" value="5500000" min="0" step="any"/></div><div><label class="tool-label" for="r-months">Months elapsed in the year</label><input class="tool-input" id="r-months" type="number" value="6" min="0" step="1"/><span class="tool-hint">Used to project year-end purchases at the current run rate.</span></div><div><label class="tool-label" for="r-ttype">Tier thresholds are entered as</label><select class="tool-input" id="r-ttype"><option value="pct" selected>% of target</option><option value="abs">₹ purchases</option></select></div><div><label class="tool-label" for="r-mode">Tier type</label><select class="tool-input" id="r-mode"><option value="retro" selected>Retroactive: rebate % applies to all purchases</option><option value="incr">Incremental: rebate % applies only above the tier</option></select></div><div><label class="tool-label" for="r-settle">Settlement mode</label><select class="tool-input" id="r-settle"><option value="credit" selected>GST credit note against invoices</option><option value="cash">Cash or UPI payout</option></select><span class="tool-hint">Cash payouts above ₹20,000 a year may attract Section 194R TDS at 10%.</span></div><div><label class="tool-label" for="r-base">Growth bonus: last year's purchases (₹)</label><input class="tool-input" id="r-base" type="number" value="9000000" min="0" step="any"/><span class="tool-hint">Leave 0 to ignore the growth bonus.</span></div><div><label class="tool-label" for="r-gpct">Growth bonus: growth required (%)</label><input class="tool-input" id="r-gpct" type="number" value="15" min="0" step="any"/></div><div><label class="tool-label" for="r-gbonus">Growth bonus: extra rebate on all purchases if achieved (%)</label><input class="tool-input" id="r-gbonus" type="number" value="1" min="0" step="any"/></div></div><div class="mt-24"><label class="tool-label">Rebate tiers: threshold and rebate % (leave a tier at 0 to skip it)</label><div class="slab-row"><span class="slab-tag">TIER 1</span><div><label class="tool-hint" for="r-t1" style="margin:0 0 6px">Threshold (% of target, or ₹ if selected)</label><input class="tool-input" id="r-t1" type="number" value="80" min="0" step="any"/></div><div><label class="tool-hint" for="r-r1" style="margin:0 0 6px">Rebate (%)</label><input class="tool-input" id="r-r1" type="number" value="1" min="0" step="any"/></div></div><div class="slab-row"><span class="slab-tag">TIER 2</span><div><label class="tool-hint" for="r-t2" style="margin:0 0 6px">Threshold (% of target, or ₹ if selected)</label><input class="tool-input" id="r-t2" type="number" value="100" min="0" step="any"/></div><div><label class="tool-hint" for="r-r2" style="margin:0 0 6px">Rebate (%)</label><input class="tool-input" id="r-r2" type="number" value="2" min="0" step="any"/></div></div><div class="slab-row"><span class="slab-tag">TIER 3</span><div><label class="tool-hint" for="r-t3" style="margin:0 0 6px">Threshold (% of target, or ₹ if selected)</label><input class="tool-input" id="r-t3" type="number" value="120" min="0" step="any"/></div><div><label class="tool-hint" for="r-r3" style="margin:0 0 6px">Rebate (%)</label><input class="tool-input" id="r-r3" type="number" value="3" min="0" step="any"/></div></div><div class="slab-row"><span class="slab-tag">TIER 4</span><div><label class="tool-hint" for="r-t4" style="margin:0 0 6px">Threshold (% of target, or ₹ if selected)</label><input class="tool-input" id="r-t4" type="number" value="150" min="0" step="any"/></div><div><label class="tool-hint" for="r-r4" style="margin:0 0 6px">Rebate (%)</label><input class="tool-input" id="r-r4" type="number" value="4" min="0" step="any"/></div></div></div>
+<div class="mt-32 result-grid" id="t-out"></div>
+<div class="mt-24 note" id="t-note"></div>
+<div class="mt-32"><h2 style="font-size:22px">Tier by tier</h2><div id="r-table"></div></div>
+<div class="explain">
+
+<h2>How rebate accrual works</h2>
+<p>A distributor or dealer rebate is a percentage of purchases returned to the partner at year end for hitting a target. The target is expressed as tiers: 80 percent of target earns 1 percent, 100 percent earns 2 percent, 120 percent earns 3 percent. Accrual is the running estimate of what the partner has earned so far, booked pro-rata on purchases to date at the rate of the tier the partner is projected to reach, which is how this calculator shows it. Every invoice adds to the base, the tier reached decides the rate, and at year end the accrued amount becomes a claim that the partner raises and the brand settles. This calculator projects year-end purchases from the run rate to date, applies the tiers, adds a growth-on-base bonus if you use one, and shows the gap to the next tier so a sales manager can tell the partner exactly what one more order is worth.</p>
+<h2>Why rebate claims leak</h2>
+<p>Rebate claims go wrong in predictable places. The partner and the brand count different invoices, because returns, cancelled orders and inter-branch transfers are treated differently. Tier boundaries are disputed when a partner lands at 99.4 percent of target. Multiple schemes overlap, and the same invoice is claimed under two of them. Claims arrive months late, after the finance team has closed the year. Across programs Unotag runs, moving the ledger from spreadsheets to a shared, invoice-level accrual visible to the partner every month reduces disputed claim value from a range of 5 to 15 percent to under 2 percent. The practical rules are in <a href="../blog/how-to-manage-rebate-claims.html">how to manage rebate claims</a> and the platform comparison in <a href="../blog/rebate-management-companies-india.html">rebate management companies in India</a>.</p>
+<h2>Retroactive versus incremental tiers</h2>
+<p>Retroactive tiers apply the rate of the tier reached to all purchases. Incremental tiers apply each rate only to purchases above that tier's threshold, like income tax slabs. For a ₹1.2 Cr target and the default tiers, a partner who buys exactly ₹1.2 Cr earns ₹2.4 L retroactively but only ₹24,000 + ₹0 = ₹24,000 incrementally on the ₹24 L between 80 and 100 percent of target. The retroactive version is a far stronger motivator and a far larger liability; it also creates a cliff at each threshold, where a single order can move the whole year's purchases to a higher rate.</p>
+<div class="tbl-wrap"><table class="data-table"><thead><tr><th>Purchases</th><th>Retroactive rebate</th><th>Incremental rebate</th></tr></thead><tbody><tr><td>₹96 L (80%)</td><td>₹96,000 (1% of all)</td><td>₹0</td></tr><tr><td>₹1.2 Cr (100%)</td><td>₹2.4 L (2% of all)</td><td>₹24,000 (1% of ₹24 L)</td></tr><tr><td>₹1.44 Cr (120%)</td><td>₹4.32 L (3% of all)</td><td>₹72,000 (₹24 L at 1%, ₹24 L at 2%)</td></tr><tr><td>₹1.8 Cr (150%)</td><td>₹7.2 L (4% of all)</td><td>₹1.8 L (adds ₹36 L at 3%)</td></tr></tbody></table></div>
+<h2>Credit note versus cash payout</h2>
+<p>A credit note reduces what the partner owes on future invoices. It keeps the rebate inside the trade relationship, and GST on it can be adjusted where the rebate was agreed before supply and can be linked to specific invoices under Section 15(3)(b) of the CGST Act. A cash or UPI payout is simpler for the partner to feel, and it is how most loyalty-style rebates are paid, but a benefit paid outside the invoice may fall under Section 194R with 10 percent TDS above ₹20,000 per partner per year. Use the <a href="tds-calculator.html">194R TDS calculator</a> to see the annual outflow, and read how <a href="../solutions/cashback-rebate-programs.html">cashback and rebate programs</a> run on Unotag with per-partner ledgers, PAN capture and automatic aggregation. In every case confirm the treatment with your advisor.</p>
+
+</div>
+    <h2 class="mt-48" style="font-size:24px">Frequently asked questions</h2><div class="mt-16"><div class="feat-card" style="margin-top:14px"><h3 style="font-size:17px">How do you manage rebate claims for distributors and dealers?</h3><p style="font-size:14px;margin-top:8px;color:var(--text-3);line-height:1.6">Define eligible purchases at invoice level, accrue the rebate monthly against tiers, show each partner a running statement, settle at fixed dates by credit note or payout, and keep one ledger per partner across schemes. Most disputes come from mismatched invoice lists, so share the list monthly.</p></div>
+<div class="feat-card" style="margin-top:14px"><h3 style="font-size:17px">What is rebate management?</h3><p style="font-size:14px;margin-top:8px;color:var(--text-3);line-height:1.6">Rebate management is the process of setting rebate tiers, tracking each partner's purchases against them, accruing the liability through the year, validating claims and settling them by credit note or payout. Done well it turns a year-end argument into a monthly statement both sides trust.</p></div>
+<div class="feat-card" style="margin-top:14px"><h3 style="font-size:17px">What is the difference between a retroactive and an incremental rebate?</h3><p style="font-size:14px;margin-top:8px;color:var(--text-3);line-height:1.6">A retroactive rebate applies the rate of the tier reached to all purchases in the year. An incremental rebate applies each rate only to purchases above that tier's threshold. Retroactive tiers motivate strongly and cost more; incremental tiers are smoother and cheaper.</p></div>
+<div class="feat-card" style="margin-top:14px"><h3 style="font-size:17px">Should rebates be paid by credit note or cash?</h3><p style="font-size:14px;margin-top:8px;color:var(--text-3);line-height:1.6">Credit notes keep the rebate inside the trade account and may allow GST adjustment where the rebate was agreed before supply and linked to invoices. Cash or UPI payouts are felt more by the partner but may attract Section 194R TDS above ₹20,000 a year. Confirm with your advisor.</p></div>
+<div class="feat-card" style="margin-top:14px"><h3 style="font-size:17px">Does Section 194R TDS apply to distributor rebates?</h3><p style="font-size:14px;margin-top:8px;color:var(--text-3);line-height:1.6">Section 194R covers benefits or perquisites above ₹20,000 per recipient per financial year at 10 percent. Pure trade discounts on invoice are generally treated differently from cash payouts or gifts. This calculator applies 194R only to cash settlement; confirm the facts of your scheme with your advisor.</p></div>
+<div class="feat-card" style="margin-top:14px"><h3 style="font-size:17px">How often should rebates be accrued and settled?</h3><p style="font-size:14px;margin-top:8px;color:var(--text-3);line-height:1.6">Accrue monthly, so finance carries an accurate liability and partners can see progress. Settle quarterly or annually, depending on cash flow and scheme rules, and publish the settlement calendar in the scheme circular. Across programs Unotag runs, monthly statements cut claim disputes to under 2 percent of value.</p></div></div>
+    <div class="mt-48 cta-banner" style="padding:44px 40px">
+      <h3 style="color:#fff;font-size:22px">Want rebate accrual and claims run on one ledger?</h3>
+      <p style="color:#CBD5E1;margin:12px auto 0;max-width:480px;font-size:15px">Unotag mirrors your channel in a sandbox within 48 hours — email <a href="mailto:support@unomok.com" style="color:#7DD3FC">support@unomok.com</a>.</p>
+      <div class="row mt-24" style="justify-content:center"><a class="btn" style="background:var(--accent,#4338CA);color:#fff" href="../contact.html">Talk to Sales →</a></div>
+    </div>
+    <h2 class="mt-48" style="font-size:22px">More free tools</h2>
+    <div class="grid-3 mt-24" id="more-tools"></div>
+  </div>
+</section>
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div><div class="nav-logo" style="font-size:22px"><span class="nav-logo-mark"></span><span>unotag</span></div><p style="font-size:14px;margin-top:16px;max-width:280px;color:#94A3B8">Channel loyalty, incentives and AI transformation — built for Indian enterprises.</p></div>
+      <div><h5>Industries</h5><ul><li><a href="../industries/building-materials.html">Building Materials</a></li><li><a href="../industries/fmcg.html">FMCG</a></li><li><a href="../industries/electronics.html">Electronics</a></li><li><a href="../industries/automotive.html">Automotive Parts</a></li><li><a href="../industries/pharmaceuticals.html">Pharmaceuticals</a></li><li><a href="../industries/cosmetics.html">Cosmetics</a></li><li><a href="../industries/chemicals-fertilizers.html">Chemicals &amp; Fertilizers</a></li><li><a href="../industries/apparel-hosiery.html">Apparel &amp; Hosiery</a></li></ul></div>
+      <div><h5>Platform</h5><ul><li><a href="../features/qr-programs.html">QR Programs</a></li><li><a href="../features/invoice-incentives.html">Invoice Incentives</a></li><li><a href="../features/dealer-incentives.html">Dealer Incentives</a></li><li><a href="../features/dealer-ordering.html">Dealer Ordering</a></li><li><a href="../features/ai-tools.html">AI &amp; Voice</a></li><li><a href="../features/whatsapp-portal.html">WhatsApp Portal</a></li></ul></div>
+      <div><h5>Solutions</h5><ul><li><a href="../solutions/retailer-loyalty-program.html">Retailer Loyalty</a></li><li><a href="../solutions/distributor-rewards-platform.html">Distributor Rewards</a></li><li><a href="../solutions/influencer-loyalty-program.html">Influencer Loyalty</a></li><li><a href="../solutions/anti-counterfeit.html">Anti-Counterfeit</a></li><li><a href="../solutions/supply-chain-traceability.html">Traceability</a></li><li><a href="../solutions/digital-warranty-management.html">Digital Warranty</a></li><li><a href="../solutions/sales-incentive-programs.html">Sales Incentives</a></li><li><a href="../solutions/channel-partner-engagement.html">Partner Engagement</a></li></ul></div>
+      <div><h5>Company</h5><ul><li><a href="../about.html">About</a></li><li><a href="../pricing.html">Pricing</a></li><li><a href="../careers.html">Careers</a></li><li><a href="../contact.html">Contact</a></li><li><a href="../blog/index.html">Blog</a></li><li><a href="../case-studies/index.html">Case Studies</a></li><li><a href="../tools/index.html">Free Tools</a></li><li><a href="../glossary/index.html">Glossary</a></li><li><a href="../privacy.html">Privacy</a></li><li><a href="../terms.html">Terms</a></li><li><a href="../security.html">Security</a></li></ul></div>
+    </div>
+    <div class="footer-bottom"><span>© 2026 Unotag Technologies Pvt Ltd</span><span>support@unomok.com</span></div>
+  </div>
+</footer>
+<script src="../assets/site.js"></script>
+<script>
+function tfmt(n){if(!isFinite(n))return "n/a";var s=n<0?"-":"";n=Math.abs(n);if(n>=1e7)return s+"₹"+(n/1e7).toFixed(2)+" Cr";if(n>=1e5)return s+"₹"+(n/1e5).toFixed(1)+" L";return s+"₹"+Math.round(n).toLocaleString("en-IN")}
+function nfmt(n){if(!isFinite(n))return "n/a";if(Math.abs(n)>=1e7)return (n/1e7).toFixed(2)+" Cr";if(Math.abs(n)>=1e5)return (n/1e5).toFixed(1)+" L";return Math.round(n).toLocaleString("en-IN")}
+function pfmt(n,d){if(!isFinite(n))return "n/a";return n.toFixed(d===undefined?1:d)+"%"}
+function num(id){var el=document.getElementById(id);if(!el)return 0;var v=parseFloat(el.value);return isFinite(v)?v:0}
+function val(id){var el=document.getElementById(id);return el?el.value:""}
+function card(v,l){return '<div class="result-card"><div class="result-num">'+v+'</div><div class="result-label">'+l+'</div></div>'}
+
+function rebRead(){return {target:num("r-target"),ytd:num("r-ytd"),months:num("r-months"),ttype:val("r-ttype"),mode:val("r-mode"),settle:val("r-settle"),base:num("r-base"),gpct:num("r-gpct"),gbonus:num("r-gbonus"),
+ tiers:[[num("r-t1"),num("r-r1")],[num("r-t2"),num("r-r2")],[num("r-t3"),num("r-r3")],[num("r-t4"),num("r-r4")]]};}
+function rebCompute(v){
+  var target=Math.max(0,v.target),ytd=Math.max(0,v.ytd),months=Math.min(12,Math.max(0,v.months));
+  var projected=months>0?ytd/months*12:ytd;
+  var tiers=v.tiers.filter(function(t){return t[0]>0}).map(function(t){return {thr:v.ttype==="pct"?target*t[0]/100:t[0],rate:t[1]/100,raw:t[0]}}).sort(function(a,b){return a.thr-b.thr});
+  function rebate(p){
+    if(p<=0||!tiers.length)return 0;
+    if(v.mode==="retro"){var r=0;for(var i=0;i<tiers.length;i++){if(p>=tiers[i].thr)r=tiers[i].rate;}return p*r;}
+    var s=0;for(var j=0;j<tiers.length;j++){if(p<=tiers[j].thr)break;var upper=j+1<tiers.length?Math.min(p,tiers[j+1].thr):p;s+=(upper-tiers[j].thr)*tiers[j].rate;}return s;
+  }
+  function bonus(p){if(v.base<=0||v.gbonus<=0)return 0;var g=(p-v.base)/v.base*100;return g>=v.gpct?p*v.gbonus/100:0;}
+  var projRebate=rebate(projected)+bonus(projected);
+  var accrued=projected>0?projRebate*ytd/projected:0;
+  var growth=v.base>0?(projected-v.base)/v.base*100:NaN;
+  var next=null;for(var k=0;k<tiers.length;k++){if(projected<tiers[k].thr){next=tiers[k];break;}}
+  var gap=next?next.thr-projected:0,unlock=next?rebate(next.thr)+bonus(next.thr)-projRebate:0;
+  var eff=projected>0?projRebate/projected*100:0;
+  var tds=v.settle==="cash"&&projRebate>20000?projRebate*0.10:0;
+  var rows=tiers.map(function(t,i){var at=rebate(t.thr)+bonus(t.thr);return {tier:i+1,thr:t.thr,raw:t.raw,rate:t.rate,at:at,eff:t.thr>0?at/t.thr*100:0,status:ytd>=t.thr?"reached":(projected>=t.thr?"projected":"gap"),gap:Math.max(0,t.thr-projected)};});
+  return {projected:projected,pct:target>0?projected/target*100:0,accrued:accrued,projRebate:projRebate,bonus:bonus(projected),growth:growth,next:next,gap:gap,unlock:unlock,eff:eff,tds:tds,rows:rows,tierCount:tiers.length,net:projRebate-tds};
+}
+function calcRebate(){
+  var v=rebRead(),o=rebCompute(v);
+  document.getElementById("t-out").innerHTML=
+    card(tfmt(o.projected),"Projected year-end purchases (run rate)")+
+    card(pfmt(o.pct),"Projected achievement of target")+
+    card(tfmt(o.accrued),"Rebate accrued to date at projected tier")+
+    card(tfmt(o.projRebate),"Projected rebate incl. growth bonus")+
+    card(pfmt(o.eff,2),"Effective rebate on purchases")+
+    card(o.next?tfmt(o.gap):"Top tier","Purchases needed for next tier")+
+    card(o.next?tfmt(o.unlock):"n/a","Extra rebate the next tier unlocks")+
+    card(tfmt(o.tds),"194R TDS estimate if paid in cash");
+  var tb="";
+  o.rows.forEach(function(r){
+    var st=r.status==="reached"?'<span class="tag-ok">Reached</span>':(r.status==="projected"?'<span class="tag-warn">On track at run rate</span>':'<span class="tag-bad">Gap '+tfmt(r.gap)+'</span>');
+    tb+="<tr><td>Tier "+r.tier+"</td><td>"+tfmt(r.thr)+(v.ttype==="pct"?" ("+pfmt(r.raw,0)+" of target)":"")+"</td><td>"+pfmt(r.rate*100,2)+"</td><td>"+tfmt(r.at)+"</td><td>"+pfmt(r.eff,2)+"</td><td>"+st+"</td></tr>";
+  });
+  document.getElementById("r-table").innerHTML=o.tierCount?'<div class="tbl-wrap"><table class="data-table"><thead><tr><th>Tier</th><th>Threshold</th><th>Rebate</th><th>Rebate at threshold (incl. growth bonus)</th><th>Effective %</th><th>Status</th></tr></thead><tbody>'+tb+'</tbody></table></div>':'<p class="note">Enter at least one tier with a threshold above 0.</p>';
+  var n="At the current run rate this partner lands at "+tfmt(o.projected)+", which is "+pfmt(o.pct)+" of target. ";
+  if(v.mode==="retro")n+="Retroactive tiers reprice every rupee purchased when a threshold is crossed, so the last order before year end can be worth several times its own value in rebate. ";
+  else n+="Incremental tiers pay the higher rate only on purchases above each threshold, so the rebate curve is smooth and cheaper. ";
+  if(isFinite(o.growth))n+="Growth over last year is "+pfmt(o.growth)+(o.bonus>0?", so the growth bonus of "+tfmt(o.bonus)+" is included. ":", short of the "+pfmt(v.gpct,0)+" needed for the growth bonus. ");
+  if(v.settle==="cash")n+=(o.tds>0?"Cash settlement above ₹20,000 a year is treated here as a benefit under Section 194R with 10% TDS, leaving "+tfmt(o.net)+" in hand. ":"Cash settlement below ₹20,000 a year sits under the 194R threshold in this estimate. ");
+  else n+="Credit-note settlement reduces the partner's payable rather than paying cash; GST on the credit note can be adjusted only where the rebate was agreed before supply and linked to invoices. ";
+  n+="This is an estimate of the principle, not tax advice. Confirm with your advisor.";
+  document.getElementById("t-note").textContent=n;
+}
+["r-target","r-ytd","r-months","r-ttype","r-mode","r-settle","r-base","r-gpct","r-gbonus","r-t1","r-r1","r-t2","r-r2","r-t3","r-r3","r-t4","r-r4"].forEach(function(i){var e=document.getElementById(i);e.addEventListener("input",calcRebate);e.addEventListener("change",calcRebate)});calcRebate();
+</script>
+<script>
+(function(){var T=[["qps-scheme-calculator.html","QPS Scheme Calculator","Quantity purchase scheme payouts, slab cliffs and total outflow across retailers."],["rebate-calculator.html","Rebate Calculator","Tiered rebate accrual, next-tier gap and 194R impact for distributors and dealers."],["counterfeit-loss-calculator.html","Counterfeit Loss Calculator","Revenue and margin lost to fakes, and the payback of an authentication program."],["warranty-registration-calculator.html","Warranty Registration Calculator","Registration rate, claim leakage and digital warranty ROI."],["qr-code-generator.html","Free QR Code Generator","Website, WhatsApp, Wi-Fi, UPI, vCard and text QR codes as PNG and print-ready SVG."],["index.html","Scheme Ideas Generator","Scheme designs, redemptions and promotion plans by industry, audience and goal."],["roi-calculator.html","Loyalty ROI Calculator","Program cost, incremental margin and payback period from five inputs."],["tds-calculator.html","TDS 194R Calculator","Check TDS applicability and deduction on channel rewards and incentives."],["slab-designer.html","Scheme Slab Designer","Marginal payout rates, gaming-risk verdicts and cost per 1,000 counters."],["qr-cost-estimator.html","QR Serialisation Cost Estimator","Per-unit and monthly costs for QR loyalty and anti-counterfeit programs."],["loyalty-program-cost-calculator.html","Loyalty Program Cost Calculator","Reward economics, platform cost, MAU and break-even uplift from product value and margin."],["launch-checklist.html","Loyalty Program Launch Checklist","Interactive 90-day checklist across strategy, build, pilot and scale."],["festive-calendar.html","Festive Scheme Calendar","Region-wise festival windows with scheme-launch lead times."]];
+var here=location.pathname.split('/').pop()||'index.html';var h='';
+T.forEach(function(t){if(t[0]===here)return;h+='<a class="card" href="'+t[0]+'" style="display:block"><h4 style="font-size:16px">'+t[1]+'</h4><p style="font-size:13px;margin-top:8px;color:var(--text-3)">'+t[2]+'</p><div style="margin-top:12px;color:var(--accent-2);font-size:13px;font-weight:600">Open tool →</div></a>'});
+document.getElementById('more-tools').innerHTML=h})();
+</script>
+</body></html>
