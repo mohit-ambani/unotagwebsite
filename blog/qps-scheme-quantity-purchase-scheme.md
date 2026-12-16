@@ -1,7 +1,7 @@
-Title: QPS Scheme: Full Form, Meaning and How It Works
+Title: QPS Scheme Full Form: Quantity Purchase Scheme with Example
 URL: https://unotags.com/blog/qps-scheme-quantity-purchase-scheme.html
 Updated: 2026-12-16
-Summary: QPS stands for Quantity Purchase Scheme: a slab-based trade scheme that pays a dealer or retailer more per unit as the quantity bought in a period rises.
+Summary: QPS full form is Quantity Purchase Scheme: dealers and retailers earn more per unit as purchases cross slabs. See a worked paint example and dealer maths.
 
 Tax law update: since 1 April 2026, Section 194R is covered by Section 393(1), Table Sl. No. 8(iv) of the Income-tax Act, 2025. The 10% rate and ₹20,000 threshold are unchanged.
 
@@ -15,9 +15,9 @@ By [Mohit Ambani](https://unotags.com/about.html), Director & Co-founder, Unotag
 
 **QPS stands for Quantity Purchase Scheme. It is a trade scheme in which a manufacturer pays a dealer or retailer a rising benefit, in cash, credit note or free goods, as the quantity bought in a set period crosses pre-defined slabs. A typical Indian QPS has three to five slabs on monthly or quarterly purchases, with the payout stated per unit or as a percentage of purchase value, and the benefit settled after the period once purchases are verified. It is the most common retailer scheme in paints, FMCG, lubricants and building materials in India.** 
 
-## What a QPS actually is 
+## What is a QPS scheme in FMCG and other trades? 
 
-A QPS is a volume ladder. The brand publishes slabs, for example 20, 50, 100 and 200 units in a month, and attaches a payout to each. The retailer buys through the month, the brand counts the quantity from invoices or scans, and the slab reached decides the payout. Three design choices decide whether the scheme is generous or mean, and they are rarely printed on the slab sheet.
+A QPS is a volume ladder for the dealer or retailer. The brand publishes slabs, for example 20, 50, 100 and 200 units in a month, with a payout for each. The retailer buys through the month. The brand counts the quantity from invoices or scans. The slab reached decides the payout. Three design choices decide how generous the scheme really is, and the slab sheet rarely shows them.
 
 - **Per-unit or percentage.** Per-unit payouts (₹15 a litre, ₹3 a pack) are easy for the counter to understand. Percentage payouts (2 percent, 3 percent, 4.5 percent) track value and suit mixed price points.
 - **Period.** Monthly QPS drives regular buying; quarterly QPS drives bigger lifts but invites end-of-quarter stocking.
@@ -71,7 +71,7 @@ Distributors push stock into retailers in the last week to cross their own slab,
 
 #### Dummy billing
 
-Invoices raised to a retailer and reversed after the period, or split across two counters owned by one family, to reach a slab. This is the most common leakage in QPS and the hardest to see on paper.
+Dummy billing means invoices raised to a retailer and reversed after the period, or split across two counters owned by one family, to reach a slab. It is the most common leakage in QPS and the hardest to see on paper.
 
 4
 

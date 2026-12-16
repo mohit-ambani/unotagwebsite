@@ -1,13 +1,13 @@
 Title: Cash Discount Scheme for Dealers: Slabs and Calculation
 URL: https://unotags.com/blog/cash-discount-scheme-for-dealers.html
 Updated: 2026-12-16
-Summary: How a cash discount scheme for dealers works: a per-unit or percentage benefit by days from billing to full payment, day slabs.
+Summary: Cash discount for dealers: a per-unit or % of invoice value rate by days to full payment, e.g. 2%, 1.25%, 0.5%. See slabs and a worked FIFO example.
 
 Program Design 
 
 # Cash discount scheme for dealers: rules, day slabs and calculation 
 
-A cash discount scheme for dealers pays a fixed amount per unit, or a percentage of invoice value, for paying an invoice early. Count the days from billing to full payment, find the day slab, and apply its rate. On-account payments clear the oldest unpaid invoices first, and settlement is normally by credit note. 
+A cash discount scheme for dealers pays a fixed amount per unit, or a percentage of invoice value, for paying an invoice early. A percentage rate is calculated on the invoice value. A per-unit rate is calculated on the units billed. Count the days from billing to full payment, find the day slab, and apply its rate. On-account payments clear the oldest unpaid invoices first, and settlement is normally by credit note. 
 
 By [Mohit Ambani](https://unotags.com/about.html), Director & Co-founder, Unotag · Updated 4 October 2026 
 
@@ -17,7 +17,7 @@ By [Mohit Ambani](https://unotags.com/about.html), Director & Co-founder, Unotag
 
 Cash discount, CD in most circulars, rewards speed of payment, not volume. The manufacturer bills on credit terms of, say, 30 days. A dealer who pays sooner saves the manufacturer working capital and credit risk, and the scheme shares part of that saving. Four things define the scheme.
 
-- **Rate form.** A rupee amount per unit (per bag, per tonne, per case) or a percentage of invoice value. Per-unit rates are common in cement and other bulk goods; percentages suit mixed product ranges.
+- **Rate form.** A rupee amount per unit (per bag, per tonne, per case) or a percentage of invoice value. A percentage scheme applies its rate to the value of each fully paid invoice, for example 2 percent for payment within 7 days. Per-unit rates are common in cement and other bulk goods. Percentages suit mixed product ranges.
 - **Day slabs.** The rate falls as the days to payment rise. The earliest slab carries the highest rate and the benefit is nil beyond the credit period.
 - **Full payment.** An invoice earns cash discount only when it is fully paid, and the date of full payment decides the slab. A part payment does not earn a proportionate discount unless the circular says so.
 - **Matching rule.** Dealers usually pay round sums on account, not invoice by invoice. The scheme needs a rule for applying money to invoices, and the standard one is first in, first out: the oldest unpaid invoice is cleared first.
@@ -33,7 +33,7 @@ An illustrative per-unit slab sheet for a cement dealer on 30 days credit:
 | 16 to 30 days | ₹2 |
 | More than 30 days | Nil |
 
-A percentage version would read 2 percent, 1.25 percent and 0.5 percent of invoice value for the same slabs. In either form, define how days are counted. The usual convention, used here, is the number of days between the invoice date and the date funds are received, so an invoice dated 5 June and paid on 20 June is paid in 15 days. If the invoice date itself is counted as day one, the same payment is on day 16 and falls into the next slab. The circular must pick one. 
+In percentage form, the same slabs would pay 2 percent, 1.25 percent and 0.5 percent of invoice value. In either form, define how days are counted. The usual convention, used here, is the number of days between the invoice date and the date funds are received. So an invoice dated 5 June and paid on 20 June is paid in 15 days. If the invoice date itself is counted as day one, the same payment is on day 16 and falls into the next slab. The circular must pick one. 
 
 ## Why on-account money is matched FIFO 
 

@@ -1,21 +1,21 @@
-Title: Incentive Slab Design: How to Set Slabs for Dealers and Retailers
+Title: Incentive Slab: Meaning, Format and Slab Design for Dealers
 URL: https://unotags.com/blog/incentive-slab.html
 Updated: 2026-12-16
-Summary: An incentive slab is a threshold at which the payout rate changes. How to set thresholds from your own base data, marginal versus retroactive payout.
+Summary: An incentive slab is a threshold where the payout rate changes. See its meaning, sample slab ladders and how to set thresholds from your own data.
 
 Program Design 
 
 # Incentive slab design for dealers, retailers and sales teams 
 
-An incentive slab is a threshold at which the payout rate in a trade or sales scheme changes. Set slabs from last period's purchases: the first near the 40th to 50th percentile and the top near the 85th to 90th. Use three to five slabs, pay on a marginal basis and cap each partner. 
+Incentive slab meaning: a threshold at which the payout rate in a trade or sales scheme changes. Set slabs from last period's purchases. Put the first near the 40th to 50th percentile and the top near the 85th to 90th. Use three to five slabs, pay on a marginal basis and cap each partner. 
 
 By [Mehul Jain](https://unotags.com/about.html), Co-founder & COO, Unotag · Updated 8 September 2026 
 
-**An incentive slab is a threshold in a trade or sales scheme at which the payout rate changes, so that a partner who reaches a higher slab earns a higher rate per unit, per rupee or per point of target. Well-designed slabs are set from the partner base's own distribution, usually with the first threshold near the 40th to 50th percentile of last period's purchases and the top threshold near the 85th to 90th, pay on a marginal basis to avoid cliff effects, use three to five slabs, and carry a cap per partner. Slabs set by round numbers instead of data are the commonest reason trade schemes overpay.** 
+**An incentive slab is a threshold in a trade or sales scheme at which the payout rate changes. A partner who reaches a higher slab earns a higher rate per unit, per rupee or per point of target. Good slabs are set from the partner base's own data. The first threshold usually sits near the 40th to 50th percentile of last period's purchases and the top near the 85th to 90th. Pay on a marginal basis to avoid cliff effects, use three to five slabs and cap each partner. Slabs set by round numbers instead of data are the commonest reason trade schemes overpay.** 
 
 ## Anatomy of a slab 
 
-A slab has four parts: a metric (units, value, growth percentage, target achievement), a threshold (the number at which the slab starts), a rate (what is paid inside the slab) and a settlement basis (marginal or retroactive). Most scheme documents print the first three and leave the fourth ambiguous, which is where disputes and overpayment come from. State all four. 
+Incentive slab format: every slab has four parts. The metric is what is counted: units, value, growth percentage or target achievement. The threshold is the number at which the slab starts. The rate is what is paid inside the slab. The settlement basis is marginal or retroactive. Most scheme documents print the first three and leave the fourth unclear, which is where disputes and overpayment come from. State all four. 
 
 ## Setting thresholds from base data 
 

@@ -1,7 +1,7 @@
-Title: Auto Parts Dealer Strategy: Segmentation and Scheme Mix
+Title: Auto Parts Dealer Strategy: Segments, Scheme Mix and Rewards
 URL: https://unotags.com/blog/auto-parts-dealer-strategy.html
 Updated: 2026-12-16
-Summary: How auto parts brands can structure their distributor and retailer network: channel tiers by product line, segmenting dealers by role and potential.
+Summary: Auto parts dealer strategy: map the channel by product line, segment dealers by role and potential, and tie scheme slabs and rewards to collections.
 
 Industry Playbooks 
 
@@ -15,7 +15,7 @@ By [Abhay Singh](https://unotags.com/about.html), CTO, Unotag · Updated 14 Octo
 
 ## Draw the channel as it really is 
 
-A typical auto parts channel has the brand, sometimes a C&F agent, then distributors who may be appointed by product line or by territory, then spare-part retailers, multi-brand stores, tyre and battery shops, and finally the garages and mechanics who fit the parts. Some large retailers in the auto market also act as wholesalers to smaller shops in surrounding towns. Before designing any scheme, list every account that buys from you or your distributors and mark three things: which lines it buys, whom it sells to, and whether it is a destination for mechanics or for vehicle owners. 
+Start by listing every account that buys from you or your distributors. For each one, mark three things: which lines it buys, whom it sells to, and whether mechanics or vehicle owners come to it. A typical auto parts channel runs from the brand, sometimes through a C&F agent, to distributors appointed by product line or territory. Below them sit spare-part retailers, multi-brand stores, tyre and battery shops, and the garages and mechanics who fit the parts. Some large retailers also act as wholesalers to smaller shops in nearby towns. 
 
 ## Segment dealers by role and potential 
 

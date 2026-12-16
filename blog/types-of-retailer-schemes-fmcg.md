@@ -1,7 +1,7 @@
-Title: Types of Retailer Schemes for FMCG Brands
+Title: Retailer Schemes for FMCG Brands: 12 Types for Kirana Trade
 URL: https://unotags.com/blog/types-of-retailer-schemes-fmcg.html
 Updated: 2026-12-16
-Summary: 12 retailer scheme types for FMCG brands in India's kirana and general trade — QPS, display schemes, lines-per-call schemes and more.
+Summary: 12 retailer scheme types for FMCG kirana and wholesale trade: QPS, display, lines-per-call and loyalty rewards, with slab math and gaming controls.
 
 Tax law update: since 1 April 2026, Section 194R is covered by Section 393(1), Table Sl. No. 8(iv) of the Income-tax Act, 2025. The 10% rate and ₹20,000 threshold are unchanged.
 
@@ -17,7 +17,7 @@ India's general trade is 8–13 million kirana stores doing 80%+ of FMCG volume 
 
 The classic route-to-market runs: **company → C&F agent → distributor → distributor salesman (DSM) on a beat → kirana / general-trade retailer → consumer**. But that clean diagram covers only part of the universe. Distributor beats realistically service 1–3 million outlets with weekly calls; the remaining millions of kiranas — smaller towns, rural feeder markets, the paan-plus shop at the corner — buy from **wholesalers** in the local mandi, from cash-and-carry, or increasingly from **e-B2B apps** like Udaan and JioMart Partner. A scheme designed only around distributor billing never touches most of the market. 
 
-Margins are thin and velocity-driven. A kirana typically earns **8–12% on food and staples, 10–16% on personal care and household**, and makes its living on rotation, not markup. The retailer's daily decisions are: which brand's SKU gets the eye-level shelf, which gets the window, which of two near-identical detergents the shopkeeper hands over when the customer says "koi bhi de do". Schemes exist to win exactly those three decisions. 
+Schemes exist to win three daily retailer decisions: which brand's SKU gets the eye-level shelf, which gets the window, and which of two near-identical detergents the shopkeeper hands over when the customer says "koi bhi de do". Margins are thin and velocity-driven. A kirana typically earns **8–12% on food and staples, 10–16% on personal care and household**, and makes its living on rotation, not markup. 
 
 Two beat-level metrics anchor almost every FMCG scheme: **bill cuts** (did the outlet buy at all this call — productive call rate) and **lines per call** (how many distinct SKUs were on the bill). A brand with 40 SKUs that gets only 4 lines into an outlet is losing 90% of its shelf opportunity; that is why so many schemes below reward breadth and regularity, not just volume. And because a single kirana's monthly purchase of any one brand may be just ₹3,000–15,000, rewards must be micro, instant and frictionless — the quarterly credit note that works for a pipes dealer is meaningless at kirana scale. 
 

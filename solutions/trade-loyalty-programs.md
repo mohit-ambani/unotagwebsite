@@ -1,7 +1,7 @@
-Title: Trade Loyalty Programs: Distributors, Dealers and Retailers
+Title: Dealer, Retailer and Channel Trade Loyalty Programs | Unotag
 URL: https://unotags.com/solutions/trade-loyalty-programs.html
 Updated: 2026-12-16
-Summary: Trade loyalty programs across every channel tier — distributor schemes, dealer slabs, retailer points and influencer QR rewards on one platform.
+Summary: Dealer and retailer loyalty programs on one platform: quarterly slabs, QR and invoice points, instant UPI and distributor schemes. Run a 90-day pilot.
 
 Trade Loyalty 
 
@@ -43,7 +43,7 @@ Invoice and QR earning, display schemes and instant UPI — kirana to chemist.
 
 #### Influencer tier
 
-Per-pack QR rewards for masons, electricians, painters, plumbers and mechanics.
+Influencers scan the QR code on each pack and earn a reward. Built for masons, electricians, painters, plumbers and mechanics.
 
 #### Cross-tier intelligence
 
@@ -67,7 +67,7 @@ Your channel structure mirrored — tiers, territories, hierarchies.
 
 #### Launch tier-correct programs
 
-Each audience gets mechanics that fit its economics.
+Each tier gets its own earning rules: slabs for dealers, invoice and QR points for retailers, secondary-sales schemes for distributors and per-pack QR rewards for influencers.
 
 3
 

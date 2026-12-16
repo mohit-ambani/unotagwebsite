@@ -35,7 +35,7 @@ The employer differs across these groups, and that matters for how the incentive
 | Risk if used alone | Activity without results: visits that sell nothing | Short cuts: loading stock, ignoring small outlets |
 | Best for | New recruits, merchandisers, coverage expansion | Experienced sales staff, promoters |
 
-Neither works alone. A plan paid purely on visits produces visits. A plan paid purely on order value pushes the officer toward three large dealers and away from the forty small outlets the brand wanted covered. The usual answer is a floor of verified inputs that unlocks an output-based earning. New recruits lean toward inputs for the first two or three months, because they cannot yet influence output much, and shift toward outputs after. 
+Use both. Set a floor of verified inputs that unlocks an output-based earning. A plan paid purely on visits produces visits. A plan paid purely on order value pushes the officer toward three large dealers and away from the forty small outlets the brand wanted covered. New recruits lean toward inputs for the first two or three months, because they cannot yet influence output much. After that, shift them toward outputs. 
 
 ## Verified activity: what should count 
 
@@ -144,7 +144,7 @@ An order booked with a friendly retailer and returned after payout. Hold-back an
 
 If the supervisor's own incentive depends on the team's numbers, the sign-off is not independent. Sample audits by someone outside the reporting line, including calls to outlets, are the backstop. 
 
-The honest position is that verification reduces fake activity and does not eliminate it. The strongest protection is in the plan design: when most of the money rides on delivered, invoiced results, faking the inputs is not worth the trouble. 
+Verification reduces fake activity but does not eliminate it. The strongest protection is plan design. When most of the money rides on delivered, invoiced results, faking the inputs is not worth the trouble. 
 
 ## Keeping the plan simple 
 

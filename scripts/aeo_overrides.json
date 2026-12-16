@@ -1,0 +1,147 @@
+{
+ "blog/50-retailer-scheme-examples-india.html": {
+  "replace": [
+   [
+    "Common retailer schemes in India include paint tinting-machine deals, cement gold slabs, wire-coil QR coupons and kirana display contests. Brands use them to earn the counter's recommendation. They verify sales through distributor slab claims, photographed invoices or QR codes inside packs, and that choice affects fraud risk and settlement speed.",
+    "Common retailer schemes in India include paint tinting-machine deals, cement gold-coin slabs, wire-coil QR coupons and kirana display contests. Brands use them to earn the counter's recommendation. Turnover slabs typically pay 1–3% of purchase value. Brands verify sales in three ways: distributor slab claims, photographed invoices or QR codes inside packs. That choice decides fraud risk and settlement speed."
+   ],
+   [
+    "In Indian general trade, the last commercial decision before a product reaches a customer, painter, plumber, electrician or mechanic is made at a counter the brand does not own. That counter is called different things in different industries — a <strong>retailer</strong> in FMCG and electronics, a <strong>sub-dealer</strong> in pipes, cement, electricals and steel, a <strong>counter</strong> in paints and hardware, a <strong>chemist</strong> in pharma, a <strong>krishi kendra</strong> in agri-inputs. Whatever the label, the economics are identical: the outlet stocks four or five competing brands, its margins are thin and negotiated, and its recommendation swings 30–60% of category sales in Tier-2, Tier-3 and rural markets where brand pull is weaker than trade push.",
+    "In Indian general trade, the last decision before a product reaches a customer, painter, plumber, electrician or mechanic is made at a counter the brand does not own. Each industry names that counter differently: a <strong>retailer</strong> in FMCG and electronics, a <strong>sub-dealer</strong> in pipes, cement, electricals and steel, a <strong>counter</strong> in paints and hardware, a <strong>chemist</strong> in pharma, a <strong>krishi kendra</strong> in agri-inputs. The economics are the same everywhere. The outlet stocks four or five competing brands and works on thin, negotiated margins. Its recommendation swings 30–60% of category sales in Tier-2, Tier-3 and rural markets, where trade push is stronger than brand pull."
+   ],
+   [
+    "Retailer schemes exist to buy that recommendation honestly. Unlike dealer or distributor schemes — which are settled against primary billing the brand can see in its own ERP — retailer / sub-dealer schemes must be settled against <strong>secondary movement the brand cannot directly observe</strong>. That single fact shapes every design on this page. Brands verify secondary sales in three ways: slab claims routed through the distributor and settled as <strong>credit notes</strong>; photographed <strong>invoices</strong> validated by OCR; or serialised <strong>QR codes</strong> inside packs, coils, cartons and battery boxes scanned at the counter. The verification method determines the fraud surface, the settlement speed and ultimately whether the retailer trusts the scheme enough to change behaviour.",
+    "Retailer schemes exist to earn that recommendation honestly. Dealer and distributor schemes are settled against primary billing the brand can see in its own ERP. Retailer and sub-dealer schemes must be settled against <strong>secondary movement the brand cannot directly observe</strong>. That one fact shapes every design on this page. Brands verify secondary sales in three ways: slab claims routed through the distributor and settled as <strong>credit notes</strong>; photographed <strong>invoices</strong> validated by OCR; or serialised <strong>QR codes</strong> inside packs, coils, cartons and battery boxes, scanned at the counter. Some brands let sub-dealers scan these codes on WhatsApp, so points land instantly without the dealer's claim paperwork. The verification method sets the fraud risk, the settlement speed and whether the retailer trusts the scheme enough to change behaviour."
+   ],
+   [
+    "The commercial grammar is remarkably consistent across industries. Volume is bought with <strong>monthly or quarterly turnover slabs</strong> (typically 1–3% of purchase value, escalating by tier). Mix is bought with <strong>SKU multipliers</strong> — double points on premium emulsion, ‘FR’ grade wire or a new SKU the brand is seeding. Visibility is bought with <strong>display and window contests</strong>. Loyalty over time is bought with <strong>annual trips, gold and tier clubs</strong>. Festive season — the ten weeks from Onam through Diwali when 35–45% of annual sales in many categories concentrate — is bought with <strong>limited-window multipliers</strong>. And in influencer-heavy categories, the counter scheme is deliberately paired with a <strong>plumber, painter, electrician or mechanic scheme</strong> so both sides of the sale pull for the brand simultaneously.",
+    "Every industry uses the same few building blocks. <strong>Monthly or quarterly turnover slabs</strong> drive volume, typically 1–3% of purchase value, rising by tier. <strong>SKU multipliers</strong> drive mix, such as double points on premium emulsion, ‘FR’ grade wire or a new SKU the brand is seeding. <strong>Display and window contests</strong> drive visibility. <strong>Annual trips, gold and tier clubs</strong> drive loyalty over time. <strong>Limited-window multipliers</strong> cover the festive season, the ten weeks from Onam through Diwali when 35–45% of annual sales in many categories concentrate. In influencer-heavy categories, the counter scheme is paired with a <strong>plumber, painter, electrician or mechanic scheme</strong>, so both sides of the sale pull for the brand at once."
+   ]
+  ],
+  "title": "Retailer Scheme Examples in India: 50 Incentive Programs"
+ },
+ "blog/auto-parts-dealer-strategy.html": {
+  "description": "Auto parts dealer strategy: map the channel by product line, segment dealers by role and potential, and tie scheme slabs and rewards to collections.",
+  "replace": [
+   [
+    "A typical auto parts channel has the brand, sometimes a C&F agent, then distributors who may be appointed by product line or by territory, then spare-part retailers, multi-brand stores, tyre and battery shops, and finally the garages and mechanics who fit the parts. Some large retailers in the auto market also act as wholesalers to smaller shops in surrounding towns. Before designing any scheme, list every account that buys from you or your distributors and mark three things: which lines it buys, whom it sells to, and whether it is a destination for mechanics or for vehicle owners.",
+    "Start by listing every account that buys from you or your distributors. For each one, mark three things: which lines it buys, whom it sells to, and whether mechanics or vehicle owners come to it. A typical auto parts channel runs from the brand, sometimes through a C&F agent, to distributors appointed by product line or territory. Below them sit spare-part retailers, multi-brand stores, tyre and battery shops, and the garages and mechanics who fit the parts. Some large retailers also act as wholesalers to smaller shops in nearby towns."
+   ]
+  ],
+  "title": "Auto Parts Dealer Strategy: Segments, Scheme Mix and Rewards"
+ },
+ "blog/cash-discount-scheme-for-dealers.html": {
+  "description": "Cash discount for dealers: a per-unit or % of invoice value rate by days to full payment, e.g. 2%, 1.25%, 0.5%. See slabs and a worked FIFO example.",
+  "replace": [
+   [
+    "A cash discount scheme for dealers pays a fixed amount per unit, or a percentage of invoice value, for paying an invoice early. Count the days from billing to full payment, find the day slab, and apply its rate. On-account payments clear the oldest unpaid invoices first, and settlement is normally by credit note.",
+    "A cash discount scheme for dealers pays a fixed amount per unit, or a percentage of invoice value, for paying an invoice early. A percentage rate is calculated on the invoice value. A per-unit rate is calculated on the units billed. Count the days from billing to full payment, find the day slab, and apply its rate. On-account payments clear the oldest unpaid invoices first, and settlement is normally by credit note."
+   ],
+   [
+    "<strong>Rate form.</strong> A rupee amount per unit (per bag, per tonne, per case) or a percentage of invoice value. Per-unit rates are common in cement and other bulk goods; percentages suit mixed product ranges.",
+    "<strong>Rate form.</strong> A rupee amount per unit (per bag, per tonne, per case) or a percentage of invoice value. A percentage scheme applies its rate to the value of each fully paid invoice, for example 2 percent for payment within 7 days. Per-unit rates are common in cement and other bulk goods. Percentages suit mixed product ranges."
+   ],
+   [
+    "A percentage version would read 2 percent, 1.25 percent and 0.5 percent of invoice value for the same slabs. In either form, define how days are counted. The usual convention, used here, is the number of days between the invoice date and the date funds are received, so an invoice dated 5 June and paid on 20 June is paid in 15 days. If the invoice date itself is counted as day one, the same payment is on day 16 and falls into the next slab. The circular must pick one.",
+    "In percentage form, the same slabs would pay 2 percent, 1.25 percent and 0.5 percent of invoice value. In either form, define how days are counted. The usual convention, used here, is the number of days between the invoice date and the date funds are received. So an invoice dated 5 June and paid on 20 June is paid in 15 days. If the invoice date itself is counted as day one, the same payment is on day 16 and falls into the next slab. The circular must pick one."
+   ]
+  ]
+ },
+ "blog/feet-on-street-incentive-program.html": {
+  "replace": [
+   [
+    "Neither works alone. A plan paid purely on visits produces visits. A plan paid purely on order value pushes the officer toward three large dealers and away from the forty small outlets the brand wanted covered. The usual answer is a floor of verified inputs that unlocks an output-based earning. New recruits lean toward inputs for the first two or three months, because they cannot yet influence output much, and shift toward outputs after.",
+    "Use both. Set a floor of verified inputs that unlocks an output-based earning. A plan paid purely on visits produces visits. A plan paid purely on order value pushes the officer toward three large dealers and away from the forty small outlets the brand wanted covered. New recruits lean toward inputs for the first two or three months, because they cannot yet influence output much. After that, shift them toward outputs."
+   ],
+   [
+    "The honest position is that verification reduces fake activity and does not eliminate it. The strongest protection is in the plan design: when most of the money rides on delivered, invoiced results, faking the inputs is not worth the trouble.",
+    "Verification reduces fake activity but does not eliminate it. The strongest protection is plan design. When most of the money rides on delivered, invoiced results, faking the inputs is not worth the trouble."
+   ]
+  ]
+ },
+ "blog/incentive-slab.html": {
+  "description": "An incentive slab is a threshold where the payout rate changes. See its meaning, sample slab ladders and how to set thresholds from your own data.",
+  "replace": [
+   [
+    "An incentive slab is a threshold at which the payout rate in a trade or sales scheme changes. Set slabs from last period's purchases: the first near the 40th to 50th percentile and the top near the 85th to 90th. Use three to five slabs, pay on a marginal basis and cap each partner.",
+    "Incentive slab meaning: a threshold at which the payout rate in a trade or sales scheme changes. Set slabs from last period's purchases. Put the first near the 40th to 50th percentile and the top near the 85th to 90th. Use three to five slabs, pay on a marginal basis and cap each partner."
+   ],
+   [
+    "<strong>An incentive slab is a threshold in a trade or sales scheme at which the payout rate changes, so that a partner who reaches a higher slab earns a higher rate per unit, per rupee or per point of target. Well-designed slabs are set from the partner base's own distribution, usually with the first threshold near the 40th to 50th percentile of last period's purchases and the top threshold near the 85th to 90th, pay on a marginal basis to avoid cliff effects, use three to five slabs, and carry a cap per partner. Slabs set by round numbers instead of data are the commonest reason trade schemes overpay.</strong>",
+    "<strong>An incentive slab is a threshold in a trade or sales scheme at which the payout rate changes. A partner who reaches a higher slab earns a higher rate per unit, per rupee or per point of target. Good slabs are set from the partner base's own data. The first threshold usually sits near the 40th to 50th percentile of last period's purchases and the top near the 85th to 90th. Pay on a marginal basis to avoid cliff effects, use three to five slabs and cap each partner. Slabs set by round numbers instead of data are the commonest reason trade schemes overpay.</strong>"
+   ],
+   [
+    "A slab has four parts: a metric (units, value, growth percentage, target achievement), a threshold (the number at which the slab starts), a rate (what is paid inside the slab) and a settlement basis (marginal or retroactive). Most scheme documents print the first three and leave the fourth ambiguous, which is where disputes and overpayment come from. State all four.",
+    "Incentive slab format: every slab has four parts. The metric is what is counted: units, value, growth percentage or target achievement. The threshold is the number at which the slab starts. The rate is what is paid inside the slab. The settlement basis is marginal or retroactive. Most scheme documents print the first three and leave the fourth unclear, which is where disputes and overpayment come from. State all four."
+   ]
+  ],
+  "title": "Incentive Slab: Meaning, Format and Slab Design for Dealers"
+ },
+ "blog/loyalty-program-pilot-design.html": {
+  "replace": [
+   [
+    "When the pilot is proposed, every sales head instinctively nominates his best district — the one with the energetic ASM, the loyal dealers, the counters that answer the phone. It is an understandable instinct and it quietly ruins the pilot, because every number that comes out is flattered: enrolment is easier, activation is faster, fraud is politer. The national forecast built on that pilot then over-promises by 30–50%, and the program spends year one explaining the gap.",
+    "Pick representative districts, not friendly ones. Every sales head will nominate his best district: the one with the energetic ASM, the loyal dealers and the counters that answer the phone. That choice flatters every number. Enrolment is easier, activation is faster and fraud is politer. The national forecast built on that pilot then over-promises by 30–50%, and the program spends year one explaining the gap."
+   ]
+  ]
+ },
+ "blog/qps-scheme-quantity-purchase-scheme.html": {
+  "description": "QPS full form is Quantity Purchase Scheme: dealers and retailers earn more per unit as purchases cross slabs. See a worked paint example and dealer maths.",
+  "replace": [
+   [
+    "What a QPS actually is",
+    "What is a QPS scheme in FMCG and other trades?"
+   ],
+   [
+    "A QPS is a volume ladder. The brand publishes slabs, for example 20, 50, 100 and 200 units in a month, and attaches a payout to each. The retailer buys through the month, the brand counts the quantity from invoices or scans, and the slab reached decides the payout. Three design choices decide whether the scheme is generous or mean, and they are rarely printed on the slab sheet.",
+    "A QPS is a volume ladder for the dealer or retailer. The brand publishes slabs, for example 20, 50, 100 and 200 units in a month, with a payout for each. The retailer buys through the month. The brand counts the quantity from invoices or scans. The slab reached decides the payout. Three design choices decide how generous the scheme really is, and the slab sheet rarely shows them."
+   ],
+   [
+    "Invoices raised to a retailer and reversed after the period, or split across two counters owned by one family, to reach a slab. This is the most common leakage in QPS and the hardest to see on paper.",
+    "Dummy billing means invoices raised to a retailer and reversed after the period, or split across two counters owned by one family, to reach a slab. It is the most common leakage in QPS and the hardest to see on paper."
+   ]
+  ],
+  "title": "QPS Scheme Full Form: Quantity Purchase Scheme with Example"
+ },
+ "blog/types-of-retailer-schemes-fmcg.html": {
+  "description": "12 retailer scheme types for FMCG kirana and wholesale trade: QPS, display, lines-per-call and loyalty rewards, with slab math and gaming controls.",
+  "replace": [
+   [
+    "Margins are thin and velocity-driven. A kirana typically earns <strong>8–12% on food and staples, 10–16% on personal care and household</strong>, and makes its living on rotation, not markup. The retailer's daily decisions are: which brand's SKU gets the eye-level shelf, which gets the window, which of two near-identical detergents the shopkeeper hands over when the customer says \"koi bhi de do\". Schemes exist to win exactly those three decisions.",
+    "Schemes exist to win three daily retailer decisions: which brand's SKU gets the eye-level shelf, which gets the window, and which of two near-identical detergents the shopkeeper hands over when the customer says \"koi bhi de do\". Margins are thin and velocity-driven. A kirana typically earns <strong>8–12% on food and staples, 10–16% on personal care and household</strong>, and makes its living on rotation, not markup."
+   ]
+  ],
+  "title": "Retailer Schemes for FMCG Brands: 12 Types for Kirana Trade"
+ },
+ "solutions/trade-loyalty-programs.html": {
+  "description": "Dealer and retailer loyalty programs on one platform: quarterly slabs, QR and invoice points, instant UPI and distributor schemes. Run a 90-day pilot.",
+  "replace": [
+   [
+    "Per-pack QR rewards for masons, electricians, painters, plumbers and mechanics.",
+    "Influencers scan the QR code on each pack and earn a reward. Built for masons, electricians, painters, plumbers and mechanics."
+   ],
+   [
+    "Each audience gets mechanics that fit its economics.",
+    "Each tier gets its own earning rules: slabs for dealers, invoice and QR points for retailers, secondary-sales schemes for distributors and per-pack QR rewards for influencers."
+   ]
+  ],
+  "title": "Dealer, Retailer and Channel Trade Loyalty Programs | Unotag"
+ },
+ "tools/qps-scheme-calculator.html": {
+  "replace": [
+   [
+    "QPS stands for Quantity Purchase Scheme. Enter your unit price, retailer margin and up to four quantity slabs, choose retroactive or incremental payout, and see what each retailer earns, where the slabs create dumping cliffs and what the scheme costs across all counters.",
+    "QPS stands for Quantity Purchase Scheme. Dealers and retailers earn a payout when they buy a set quantity in a period. Use this calculator to see what each retailer earns, where your slabs create dumping cliffs and what the scheme costs across all counters. Enter your unit price, retailer margin and up to four quantity slabs, then choose retroactive or incremental payout."
+   ],
+   [
+    "QPS stands for Quantity Purchase Scheme. It is a trade scheme in which a retailer (sub-dealer) or dealer earns a payout for buying a minimum quantity of a product within a fixed period, usually a month or a quarter. The payout rises in slabs: buy 100 units and earn ₹5 per unit, buy 250 and earn ₹8, buy 500 and earn ₹12. Brands in wires and cables, paints, pipes, lubricants, electricals and FMCG use QPS to push volume on focus SKUs, fill the pipeline before season and reward counters that commit to stock. The full form matters because sales teams shorten it in circulars, and new distributors and retailers often ask what a \"QPS scheme\" is.",
+    "QPS stands for Quantity Purchase Scheme. In FMCG and other trade channels, a QPS scheme pays a dealer or retailer (sub-dealer) for buying a minimum quantity of a product within a fixed period, usually a month or a quarter. The payout rises in slabs. Buy 100 units and earn ₹5 per unit, buy 250 and earn ₹8, buy 500 and earn ₹12. Brands in FMCG, wires and cables, paints, pipes, lubricants and electricals use QPS to push volume on focus SKUs, fill the pipeline before season and reward counters that commit to stock. Sales teams often shorten it to \"QPS\" in circulars, so new distributors and retailers may not know the full form."
+   ],
+   [
+    "<strong>Step at threshold</strong> is what the last unit before the slab minimum is worth: the payout at the threshold minus the payout one unit below it. Under retroactive payout this includes repricing all earlier units, which is why it can be hundreds of times the per-unit rate.",
+    "<strong>Step at threshold</strong> is what the last unit before the slab minimum is worth. It is the payout at the threshold minus the payout one unit below it. Under retroactive payout, crossing the threshold reprices all earlier units too, so this step can be hundreds of times the per-unit rate."
+   ]
+  ],
+  "title": "QPS Scheme: Quantity Purchase Scheme Calculator | Unotag"
+ }
+}

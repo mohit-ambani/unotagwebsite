@@ -1,6 +1,6 @@
-Title: QPS Scheme Calculator (Quantity Purchase Scheme) | Unotag
+Title: QPS Scheme: Quantity Purchase Scheme Calculator | Unotag
 URL: https://unotags.com/tools/qps-scheme-calculator.html
-Updated: 2026-10-14
+Updated: 2026-12-16
 Summary: Free QPS scheme calculator: QPS stands for Quantity Purchase Scheme. Model slabs, retroactive vs incremental payout, cliffs and total outflow across retailers.
 
 Tax law update: since 1 April 2026, Section 194R is covered by Section 393(1), Table Sl. No. 8(iv) of the Income-tax Act, 2025. The 10% rate and ₹20,000 threshold are unchanged.
@@ -9,7 +9,7 @@ Free tool
 
 # QPS scheme calculator: quantity purchase scheme payouts, cliffs and outflow 
 
-QPS stands for Quantity Purchase Scheme. Enter your unit price, retailer margin and up to four quantity slabs, choose retroactive or incremental payout, and see what each retailer earns, where the slabs create dumping cliffs and what the scheme costs across all counters. 
+QPS stands for Quantity Purchase Scheme. Dealers and retailers earn a payout when they buy a set quantity in a period. Use this calculator to see what each retailer earns, where your slabs create dumping cliffs and what the scheme costs across all counters. Enter your unit price, retailer margin and up to four quantity slabs, then choose retroactive or incremental payout. 
 
 Product unit price to retailer (₹)Billing price per unit, before GST.
 
@@ -57,7 +57,7 @@ Payout rate (₹ per unit, or % if selected)
 
 ## What a QPS scheme is 
 
-QPS stands for Quantity Purchase Scheme. It is a trade scheme in which a retailer (sub-dealer) or dealer earns a payout for buying a minimum quantity of a product within a fixed period, usually a month or a quarter. The payout rises in slabs: buy 100 units and earn ₹5 per unit, buy 250 and earn ₹8, buy 500 and earn ₹12. Brands in wires and cables, paints, pipes, lubricants, electricals and FMCG use QPS to push volume on focus SKUs, fill the pipeline before season and reward counters that commit to stock. The full form matters because sales teams shorten it in circulars, and new distributors and retailers often ask what a "QPS scheme" is. 
+QPS stands for Quantity Purchase Scheme. In FMCG and other trade channels, a QPS scheme pays a dealer or retailer (sub-dealer) for buying a minimum quantity of a product within a fixed period, usually a month or a quarter. The payout rises in slabs. Buy 100 units and earn ₹5 per unit, buy 250 and earn ₹8, buy 500 and earn ₹12. Brands in FMCG, wires and cables, paints, pipes, lubricants and electricals use QPS to push volume on focus SKUs, fill the pipeline before season and reward counters that commit to stock. Sales teams often shorten it to "QPS" in circulars, so new distributors and retailers may not know the full form. 
 
 A QPS differs from a turnover discount in three ways. It is measured in units of a named product, not in rupee turnover across the range. It runs for a short period, not a year. And its slabs are close together, which is what makes it powerful and also what creates the "cliff" behaviour this calculator flags. For designing rupee-value slabs across the whole range, use the [Scheme Slab Designer](https://unotags.com/tools/slab-designer.html). For a longer treatment of design choices, read [QPS scheme: quantity purchase scheme design, examples and mistakes](https://unotags.com/blog/qps-scheme-quantity-purchase-scheme.html). 
 
@@ -75,7 +75,7 @@ Retroactive pays more than double for the same quantity, and it creates a step a
 ## How to read the slab table 
 
 - **Cumulative payout at threshold** is what a retailer earns for landing exactly on the slab minimum.
-- **Step at threshold** is what the last unit before the slab minimum is worth: the payout at the threshold minus the payout one unit below it. Under retroactive payout this includes repricing all earlier units, which is why it can be hundreds of times the per-unit rate.
+- **Step at threshold** is what the last unit before the slab minimum is worth. It is the payout at the threshold minus the payout one unit below it. Under retroactive payout, crossing the threshold reprices all earlier units too, so this step can be hundreds of times the per-unit rate.
 - **Units the retailer can dump at cost** is that step divided by the per-unit retailer margin. A retailer sitting this many units below the threshold can buy up to it, sell the extra at cost and still be ahead.
 - **Dumping zone below threshold** expresses those units as a share of the slab gap. The verdict is Cliff when the zone covers a quarter or more of the gap, Watch between a tenth and a quarter, and Balanced below that. A wide zone is an invitation to bill-pooling and cross-territory dumping. 
 
