@@ -2,6 +2,17 @@
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "redirects": [
     {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.unotags.com"
+        }
+      ],
+      "destination": "https://unotags.com/",
+      "permanent": true
+    },
+    {
       "source": "/:path*",
       "has": [
         {
@@ -10,6 +21,91 @@
         }
       ],
       "destination": "https://unotags.com/:path*",
+      "permanent": true
+    },
+    {
+      "source": "/features-benefits",
+      "destination": "/platform.html",
+      "permanent": true
+    },
+    {
+      "source": "/features-benefits-1",
+      "destination": "/platform.html",
+      "permanent": true
+    },
+    {
+      "source": "/carpenter",
+      "destination": "/blog/how-to-make-carpenters-happy.html",
+      "permanent": true
+    },
+    {
+      "source": "/post/dealer-and-retailer-loyalty-incentive-program",
+      "destination": "/blog/dealer-loyalty-program-guide.html",
+      "permanent": true
+    },
+    {
+      "source": "/post/:slug*",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/case-studies/jsw-paints-challenger-program.html",
+      "destination": "/case-studies/",
+      "permanent": true
+    },
+    {
+      "source": "/:page(about|pricing|contact|careers|platform|videos|security|privacy|terms)",
+      "destination": "/:page.html",
+      "permanent": true
+    },
+    {
+      "source": "/blog/:page([^./]+)",
+      "destination": "/blog/:page.html",
+      "permanent": true
+    },
+    {
+      "source": "/products/:page([^./]+)",
+      "destination": "/products/:page.html",
+      "permanent": true
+    },
+    {
+      "source": "/features/:page([^./]+)",
+      "destination": "/features/:page.html",
+      "permanent": true
+    },
+    {
+      "source": "/solutions/:page([^./]+)",
+      "destination": "/solutions/:page.html",
+      "permanent": true
+    },
+    {
+      "source": "/industries/:page([^./]+)",
+      "destination": "/industries/:page.html",
+      "permanent": true
+    },
+    {
+      "source": "/tools/:page([^./]+)",
+      "destination": "/tools/:page.html",
+      "permanent": true
+    },
+    {
+      "source": "/compare/:page([^./]+)",
+      "destination": "/compare/:page.html",
+      "permanent": true
+    },
+    {
+      "source": "/case-studies/:page([^./]+)",
+      "destination": "/case-studies/:page.html",
+      "permanent": true
+    },
+    {
+      "source": "/glossary/:page([^./]+)",
+      "destination": "/glossary/:page.html",
+      "permanent": true
+    },
+    {
+      "source": "/overview/:page([^./]+)",
+      "destination": "/overview/:page.html",
       "permanent": true
     }
   ],
