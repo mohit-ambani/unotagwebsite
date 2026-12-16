@@ -1,13 +1,13 @@
 Title: How to Onboard Kirana Retailers to Your App
 URL: https://unotags.com/blog/how-to-onboard-kirana-retailers-to-your-app.html
-Updated: 2026-10-14
+Updated: 2026-12-16
 Summary: How FMCG brands can bring kirana and general-trade retailers onto a scheme and ordering app: enrolling from the distributor's billing.
 
 Operations 
 
 # How to onboard kirana retailers to your app 
 
-A kirana owner is serving customers from opening to closing, and every brand's salesman asks him to download something. He will try an app if it pays him, saves him a call or shows him money he is owed, and he will drop it the first week it does not. Onboarding is not the download. It is the first time he sees a reward, an order or a balance that matters to him. 
+To onboard kirana retailers, enrol them from the distributor's billing data so their purchases already count, then sign them up on WhatsApp during the salesman's beat visit. Show a first reward or scheme progress on day one, and give them reasons to return, such as catalogue ordering and their ledger. 
 
 By [Abhay Singh](https://unotags.com/about.html), CTO, Unotag · Updated 14 October 2026 
 

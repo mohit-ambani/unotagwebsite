@@ -1,6 +1,6 @@
 Title: Points vs Instant Cashback: Which Works Better in Trade Loyalty?
 URL: https://unotags.com/blog/loyalty-points-vs-instant-cashback.html
-Updated: 2026-07-21
+Updated: 2026-12-16
 Summary: An honest comparison of loyalty points and instant UPI cashback for Indian trade programs — participation lift, breakage economics and more.
 
 Tax law update: since 1 April 2026, Section 194R is covered by Section 393(1), Table Sl. No. 8(iv) of the Income-tax Act, 2025. The 10% rate and ₹20,000 threshold are unchanged.
@@ -8,6 +8,8 @@ Tax law update: since 1 April 2026, Section 194R is covered by Section 393(1), T
 Program Design 
 
 # Points vs instant cashback: which works better in trade loyalty? 
+
+Choose instant UPI cashback when you need participation and habit, and points when you need retention, tiers and cost efficiency. Instant cash typically lifts active participation from 25–35% of enrolled users to 75–90%. The strongest Indian programs run both, with cash to build trust and points to retain. 
 
 Every [channel loyalty program](https://unotags.com/solutions/retailer-loyalty-program.html) eventually faces the same design fork: pay the trade in points that accumulate toward a catalogue, or pay instant cash to a UPI handle the moment a scan verifies. Vendors on each side oversell their answer. The honest one is that these are different tools for different jobs — instant cash buys participation and habit; points buy relationship, tiering and cost efficiency — and the strongest Indian programs now run deliberate hybrids. Here is the full comparison, with the numbers. 
 

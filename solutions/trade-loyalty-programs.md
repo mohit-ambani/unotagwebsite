@@ -1,13 +1,13 @@
 Title: Trade Loyalty Programs: Distributors, Dealers and Retailers
 URL: https://unotags.com/solutions/trade-loyalty-programs.html
-Updated: 2026-11-10
+Updated: 2026-12-16
 Summary: Trade loyalty programs across every channel tier — distributor schemes, dealer slabs, retailer points and influencer QR rewards on one platform.
 
 Trade Loyalty 
 
 # Trade loyalty across every tier. 
 
-Distributors, dealers, retailers, influencers — each tier has its own economics, and a trade loyalty program that treats them identically fails all of them. Unotag runs tier-correct programs on one platform. 
+Unotag runs trade loyalty programs for distributors, dealers, retailers and influencers on one platform, with separate rules for each tier. Distributors earn on verified secondary sales, dealers on quarterly slabs, retailers on invoices and QR scans, and tradespeople on each pack. You see all spending and returns in one view. 
 
 4
 

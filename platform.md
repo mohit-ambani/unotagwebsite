@@ -1,4 +1,4 @@
-Title: Unotag Platform: Scheme and Incentive Engine for Dealers
+Title: Dealer Scheme and Incentive Engine: The Unotag Platform
 URL: https://unotags.com/platform.html
 Updated: 2026-11-10
 Summary: One platform to incentivise dealers, retailers, channel partners, franchisees and feet on street: a scheme engine that calculates every scheme.

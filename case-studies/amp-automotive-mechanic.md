@@ -1,13 +1,13 @@
 Title: AMP Automotive Case Study — Influencer Loyalty Program
 URL: https://unotags.com/case-studies/amp-automotive-mechanic.html
-Updated: 2026-06-05
+Updated: 2026-12-16
 Summary: How Unotag designed and ran a influencer loyalty program for mechanics & retailers in auto components — the full program architecture and more.
 
 Auto Components · Influencer Loyalty 
 
 # AMP Automotive: influencer loyalty for mechanics & retailers 
 
-The automotive aftermarket runs on the mechanic's answer to one question: 'kaunsa daloon?' Parts brands fight that recommendation against rivals — and against counterfeits riding their own packaging, which destroy both revenue and the engine the customer blames the brand for. 
+AMP Automotive used one Unotag program to reward mechanics, detect counterfeit parts and bring spares counters on side. Mechanics scan the carton QR at fitment and are paid instantly. The same scan checks that the part is genuine and credits the counter that supplied it. 
 
 ## The challenge 
 

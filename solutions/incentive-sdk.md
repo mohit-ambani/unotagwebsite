@@ -1,13 +1,13 @@
 Title: Scheme and Incentive SDK for Your Existing Dealer App
 URL: https://unotags.com/solutions/incentive-sdk.html
-Updated: 2026-11-10
+Updated: 2026-12-16
 Summary: An SDK that adds schemes, incentive calculation, progress and rewards to the dealer or retailer app you already have.
 
 Scheme and Incentive SDK 
 
 # Your app does the ordering. Our SDK runs the schemes and incentives. 
 
-Many brands already have a dealer or retailer app for ordering, catalogue, ledger and service. The Unotag SDK adds a scheme and incentive module inside that app. We manage schemes, calculation, progress and payouts for your channel ecosystem; your app carries on with everything else, and your partners install nothing new. 
+Run dealer schemes and incentives inside the app your partners already use. The Unotag SDK adds a module that handles schemes, calculation, progress and payouts, while your app keeps ordering, catalogue, ledger and service. Partners install nothing new, and you can launch a new scheme without an app release. 
 
 1 app
 

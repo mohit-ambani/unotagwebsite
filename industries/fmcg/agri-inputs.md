@@ -1,13 +1,13 @@
 Title: Agri Inputs Loyalty & Dealer Incentive Programs | Unotag
 URL: https://unotags.com/industries/fmcg/agri-inputs.html
-Updated: 2026-11-10
+Updated: 2026-12-16
 Summary: Channel loyalty programs for agri inputs brands — QR code loyalty, dealer incentives and trade schemes engaging kirana stores.
 
 FMCG → Agri Inputs 
 
 # Seeds, fertilizers, agro-chemicals — farmer-direct. 
 
-Farmer-influencer programs with regional language voice UI and dealer secondary sales. 
+Unotag helps seed, fertiliser and crop protection brands reward dealers, retailers and lead farmers through the season. Dealer and retailer schemes run on invoice data, with progress visible as the season goes on. Farmers can scan a pack to confirm it is genuine and use voice support in regional languages. 
 
 8L
 

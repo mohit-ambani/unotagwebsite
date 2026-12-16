@@ -1,13 +1,13 @@
 Title: Spare Parts Loyalty & Dealer Incentive Programs | Unotag
 URL: https://unotags.com/industries/automotive/spare-parts.html
-Updated: 2026-11-10
+Updated: 2026-12-16
 Summary: Channel loyalty programs for spare parts brands — QR code loyalty, dealer incentives and trade schemes engaging mechanics.
 
 Automotive Parts → Spare Parts (4W) 
 
 # Filters, brake pads, clutch, suspension. 
 
-Garage loyalty with VIN-aware compatibility check, distributor secondary sales drill-down. 
+Unotag helps car and commercial-vehicle parts brands reward garages for each genuine part they fit. Garages scan a unique code to verify the part and earn, with a compatibility check by VIN. You also see distributor secondary sales and can run incentives for counter staff. 
 
 82K
 

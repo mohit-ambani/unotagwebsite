@@ -1,13 +1,13 @@
 Title: QR Code Program Analytics: What Every Scan Actually Tells You
 URL: https://unotags.com/blog/qr-code-program-analytics.html
-Updated: 2026-08-01
+Updated: 2026-12-16
 Summary: The data a QR program generates — scan geography, SKU mix, member cohorts, secondary sales, counterfeit clusters.
 
 Program Design 
 
 # QR code program analytics 
 
-A QR program generates more genuinely new information than any other system a manufacturer runs, and most brands use about a tenth of it. The scan count on the dashboard is the least interesting number in the dataset. 
+QR code program analytics show you where stock actually landed, which districts are growing, which counters tradesmen prefer, where fakes are circulating and which members are about to leave. Each scan records the SKU, batch, member, location and time. Look past the total scan count, which is the least interesting number in the data. 
 
 By [Abhay Singh](https://unotags.com/about.html), CTO, Unotag · Updated 1 August 2026 
 

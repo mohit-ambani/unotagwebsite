@@ -1,13 +1,13 @@
 Title: How to Onboard Masons to Your App
 URL: https://unotags.com/blog/how-to-onboard-masons-to-your-app.html
-Updated: 2026-10-14
+Updated: 2026-12-16
 Summary: A field playbook for getting masons onto a cement brand's loyalty app or WhatsApp program: where to find masons and more.
 
 Operations 
 
 # How to onboard masons to your app 
 
-Masons do not download apps because a brand asks them to. They join when someone they trust shows them, when the first scan pays them money they can see, and when the whole thing works in their language without typing. Onboarding masons is a field job, run through dealers, retailers and meets, with a registration flow designed for a phone shared at a construction site. 
+To onboard masons, find them through dealers, retailer counters, site visits and mason meets, and register them with a phone number and a short voice-guided flow in their language. Pay a UPI reward on the first bag scan, then follow up over 30 days with tier progress and a meet invitation. 
 
 By [Mohit Ambani](https://unotags.com/about.html), Director & Co-founder, Unotag · Updated 14 October 2026 
 

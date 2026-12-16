@@ -1,13 +1,13 @@
 Title: Loyalty Program ROI Calculator — Free Tool for Indian Brands
 URL: https://unotags.com/tools/roi-calculator.html
-Updated: 2026-11-10
+Updated: 2026-12-16
 Summary: Free loyalty program ROI calculator: enter channel revenue, reward budget, expected lift and margin to see program cost, incremental margin and more.
 
 Free tool 
 
 # Loyalty Program ROI Calculator 
 
-How much will a channel loyalty program return? Enter five numbers and see annual cost, incremental margin, ROI multiple and payback period — with benchmarks from 100+ Indian enterprise programs. 
+Mature channel loyalty programs return 3 to 5 times their total cost in year one, counting rewards and platform fees. Enter your channel revenue, reward budget, expected sales lift, gross margin and platform cost to estimate your annual cost, incremental margin, ROI multiple and payback period. 
 
 Annual channel revenue (₹ crore) 
 

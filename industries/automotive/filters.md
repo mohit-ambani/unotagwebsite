@@ -1,13 +1,13 @@
 Title: Filters Loyalty & Dealer Incentive Programs | Unotag
 URL: https://unotags.com/industries/automotive/filters.html
-Updated: 2026-11-10
+Updated: 2026-12-16
 Summary: Channel loyalty programs for filters brands — QR code loyalty, dealer incentives and trade schemes engaging mechanics.
 
 Automotive Parts → Filters 
 
 # Air, oil, fuel, cabin filters. 
 
-Service-station loyalty with replace-cycle nudges and counterfeit detection. 
+Unotag helps filter brands earn repeat fitments from garages and service stations. A mechanic scans the code on each filter box to verify it and earn a reward in one step. Scan history then lets you remind workshops when the next replacement is due. 
 
 42K
 

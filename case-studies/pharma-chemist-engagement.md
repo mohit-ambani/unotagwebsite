@@ -1,13 +1,13 @@
 Title: Pharma Chemist Loyalty Program: Top-10 Company Case Study
 URL: https://unotags.com/case-studies/pharma-chemist-engagement.html
-Updated: 2026-06-05
+Updated: 2026-12-16
 Summary: How Unotag designed and ran a retailer loyalty program for chemists & stockists in pharmaceuticals — the full program architecture, rollout and value delivered.
 
 Pharmaceuticals · Retailer Loyalty 
 
 # A top-10 Indian pharmaceutical company: retailer loyalty for chemists & stockists 
 
-Pharma trade engagement operates inside hard regulatory walls: UCPMP and prescription-influence rules constrain what can be rewarded, while OTC and wellness ranges — where trade programs are legitimate — still depend on chemist-counter recommendation and stockist availability discipline. Most competitor programs in the category stall in compliance review. 
+A top-10 Indian pharmaceutical company used Unotag to run a chemist and stockist program limited to OTC and wellness products. Prescription products cannot earn rewards, and every reward carries an audit trail mapped to UCPMP requirements. Stockists earn for order fill-rates and for managing expiry well. 
 
 ## The challenge 
 

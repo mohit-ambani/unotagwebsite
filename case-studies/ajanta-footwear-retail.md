@@ -1,13 +1,13 @@
 Title: Ajanta Shoes Case Study — Retailer Loyalty Program | Unotag
 URL: https://unotags.com/case-studies/ajanta-footwear-retail.html
-Updated: 2026-06-05
+Updated: 2026-12-16
 Summary: How Unotag designed and ran a retailer loyalty program for mbo retailers & counter staff in footwear — the full program architecture and more.
 
 Footwear · Retailer Loyalty 
 
 # Ajanta Shoes: retailer loyalty for mbo retailers & counter staff 
 
-In multi-brand footwear outlets, two loyalties decide the sale: the retailer's stocking depth (which brands, which ranges, which size runs) and the counter salesperson's nudge ('try this one'). Footwear adds a structural twist — seasonal stocking rhythms and the size-set problem, where incomplete size runs silently kill conversions the brand never sees. 
+Ajanta Shoes used one Unotag program to reward both counter staff and retailers in multi-brand footwear outlets. Salespeople earn instant UPI when they scan a box QR at the sale. Retailers earn for pre-season stocking, full size runs and verified displays of new ranges. 
 
 ## The challenge 
 

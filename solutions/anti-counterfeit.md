@@ -1,13 +1,13 @@
 Title: Anti-Counterfeit Solution: QR Product Authentication
 URL: https://unotags.com/solutions/anti-counterfeit.html
-Updated: 2026-11-10
+Updated: 2026-12-16
 Summary: Protect your brand with cryptographic QR-based anti-counterfeit solutions — genuine product verification and more.
 
 Brand Protection 
 
 # Every genuine pack, provably genuine. 
 
-Counterfeits steal revenue and trust. Unotag's cryptographic per-unit QR authentication lets anyone — consumer, retailer, field officer — verify a genuine product in one scan. 
+Unotag's anti-counterfeit solution puts a unique cryptographic QR code on every unit, so a consumer, retailer or field officer can verify a genuine product in one scan. A copied code shows up as already scanned or invalid. You also get alerts and heatmaps showing where fakes circulate. 
 
 620Cr+
 

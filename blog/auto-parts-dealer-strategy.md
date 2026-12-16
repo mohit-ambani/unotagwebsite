@@ -1,13 +1,13 @@
 Title: Auto Parts Dealer Strategy: Segmentation and Scheme Mix
 URL: https://unotags.com/blog/auto-parts-dealer-strategy.html
-Updated: 2026-10-14
+Updated: 2026-12-16
 Summary: How auto parts brands can structure their distributor and retailer network: channel tiers by product line, segmenting dealers by role and potential.
 
 Industry Playbooks 
 
 # An auto parts dealer strategy that fits each product line 
 
-Most auto parts brands inherited their dealer network rather than designing it. A distributor added for batteries now also carries filters, a large retailer in the auto market buys directly for some lines and through a distributor for others, and the same scheme circular goes to all of them. A dealer strategy starts by drawing the network as it actually is, then giving each segment a role, a scheme mix and a collection discipline. 
+An auto parts dealer strategy maps your channel by product line, then segments distributors and retailers by role and by potential versus current share. Give each segment a scheme mix for the behaviour you need, focus sales officers on accounts close to a slab or slipping, and tie schemes to collections. 
 
 By [Abhay Singh](https://unotags.com/about.html), CTO, Unotag · Updated 14 October 2026 
 

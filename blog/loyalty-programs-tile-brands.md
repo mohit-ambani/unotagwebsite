@@ -1,6 +1,6 @@
 Title: Loyalty Programs for Tile Brands: Dealers, Masons and Architects
 URL: https://unotags.com/blog/loyalty-programs-tile-brands.html
-Updated: 2026-07-21
+Updated: 2026-12-16
 Summary: Loyalty program design for tile brands in India — dealer showrooms, mason and tile-layer rewards, architect specification, display board economics and more.
 
 Tax law update: since 1 April 2026, Section 194R is covered by Section 393(1), Table Sl. No. 8(iv) of the Income-tax Act, 2025. The 10% rate and ₹20,000 threshold are unchanged.
@@ -8,6 +8,8 @@ Tax law update: since 1 April 2026, Section 194R is covered by Section 393(1), T
 Industry Playbook 
 
 # Loyalty programs for tile brands: dealers, masons and architects 
+
+A tile loyalty program should get dealers to display you first, tile-layers to vouch for you and architects to write your name into the BOQ. That is how you compete with a near-identical Morbi box at 20–40% less. Run dealer, mason and architect rewards together on box-level QR. 
 
 Every branded tile in India competes with a near-identical box from Morbi at 20–40% less. What the Morbi box cannot ship is a dealer who displays you first, a tile-layer who vouches for you, and an architect who writes your name into the BOQ. Tile loyalty is the machinery that builds those three assets deliberately — combining [dealer programs](https://unotags.com/solutions/retailer-loyalty-program.html), [mason and layer rewards](https://unotags.com/solutions/influencer-loyalty-program.html) and architect specification tracks on box-level QR. Here is the full playbook with margins, display economics and fraud controls. 
 

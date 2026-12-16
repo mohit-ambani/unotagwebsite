@@ -1,13 +1,13 @@
 Title: HyFun Foods Case Study — Retailer + Distributor Program
 URL: https://unotags.com/case-studies/hyfun-foods-frozen-distribution.html
-Updated: 2026-06-05
+Updated: 2026-12-16
 Summary: How Unotag designed and ran a retailer + distributor program for retailers & distributors in frozen foods — the full program architecture and more.
 
 Frozen Foods · Retailer + Distributor 
 
 # HyFun Foods: retailer + distributor for retailers & distributors 
 
-Frozen snacks have distribution's hardest physics: the product dies outside the cold chain, the freezer is the shelf, and availability gaps are invisible until they've already cost the sale. Distributor claims of delivery and outlet claims of stock-outs routinely contradict, and nobody holds ground truth. 
+HyFun Foods used Unotag to see what was happening in its retail freezers and to pay distributors on confirmed deliveries. Outlets send freezer photos that AI scores for placement, purity and planogram. They also confirm deliveries and earn micro-points for reporting stock-outs, which go to distributors for replenishment. 
 
 ## The challenge 
 

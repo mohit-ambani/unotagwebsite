@@ -1,4 +1,4 @@
-Title: Unotag Products: Loyalty, Schemes, Incentives and DMS
+Title: Channel Loyalty, Scheme, Incentive and DMS Products | Unotag
 URL: https://unotags.com/products/
 Updated: 2026-11-10
 Summary: Unotag products for a happy channel: influencer and channel partner loyalty, retailer and channel incentive programs, scheme calculation and more.

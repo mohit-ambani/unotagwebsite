@@ -1,13 +1,13 @@
 Title: Security Tech Loyalty & Dealer Incentive Programs | Unotag
 URL: https://unotags.com/industries/electronics/security-tech.html
-Updated: 2026-11-10
+Updated: 2026-12-16
 Summary: Channel loyalty programs for security tech brands — QR code loyalty, dealer incentives and trade schemes engaging dealers.
 
 Electronics → Security & Surveillance 
 
 # CCTV, biometrics, smart locks. 
 
-Installer certification, project-based incentives, AMC tracking with site commissioning. 
+Unotag helps CCTV, biometric and smart lock brands train, certify and reward the installers who choose the brand. Installers complete short lessons and quizzes, then earn on registered installations. Each site is recorded with its devices and commissioning date, which supports later service and maintenance contracts. 
 
 24K
 

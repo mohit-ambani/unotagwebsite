@@ -1,13 +1,13 @@
 Title: Retailer Incentive Programs — Design, Automation & UPI Payouts
 URL: https://unotags.com/solutions/retailer-incentives.html
-Updated: 2026-11-10
+Updated: 2026-12-16
 Summary: Run retailer incentive programs that move the counter — invoice and QR-based earning, slab schemes, display contests and more.
 
 Retailer Incentives 
 
 # Retailer incentives that move the counter. 
 
-The counter recommends what rewards it. Unotag automates retailer incentives end-to-end — verified earning via invoices or QR scans, transparent slabs, instant UPI payouts and outlet-level ROI you can defend in a budget review. 
+Unotag automates retailer incentive programs from earning to payout. Retailers earn on verified invoices or QR scans, follow their slab progress on WhatsApp and receive UPI payouts in about 8 seconds. You see the return for each outlet and can compare results with control outlets. 
 
 3.2L+
 

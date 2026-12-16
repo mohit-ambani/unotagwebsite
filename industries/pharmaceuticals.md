@@ -1,13 +1,13 @@
 Title: Channel Loyalty & Anti-Counterfeit for Pharmaceuticals
 URL: https://unotags.com/industries/pharmaceuticals.html
-Updated: 2026-11-10
+Updated: 2026-12-16
 Summary: Pharma channel programs — chemist loyalty, stockist engagement, anti-counterfeit serialisation and compliant trade schemes for pharmaceutical brands in India.
 
 Pharmaceuticals 
 
 # Channel programs for pharmaceuticals. 
 
-Chemist counters decide substitutions. Stockists decide availability. Unotag runs compliant engagement for both — with serialisation that fights the ₹35,000Cr fake-medicine market. 
+Unotag helps pharmaceutical brands settle stockist schemes from invoices and get more of their range onto chemist counters. Expiry returns are netted off automatically, so payouts reflect real sales. OTC displays are verified by photo, approvals leave an audit trail, and serialised codes help protect against fake medicines. 
 
 What we solve
 

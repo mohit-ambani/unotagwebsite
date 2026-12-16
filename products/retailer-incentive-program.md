@@ -1,13 +1,13 @@
 Title: Retailer Incentive Program Software for Indian Brands
 URL: https://unotags.com/products/retailer-incentive-program.html
-Updated: 2026-11-10
+Updated: 2026-12-16
 Summary: Retailers buy from your distributors, not from you, so their incentives need a different proof.
 
 [Home](https://unotags.com/index.html) / [Products](https://unotags.com/products/index.html) / Retailer Incentive Program Incentives · Retailers, sub-dealers and counters 
 
 # Retailer Incentive Program 
 
-Reward the counter for stocking, selling and displaying your range. 
+Unotag's retailer incentive program software rewards retailers for stocking, selling and displaying your range, even when they buy through your distributors. It reads the distributor's invoice, a bill photo or a product scan, calculates each retailer's slab, shows the next target, and pays by UPI or rewards. 
 
 Retailers buy from your distributors, not from you, so their incentives need a different proof. Unotag reads the distributor's invoice, a photo of the purchase bill or a product scan, calculates each retailer's slab and pays by UPI or rewards. 
 

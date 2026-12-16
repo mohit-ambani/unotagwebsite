@@ -1,13 +1,13 @@
 Title: A national tyre major Case Study — Influencer + Dealer Program
 URL: https://unotags.com/case-studies/tyre-fitment-program.html
-Updated: 2026-06-05
+Updated: 2026-12-16
 Summary: How Unotag designed and ran a influencer + dealer program for fitment mechanics & dealers in tyres — the full program architecture, rollout and value delivered.
 
 Tyres · Influencer + Dealer 
 
 # A national tyre major: influencer + dealer for fitment mechanics & dealers 
 
-Tyre replacement is steered at the fitment shop: long purchase cycles, high tickets, and a customer who asks the fitter what to mount. The category's structural blindness is the end customer — sold through distribution, the brand rarely learns who bought, when, or when they'll buy again. 
+A national tyre major used Unotag to reward fitters and capture the end customer in one scan. Scanning the tyre QR at fitment pays the fitter and registers the customer's OTP-verified warranty. The brand now knows the buyer, vehicle and fitment date, and can project when a replacement is due. 
 
 ## The challenge 
 

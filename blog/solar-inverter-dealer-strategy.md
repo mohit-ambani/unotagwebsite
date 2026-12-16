@@ -1,13 +1,13 @@
 Title: Solar and Inverter Dealer Strategy: Segments and Schemes
 URL: https://unotags.com/blog/solar-inverter-dealer-strategy.html
-Updated: 2026-10-14
+Updated: 2026-12-16
 Summary: A dealer strategy for inverter, battery and solar brands in India: channel structure from distributor to dealer and solar channel partner, segmenting dealers.
 
 Industry Playbooks 
 
 # A solar and inverter dealer strategy for a seasonal business 
 
-Inverter and battery dealers live by the season. A hot summer with long power cuts can make their year; a mild one leaves stock on the floor. Solar channel partners work on a different rhythm, project by project. A dealer strategy has to handle both without confusing either. 
+A good solar and inverter dealer strategy separates counter dealers from solar channel partners. Run pre-summer stocking, exchange, growth and collection schemes for counter dealers, sized on each dealer's own history, and use project rules for solar. Serial-level tracking then shows you where stock actually sells. 
 
 By [Mohit Ambani](https://unotags.com/about.html), Director & Co-founder, Unotag · Updated 14 October 2026 
 

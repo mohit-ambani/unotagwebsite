@@ -1,13 +1,13 @@
 Title: Mason Loyalty Programs for Cement, Paints & Building Materials
 URL: https://unotags.com/blog/mason-loyalty-programs.html
-Updated: 2026-06-04
+Updated: 2026-12-16
 Summary: How mason loyalty programs work — per-bag QR rewards, instant UPI payouts, meets and melas, tier progression and anti-gaming controls.
 
 Influencer Loyalty 
 
 # Mason loyalty programs: winning the man who chooses the bag 
 
-The homeowner buys cement twice in a lifetime; the mason buys it every week — and his word decides the brand. Mason loyalty programs are the highest-leverage marketing in building materials, and the playbook is now well-proven across cement, putty, tile adhesive and paints. 
+A mason loyalty program pays masons for each bag of cement, putty or tile adhesive they use. The mason scans a unique QR code on WhatsApp and gets money by UPI within seconds, typically ₹5 to ₹20 per bag. Tiers add bonus rates and insurance, and your brand gets scan-verified consumption data. 
 
 ## How a mason program works 
 

@@ -1,13 +1,13 @@
 Title: Installer Coupons and Reward Codes
 URL: https://unotags.com/blog/installer-coupons-and-reward-codes.html
-Updated: 2026-08-01
+Updated: 2026-12-16
 Summary: How installer coupons work — in-box coupon codes, warranty-card QR, commissioning codes and accessory-kit coupons across AC, appliance and more.
 
 Coupon Mechanics 
 
 # Installer coupons: in-box codes that reach the right hands 
 
-An appliance carton passes through a warehouse, a distributor, a retailer, a delivery boy and finally an installer, and every one of them can claim a coupon they can see. In influencer categories that is a leakage problem. In installer categories it is worse — a coupon claimed before installation actively destroys the thing you were buying, which is a verified record of where your product ended up. 
+An installer coupon should be claimable only at installation and tied to the product serial, so the claim also registers the warranty. Put the code inside the box or on the unit's serial label, never on the outer carton. Claim rates run at 60–85% when the coupon is in the box and paid instantly. 
 
 By [Abhay Singh](https://unotags.com/about.html), CTO, Unotag · Updated 1 August 2026 
 

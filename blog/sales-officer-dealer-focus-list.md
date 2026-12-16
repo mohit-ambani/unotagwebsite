@@ -1,13 +1,13 @@
 Title: Which Dealers to Focus On This Week: A Sales Method
 URL: https://unotags.com/blog/sales-officer-dealer-focus-list.html
-Updated: 2026-10-04
+Updated: 2026-12-16
 Summary: How a sales officer should decide which dealers to push this week: rank by the volume each can add and by distance to the next scheme threshold.
 
 How-To Guide 
 
 # Which dealers to focus on this week: a method for sales officers 
 
-A sales officer with sixty dealers and five working days cannot push everyone. Most officers visit the biggest dealers, because that is where the numbers are. It is also where the least additional volume is. This page gives a method for choosing the week's dealers that fits on one sheet. 
+Focus this week on dealers whose gap to the next scheme slab is smaller than the extra volume they have shown they can buy. Judge that volume from each dealer's recent average, peak month and trend. Your biggest earner is usually already at his ceiling, so he is rarely the best first visit. 
 
 By [Abhay Singh](https://unotags.com/about.html), CTO, Unotag · Updated 4 October 2026 
 

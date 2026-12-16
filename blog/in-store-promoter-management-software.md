@@ -1,13 +1,13 @@
 Title: In-Store Promoter Management Software and Apps
 URL: https://unotags.com/blog/in-store-promoter-management-software.html
-Updated: 2026-09-08
+Updated: 2026-12-16
 Summary: What in-store and in-shop promoter management software does: geo and selfie attendance, shift and store mapping, sales capture by invoice or serialised scan.
 
 Technology 
 
 # In-store promoter management software and apps 
 
-A brand with 800 in-shop promoters across 600 stores pays for 800 people it cannot see. Attendance comes from the agency, sales come from the promoter's notebook, and the incentive is paid on both. Promoter management software replaces the notebook and the agency report with evidence, and this guide sets out what that evidence should be. 
+In-store promoter management software shows you which promoters turned up and what they sold. It records attendance with a geo-tagged selfie at the mapped store, captures sales through invoice photos or QR scans, calculates incentives, runs shelf audits, and checks agency invoices against actual attendance. 
 
 By [Abhay Singh](https://unotags.com/about.html), CTO, Unotag · Updated 8 September 2026 
 

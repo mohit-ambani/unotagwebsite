@@ -1,13 +1,13 @@
 Title: Dealer Scheme Cost Projection and What-If Analysis
 URL: https://unotags.com/blog/dealer-scheme-what-if-cost-projection.html
-Updated: 2026-10-04
+Updated: 2026-12-16
 Summary: How to project the cost of a draft dealer scheme on real purchase history before launch, test sensitivity at slab thresholds.
 
 Program Design 
 
 # Scheme cost projection and what-if analysis before launch 
 
-Most scheme budgets are a rate multiplied by a hoped-for volume. The real cost depends on how many dealers land in each slab, which nobody knows from a rate. The dealers' own purchase history does know. This page shows how to use it before the circular goes out, and how to check afterwards whether the scheme was worth it. 
+To project a dealer scheme's cost, run the draft rules over your eligible dealers' real purchase history. That shows what the scheme would pay if nobody bought more. Then run a what-if analysis to see how the cost changes when dealers near a slab threshold buy enough to cross it. 
 
 By [Abhay Singh](https://unotags.com/about.html), CTO, Unotag · Updated 4 October 2026 
 

@@ -1,13 +1,13 @@
 Title: Food Beverages Loyalty & Dealer Incentive Programs | Unotag
 URL: https://unotags.com/industries/fmcg/food-beverages.html
-Updated: 2026-11-10
+Updated: 2026-12-16
 Summary: Channel loyalty programs for food beverages brands — QR code loyalty, dealer incentives and trade schemes engaging kirana stores.
 
 FMCG → Food & Beverages 
 
 # Snacks, biscuits, beverages — at kirana scale. 
 
-High-velocity SKU programs with mix slabs, festival activations and kirana visibility audits across 5L+ stores. 
+Unotag helps snack, biscuit and beverage brands get more of their range into kirana stores. Schemes go directly to each eligible retailer, and slabs are calculated from distributor invoices or photographed bills. Scored photographs check displays, so you can reward range, visibility and festival offers on proof. 
 
 5L
 

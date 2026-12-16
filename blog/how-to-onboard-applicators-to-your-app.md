@@ -1,13 +1,13 @@
 Title: How to Onboard Tile and Waterproofing Applicators to Your App
 URL: https://unotags.com/blog/how-to-onboard-applicators-to-your-app.html
-Updated: 2026-10-14
+Updated: 2026-12-16
 Summary: How adhesives and waterproofing brands can get tile applicators, carpenters and waterproofing contractors to join a loyalty app and stay active.
 
 Operations 
 
 # How to onboard applicators to your app 
 
-Tile applicators and waterproofing contractors are scattered across sites, work in gangs, and change products from job to job depending on what the contractor or dealer provides. Many have never used a brand app. Onboarding them depends on reaching them where products change hands, showing them the product working, and paying the first reward before the day is over. 
+To onboard tile and waterproofing applicators, meet them at tile, paint and hardware counters, site demonstrations and applicator meets. Show the product working, since that is the strongest hook in this category. Keep the WhatsApp sign-up to one step and pay the first reward by UPI on the first scan. 
 
 By [Mehul Jain](https://unotags.com/about.html), Co-founder & COO, Unotag · Updated 14 October 2026 
 

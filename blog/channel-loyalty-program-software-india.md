@@ -1,6 +1,6 @@
 Title: Channel Loyalty Program Software in India: What to Look For
 URL: https://unotags.com/blog/channel-loyalty-program-software-india.html
-Updated: 2026-08-01
+Updated: 2026-12-16
 Summary: How to evaluate channel loyalty software in India — serialisation, scan validation at scale, UPI payout rails, Section 194R handling and more.
 
 Tax law update: since 1 April 2026, Section 194R is covered by Section 393(1), Table Sl. No. 8(iv) of the Income-tax Act, 2025. The 10% rate and ₹20,000 threshold are unchanged.
@@ -9,7 +9,7 @@ Technology
 
 # Channel loyalty software in India: what to look for 
 
-Every channel loyalty platform demo looks the same: a clean dashboard, a scan animation, a points balance, a map with dots on it. None of that is where programs fail. They fail on payout retries at 11pm on the last day of the quarter, on a state's worth of codes printed with the wrong check digit, on a 194R deduction nobody configured, and on a support queue in six languages. This is a guide to evaluating the parts that are not in the demo. 
+Choose channel loyalty software in India on payout reliability, code integrity and native Section 393 (formerly 194R) handling, not on dashboard design. Ask each vendor for failure numbers: failed-payout rate, retry success, duplicate-scan rate and support tickets per 100 active members. The integration that matters most is your packing line, not your ERP. 
 
 By [Abhay Singh](https://unotags.com/about.html), CTO, Unotag · Updated 1 August 2026 
 

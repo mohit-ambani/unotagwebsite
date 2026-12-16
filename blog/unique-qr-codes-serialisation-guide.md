@@ -1,13 +1,13 @@
 Title: Unique QR Codes and Serialisation: A Guide for Brands
 URL: https://unotags.com/blog/unique-qr-codes-serialisation-guide.html
-Updated: 2026-08-01
+Updated: 2026-12-16
 Summary: How serialised QR codes are generated, why keyspace and check digits matter, sequential-code attacks, batch mapping and more.
 
 Technology 
 
 # Unique QR codes and serialisation 
 
-A QR code program is only as strong as its codes, and code design is one of the few parts of this business where a decision made in an afternoon can cost a company crores two years later. The failure is always the same shape: codes that can be predicted, and therefore claimed without ever buying the product. 
+Serialisation gives every product unit its own unique QR code, drawn at random from a set so large that valid codes cannot be guessed. Each code is mapped to a SKU and batch. Twelve alphanumeric characters is ample for any Indian brand's volumes, while sequential numbers are easily exploited and claimed without buying the product. 
 
 By [Abhay Singh](https://unotags.com/about.html), CTO, Unotag · Updated 1 August 2026 
 

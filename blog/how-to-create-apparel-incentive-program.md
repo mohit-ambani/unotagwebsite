@@ -1,6 +1,6 @@
 Title: How to Create an Apparel and Hosiery Incentive Program
 URL: https://unotags.com/blog/how-to-create-apparel-incentive-program.html
-Updated: 2026-10-14
+Updated: 2026-12-16
 Summary: A step-by-step guide for innerwear, hosiery, menswear and kidswear brands to build a trade incentive program: wholesalers, multi-brand outlets and more.
 
 Tax law update: since 1 April 2026, Section 194R is covered by Section 393(1), Table Sl. No. 8(iv) of the Income-tax Act, 2025. The 10% rate and ₹20,000 threshold are unchanged.
@@ -9,7 +9,7 @@ Program Design
 
 # How to create an apparel and hosiery incentive program 
 
-Apparel sells by season and by size. A wholesaler books before the season, a multi-brand outlet decides how much shelf to give, and a counter salesman decides which brand the customer tries first. An incentive program has to reach all three, and it has to cope with returns and exchanges that change the numbers after the sale. 
+To create an apparel or hosiery incentive program, choose which wholesalers, multi-brand outlets, franchisees and counter salesmen to reward, and build schemes around season booking and the festive and wedding peaks. Reward range and size completeness as well as volume, and net off returns before any payout. 
 
 By [Mehul Jain](https://unotags.com/about.html), Co-founder & COO, Unotag · Updated 14 October 2026 
 

@@ -1,13 +1,13 @@
 Title: Meet Management Software: Dealer Meets, Influencer Melas & Events
 URL: https://unotags.com/solutions/meet-management-software.html
-Updated: 2026-11-10
+Updated: 2026-12-16
 Summary: Meet management software for dealer meets, influencer melas and channel events — invitations, QR check-in, attendance-linked rewards and more.
 
 Meet Management 
 
 # Meets and melas, measured end to end. 
 
-Dealer meets and influencer melas are your biggest engagement spends — and usually the least measured. Unotag runs the full meet lifecycle: invite, check-in, engage, reward, and prove what it returned. 
+Unotag's meet management software runs dealer meets and influencer melas from invitation to results. You send WhatsApp invites, check people in by QR code, run lucky draws and quizzes, and track expenses. You can then compare the 90-day activity of people who attended with those who did not. 
 
 74%
 

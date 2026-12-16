@@ -1,13 +1,13 @@
 Title: Retailer and Dealer Scheme Audit: Find the Leakage
 URL: https://unotags.com/solutions/scheme-audit.html
-Updated: 2026-11-10
+Updated: 2026-12-16
 Summary: Audit your retailer and dealer schemes — payout verification, gaming and leakage detection, claim forensics and settlement reconciliation.
 
 Scheme Audit 
 
 # Your schemes leak. Find out where. 
 
-Across audits of Indian trade schemes, 15–25% of spend leaks — bulk-scanned rewards, inflated claims, ghost outlets, double-dipped slabs. A scheme audit pays for itself before it finishes. 
+Unotag's scheme audit recalculates your past retailer and dealer payouts against verified data to show where money leaked, including bulk scanning, inflated claims, ghost outlets and duplicate payments. You get a report in 3 weeks by leakage type, partner and territory, and typical leakage found is 15% to 25% of spend. 
 
 15–25%
 

@@ -1,6 +1,6 @@
 Title: Auto Repair Shop Loyalty Reward Apps for Parts Brands
 URL: https://unotags.com/blog/auto-repair-shop-loyalty-reward-app.html
-Updated: 2026-09-08
+Updated: 2026-12-16
 Summary: How an auto repair shop loyalty reward app works for parts and lubricant brands in India: garage versus mechanic as the member, scanning the part or oil can.
 
 Tax law update: since 1 April 2026, Section 194R is covered by Section 393(1), Table Sl. No. 8(iv) of the Income-tax Act, 2025. The 10% rate and ₹20,000 threshold are unchanged.
@@ -9,7 +9,7 @@ Industry
 
 # Auto repair shop loyalty reward apps for parts and lubricant brands 
 
-The person who decides which oil goes into a car in India is rarely the owner of the car. It is the mechanic in a two-bay garage, and the garage owner who stocks the shelf behind him. A loyalty reward app is how a parts or lubricant brand becomes their default. This post is about building one that they use. 
+An auto repair shop loyalty reward app pays garages and mechanics for fitting your parts or filling your oil. They scan a QR code on the part, box or can and receive instant UPI cash, or points for tools, training and gifts. Small garages that will not install an app can use WhatsApp. 
 
 By [Mehul Jain](https://unotags.com/about.html), Co-founder & COO, Unotag · Updated 8 September 2026 
 

@@ -1,13 +1,13 @@
 Title: Distributor Incentive Programs: Secondary-Sales Schemes
 URL: https://unotags.com/blog/distributor-incentive-programs.html
-Updated: 2026-06-04
+Updated: 2026-12-16
 Summary: Why distributor incentives should link to secondary sales, how QR scan data verifies real offtake, and scheme templates for distributors.
 
 Distributor Incentives 
 
 # Distributor incentive programs linked to real secondary sales 
 
-Paying distributors on what they buy (primary) rewards warehouse stuffing. Paying on what actually sells through (secondary) rewards market-building. The entire game of modern distributor incentives is verifying secondary truthfully — without trusting self-reported claims. 
+A distributor incentive program works best when it pays on verified secondary sales, meaning stock that actually sells through, and not on primary billing. Retailer and influencer QR scans verify that movement. You can then reward sell-through, outlet coverage, range selling and service levels without relying on self-reported claims. 
 
 ## The primary-vs-secondary problem 
 

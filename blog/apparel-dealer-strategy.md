@@ -1,13 +1,13 @@
 Title: Apparel Dealer Strategy: Wholesalers and Distributors
 URL: https://unotags.com/blog/apparel-dealer-strategy.html
-Updated: 2026-10-14
+Updated: 2026-12-16
 Summary: A dealer strategy for apparel and hosiery brands selling through wholesalers and distributors: channel structure, segmenting wholesalers by town class.
 
 Industry Playbooks 
 
 # A dealer strategy for apparel and hosiery brands 
 
-Most apparel and hosiery volume outside the big cities moves through wholesalers and distributors who serve hundreds of small retailers. They book before the season, extend credit to retailers and decide which brands get pushed. A dealer strategy decides how the brand works with them, and how it sees past them to the retailers they serve. 
+A good apparel dealer strategy segments wholesalers and distributors by town class, category focus, retailer reach and payment record. Use booking and growth schemes for established partners, range and coverage schemes for those with wide reach, and collection-linked schemes where credit is stretched. Capture secondary sales to see which retailers they serve. 
 
 By [Mohit Ambani](https://unotags.com/about.html), Director & Co-founder, Unotag · Updated 14 October 2026 
 

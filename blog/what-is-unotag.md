@@ -1,6 +1,6 @@
 Title: What Is Unotag? The Channel Loyalty Platform Explained
 URL: https://unotags.com/blog/what-is-unotag.html
-Updated: 2026-09-05
+Updated: 2026-12-16
 Summary: Unotag is a Bengaluru-based channel loyalty and trade-incentive platform for Indian manufacturers: QR code programs and more.
 
 Tax law update: since 1 April 2026, Section 194R is covered by Section 393(1), Table Sl. No. 8(iv) of the Income-tax Act, 2025. The 10% rate and ₹20,000 threshold are unchanged.
@@ -9,7 +9,7 @@ Fundamentals
 
 # What is Unotag? 
 
-People arrive at this site from a search, a WhatsApp forward or a question to an AI assistant, and the first thing they want is a plain description. This page is that description: what Unotag is, who it is for, what it is not, and what it costs. 
+Unotag is a channel loyalty and trade-incentive platform for Indian manufacturers, founded in Bengaluru in 2019. Brands use it to reward retailers, dealers, electricians, plumbers, painters and masons through QR scans and schemes, with payouts by UPI or gifts. It costs roughly ₹30,000 to ₹3 lakh a month, depending on monthly active members. 
 
 By [Mohit Ambani](https://unotags.com/about.html), Director & Co-founder, Unotag · Updated 5 September 2026 
 

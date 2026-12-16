@@ -1,6 +1,6 @@
 Title: QR Code Program Cost in India: A Full Budget Breakdown
 URL: https://unotags.com/blog/qr-code-program-cost-india.html
-Updated: 2026-08-01
+Updated: 2026-12-16
 Summary: Every line in a QR code program budget — platform, code generation, printing, reward pool, payouts, field activation and more.
 
 Tax law update: since 1 April 2026, Section 194R is covered by Section 393(1), Table Sl. No. 8(iv) of the Income-tax Act, 2025. The 10% rate and ₹20,000 threshold are unchanged.
@@ -9,7 +9,7 @@ Buyer's Guide
 
 # QR code program cost in India 
 
-Brands budget the printing and are surprised by the pool. The printing everyone argues about for six weeks is typically 3–6% of what the program actually costs, and the two largest lines — rewards and field activation — are the ones least often modelled properly. 
+A QR code program in India costs roughly ₹30,000 to ₹3,00,000 a month in platform fees, ₹0.15 to ₹0.80 per unit for printing, and 0.6% to 2.0% of channel revenue for rewards. Field activation and support are extra. Rewards are typically 70–85% of the total, so budget those before you debate printing. 
 
 By [Mohit Ambani](https://unotags.com/about.html), Director & Co-founder, Unotag · Updated 1 August 2026 
 

@@ -1,6 +1,6 @@
 Title: Ag Retail Rewards: Loyalty Programs for Agri Retailers
 URL: https://unotags.com/blog/ag-retail-rewards.html
-Updated: 2026-09-08
+Updated: 2026-12-16
 Summary: How ag retail rewards programs work in India: kharif and rabi seasonality, retailer scans on bags and bottles, farmer verification and more.
 
 Tax law update: since 1 April 2026, Section 194R is covered by Section 393(1), Table Sl. No. 8(iv) of the Income-tax Act, 2025. The 10% rate and ₹20,000 threshold are unchanged.
@@ -9,7 +9,7 @@ Industry Playbook
 
 # Ag retail rewards: loyalty for agri-input retailers and farmers 
 
-The agri-input retailer is the most trusted adviser most farmers have. He extends credit until harvest, recommends the seed and the spray, and stocks six brands of each. An ag retail rewards program is how a brand earns a place on his recommendation without cutting price in a season where price is already under pressure. 
+Ag retail rewards are loyalty programs that seed, fertiliser, crop-protection and agri-equipment brands run for agri-input retailers and farmers. Retailers earn by scanning a QR code on the bag or bottle at stock-in. Build schemes around the kharif and rabi seasons, and pay promptly at season end. 
 
 By [Mehul Jain](https://unotags.com/about.html), Co-founder & COO, Unotag · Updated 8 September 2026 
 

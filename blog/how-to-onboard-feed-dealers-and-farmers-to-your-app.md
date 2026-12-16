@@ -1,13 +1,13 @@
 Title: How to Onboard Feed Dealers and Farmers to Your App or WhatsApp
 URL: https://unotags.com/blog/how-to-onboard-feed-dealers-and-farmers-to-your-app.html
-Updated: 2026-10-14
+Updated: 2026-12-16
 Summary: A field-tested approach to bringing feed dealers, dairy farmers and poultry farmers into a brand's program.
 
 Operations 
 
 # How to bring feed dealers and farmers into your program 
 
-Feed programs have two onboarding problems: dealers who are busy and sceptical, and farmers who may never have used a brand app. Solve them in that order. A dealer who is enrolled and earning will tell his farmers to scan; a farmer who joins without the dealer's support usually drifts away. 
+Onboard feed dealers first, through distributors and field visits, with a reward on their first bill photo or invoice match. Then onboard farmers at the dealer's counter and milk collection centres by asking them to scan the QR code on the bag they just bought, on WhatsApp, for a small instant reward. 
 
 By [Abhay Singh](https://unotags.com/about.html), CTO, Unotag · Updated 14 October 2026 
 

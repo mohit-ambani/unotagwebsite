@@ -1,13 +1,13 @@
 Title: Electronics Referral Programs for Dealers and Installers
 URL: https://unotags.com/blog/electronics-referral-program.html
-Updated: 2026-09-08
+Updated: 2026-12-16
 Summary: How electronics and appliance brands in India run referral programs across three loops: dealer refers dealer, installer refers customer and more.
 
 Industry Playbook 
 
 # Electronics referral programs: three loops that work 
 
-A water purifier is bought because a neighbour has one. An air conditioner brand is chosen because the installer said so. A new dealer is appointed because an existing dealer vouched for the brand. Electronics and appliances run on referrals already; a referral program pays for the ones you can verify. 
+An electronics referral program rewards people who bring you a verified new dealer or customer. Three loops work: dealer refers dealer, installer refers customer, and customer refers customer. Pay only after a first invoice, a first scan or a warranty registration, and tie each party to a unique phone number and serial number. 
 
 By [Mohit Ambani](https://unotags.com/about.html), Director & Co-founder, Unotag · Updated 8 September 2026 
 

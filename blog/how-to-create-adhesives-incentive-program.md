@@ -1,6 +1,6 @@
 Title: How to Create an Adhesives and Waterproofing Incentive Program
 URL: https://unotags.com/blog/how-to-create-adhesives-incentive-program.html
-Updated: 2026-10-14
+Updated: 2026-12-16
 Summary: A setup guide for tile adhesive, wood adhesive and waterproofing brands in India: rewarding tile applicators and more.
 
 Tax law update: since 1 April 2026, Section 194R is covered by Section 393(1), Table Sl. No. 8(iv) of the Income-tax Act, 2025. The 10% rate and ₹20,000 threshold are unchanged.
@@ -9,7 +9,7 @@ Program Design
 
 # How to create an adhesives incentive program 
 
-Adhesives and waterproofing products are chosen on the job. The tile applicator decides which tile adhesive and grout to use, the carpenter picks the wood adhesive, and the waterproofing contractor decides which coating goes on the terrace or bathroom. The homeowner usually pays without knowing the brand. A program for this category rewards the applicator, supports the crowded counter and keeps dealers stocked across a long range of small SKUs. 
+To create an adhesives and waterproofing incentive program, map tile applicators, carpenters and waterproofing contractors to the products they use, then code each pack so they earn by scanning. Set rewards by weight and product, add job registration for waterproofing, reward retailers for range and visibility, and test the cost on past sales. 
 
 By [Abhay Singh](https://unotags.com/about.html), CTO, Unotag · Updated 14 October 2026 
 

@@ -1,6 +1,6 @@
 Title: Designing a Rewards Catalog Trade Partners Actually Redeem From
 URL: https://unotags.com/blog/loyalty-rewards-catalog-design.html
-Updated: 2026-07-21
+Updated: 2026-12-16
 Summary: How to design a loyalty rewards catalog for Indian retailers, electricians and dealers — UPI cash vs gold vs smartphones, point pricing and more.
 
 Tax law update: since 1 April 2026, Section 194R is covered by Section 393(1), Table Sl. No. 8(iv) of the Income-tax Act, 2025. The 10% rate and ₹20,000 threshold are unchanged.
@@ -8,6 +8,8 @@ Tax law update: since 1 April 2026, Section 194R is covered by Section 393(1), T
 Rewards 
 
 # Designing a rewards catalog trade partners actually redeem from 
+
+Build your rewards catalog around what Indian trade partners actually redeem: UPI cash, gold, smartphones, and kitchen and home appliances. When cash is on the menu, it typically takes 60–80% of redemption volume among influencers such as electricians and painters. Mix a few aspirational rewards with staples people can reach, and keep redemption simple. 
 
 A trade loyalty program lives or dies at the moment of redemption. Points that pile up against a catalog nobody wants are just deferred distrust — the electrician stops scanning, the retailer stops uploading invoices, and the program dies with a large unredeemed liability on the books. This guide covers what Indian trade audiences genuinely redeem, how to price rewards in points, where redemption friction kills programs, and how to handle breakage honestly. It pairs with our guides on [points vs instant cashback](https://unotags.com/blog/loyalty-points-vs-instant-cashback.html) and the [Unotag rewards catalog](https://unotags.com/solutions/rewards-catalog.html) itself. 
 

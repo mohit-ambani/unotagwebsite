@@ -1,13 +1,13 @@
 Title: Multilingual Loyalty Programs in India
 URL: https://unotags.com/blog/multilingual-loyalty-programs-india.html
-Updated: 2026-09-05
+Updated: 2026-12-16
 Summary: Why English-only channel programs stall outside metros, which languages matter for which trades and states, how to handle voice and more.
 
 Program Design 
 
 # Multilingual loyalty programs in India 
 
-A program that speaks only English is a program for the distributor's accountant. The retailer in Hubballi, the electrician in Madurai and the mason in Patna will enrol, because the field officer asked them to, and then never scan. Language is not a feature. It is whether the program exists for the member. 
+A multilingual loyalty program lets members enrol, scan, check balances, redeem and get support in their own language, by voice or text. In India that typically means Hindi plus major state languages such as Marathi, Bengali, Tamil and Telugu. Adding regional languages lifts activation and monthly active rates most in tier-two and rural markets. 
 
 By [Mohit Ambani](https://unotags.com/about.html), Director & Co-founder, Unotag · Updated 5 September 2026 
 

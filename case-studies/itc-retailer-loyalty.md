@@ -1,13 +1,13 @@
 Title: ITC Case Study — Retailer Loyalty Program | Unotag
 URL: https://unotags.com/case-studies/itc-retailer-loyalty.html
-Updated: 2026-06-05
+Updated: 2026-12-16
 Summary: How Unotag designed and ran a retailer loyalty program for kirana & general trade in fmcg foods & staples — the full program architecture and more.
 
 FMCG Foods & Staples · Retailer Loyalty 
 
 # ITC: retailer loyalty for kirana & general trade 
 
-Portfolio FMCG houses face a self-inflicted loyalty problem: each brand team runs its own scheme, the same outlet juggles competing internal programs, and the richest scheme cannibalises siblings. Meanwhile launch SKUs fight for shelf entry against the company's own established lines. 
+ITC used Unotag to give each retail outlet one identity and one wallet across its portfolio brands, while brand teams kept control of their own schemes. Outlets earn more for stocking across categories. New products get first-stock bonuses, checked with shelf photos, to speed up launch placement. 
 
 ## The challenge 
 

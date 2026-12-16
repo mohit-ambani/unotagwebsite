@@ -1,6 +1,6 @@
 Title: Loyalty Platform Integration with SAP, Tally and DMS
 URL: https://unotags.com/blog/loyalty-platform-erp-integration-sap-tally.html
-Updated: 2026-09-05
+Updated: 2026-12-16
 Summary: The four data flows between an ERP or DMS and a channel loyalty platform — member master, invoices and more.
 
 Tax law update: since 1 April 2026, Section 194R is covered by Section 393(1), Table Sl. No. 8(iv) of the Income-tax Act, 2025. The 10% rate and ₹20,000 threshold are unchanged.
@@ -9,7 +9,7 @@ Technology
 
 # Integrating a loyalty platform with SAP, Tally or a DMS 
 
-The integration conversation usually starts with an IT lead asking what the loyalty vendor needs, and the honest answer is: less than you fear, in more places than you expect. This is the map of what moves, in which direction, and the options for each flow, from a nightly file to an event stream. 
+A loyalty platform integrates with SAP, Tally or a DMS through four data flows: member master, invoices and credit notes, scheme settlements, and payout reconciliation. SAP commonly uses IDoc or Event Mesh, and Tally uses its XML interface. You can start with a nightly CSV file over SFTP and upgrade later. 
 
 By [Abhay Singh](https://unotags.com/about.html), CTO, Unotag · Updated 5 September 2026 
 

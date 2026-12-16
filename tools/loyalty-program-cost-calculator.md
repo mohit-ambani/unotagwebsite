@@ -1,13 +1,13 @@
 Title: Loyalty Program Cost Calculator for Channel Programs
 URL: https://unotags.com/tools/loyalty-program-cost-calculator.html
-Updated: 2026-11-10
+Updated: 2026-12-16
 Summary: Free loyalty program cost calculator for Indian brands: enter product value, retailer margin, SKU count and max budget — get reward economics and more.
 
 Free tool 
 
 # Loyalty program cost calculator. 
 
-"How much will a channel loyalty program cost me?" Enter your product value, retailer margin, number of unique products and your maximum spend — and see the full economics of your program before you commit a rupee. 
+A channel loyalty program's monthly cost is made up of rewards, the platform fee and QR printing. Enter your product value, retailer margin, number of products and maximum monthly spend to see the reward per scan, the scans you can fund, the active users supported and the sales uplift needed to break even. 
 
 ### Your inputs 
 

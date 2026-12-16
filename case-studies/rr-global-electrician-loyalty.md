@@ -1,13 +1,13 @@
 Title: RR Global Case Study — Influencer Loyalty Program | Unotag
 URL: https://unotags.com/case-studies/rr-global-electrician-loyalty.html
-Updated: 2026-06-05
+Updated: 2026-12-16
 Summary: How Unotag designed and ran a influencer loyalty program for electricians in wires & cables — the full program architecture, rollout and value delivered.
 
 Wires & Cables · Influencer Loyalty 
 
 # RR Global: influencer loyalty for electricians 
 
-House wiring is a blind purchase: the homeowner sees the switchboard, never the wire behind it. The electrician specifies the brand on the overwhelming majority of wiring jobs, decides between economy and premium series at the counter, and his loyalties are courted by every brand in the category. Wires also carry a serialisation challenge most categories don't — the product is a coil, sold partly in cut lengths, through counters that fiercely guard their margin position. 
+RR Global used Unotag to reward electricians for each wire coil they install, with premium series earning roughly twice the economy rate. An inner code is exposed during installation, which makes bulk scanning at counters harder. Every scan also credits the counter that sold the coil, so retailers gain too. 
 
 ## The challenge 
 

@@ -1,13 +1,13 @@
 Title: Sanitaryware Loyalty & Dealer Incentive Programs | Unotag
 URL: https://unotags.com/industries/building-materials/sanitaryware.html
-Updated: 2026-11-10
+Updated: 2026-12-16
 Summary: Channel loyalty programs for sanitaryware brands — QR code loyalty, dealer incentives and trade schemes engaging masons, contractors, painters and more.
 
 Building Materials → Bath Fittings 
 
 # Premium bath fittings with architect & plumber engagement. 
 
-Premium dealer slabs, plumber referral, interior designer programs with high-value SKU push. 
+Unotag helps sanitaryware and bath fitting brands sell more of their premium range by rewarding each person who shapes the sale. Dealers get value-based slabs, plumbers earn for installations and referrals, and showroom staff earn on verified premium sales. Architects and interior designers get programs linked to specified projects. 
 
 24K
 

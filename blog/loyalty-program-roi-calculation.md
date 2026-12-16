@@ -1,6 +1,6 @@
 Title: How to Calculate the ROI of a Loyalty Program (Full Worked Model)
 URL: https://unotags.com/blog/loyalty-program-roi-calculation.html
-Updated: 2026-07-21
+Updated: 2026-12-16
 Summary: Step-by-step ROI model for channel loyalty programs — matched-control lift, margin on incremental revenue and more.
 
 Tax law update: since 1 April 2026, Section 194R is covered by Section 393(1), Table Sl. No. 8(iv) of the Income-tax Act, 2025. The 10% rate and ₹20,000 threshold are unchanged.
@@ -8,6 +8,8 @@ Tax law update: since 1 April 2026, Section 194R is covered by Section 393(1), T
 Analytics 
 
 # How to calculate the ROI of a loyalty program 
+
+Loyalty program ROI = (contribution margin on incremental revenue − total program cost) ÷ total program cost. Count only the lift over a matched control group, and load the full cost side. For a ₹200 Cr brand enrolling 60% with 6pp verified lift, incremental revenue is ₹7.2 Cr and year-one ROI is about 5%. 
 
 Most loyalty ROI decks are fiction in both directions: marketing overstates it by crediting the program with every rupee an enrolled counter buys, and finance understates it by counting only the reward budget's direct payback. The honest number sits in between, and it is computable — if you measure lift against a matched control, apply margin only to incremental revenue, and load the full cost side. Here is the complete model, a worked ₹200 crore example, and the attribution traps that corrupt it. It builds on the metrics in our [loyalty KPI guide](https://unotags.com/blog/loyalty-program-kpis-metrics.html) and plugs directly into the [ROI calculator](https://unotags.com/tools/roi-calculator.html). 
 

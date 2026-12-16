@@ -1,13 +1,13 @@
 Title: PepsiCo India Case Study — Retailer Loyalty Program | Unotag
 URL: https://unotags.com/case-studies/pepsico-retailer-engagement.html
-Updated: 2026-06-05
+Updated: 2026-12-16
 Summary: How Unotag designed and ran a retailer loyalty program for kirana retailers in fmcg beverages & snacks — the full program architecture and more.
 
 FMCG Beverages & Snacks · Retailer Loyalty 
 
 # PepsiCo India: retailer loyalty for kirana retailers 
 
-In beverage general trade, the cooler is the battlefield: placement, purity (the share of the cooler holding your brand) and visibility decide impulse sales more than any consumer campaign. Compliance has historically been enforced by field audits — expensive, infrequent, and contested between auditor and outlet. 
+PepsiCo India used Unotag to verify cooler and shelf compliance through retailer photos scored by AI, instead of relying on contested field audits. Kirana outlets earn by photographing their purchase invoices, with no need for distributor data. They earn more for good visibility and for stocking beverages, snacks and launch products together. 
 
 ## The challenge 
 

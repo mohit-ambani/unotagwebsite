@@ -1,6 +1,6 @@
 Title: Rewards Catalog and Redemption Platform: UPI and Vouchers
 URL: https://unotags.com/solutions/rewards-catalog.html
-Updated: 2026-11-10
+Updated: 2026-12-16
 Summary: A rewards catalog your channel actually wants — instant UPI cash, brand vouchers, gold coins, merchandise and experiences.
 
 Tax law update: since 1 April 2026, Section 194R is covered by Section 393(1), Table Sl. No. 8(iv) of the Income-tax Act, 2025. The 10% rate and ₹20,000 threshold are unchanged.
@@ -9,7 +9,7 @@ Rewards & Redemption
 
 # Rewards that land in 8 seconds. 
 
-The fastest way to kill a loyalty program is slow, disappointing rewards. Unotag's catalog spans instant UPI, 300+ brand vouchers, gold, merchandise and experiences — fulfilled doorstep-deep into Tier 4 India. 
+Unotag's rewards catalogue lets channel partners redeem points for UPI cash, vouchers from 300+ brands, gold, merchandise and travel. UPI payouts take about 8 seconds, vouchers are instant, and merchandise is delivered to 19,000+ PIN codes with tracking. Partners redeem on WhatsApp in two taps. 
 
 8s
 

@@ -1,6 +1,6 @@
 Title: How to Create an FMCG Retailer Incentive Program
 URL: https://unotags.com/blog/how-to-create-fmcg-retailer-incentive-program.html
-Updated: 2026-10-14
+Updated: 2026-12-16
 Summary: A setup guide for FMCG retailer incentive programs in general trade: choosing objectives, building the outlet master.
 
 Tax law update: since 1 April 2026, Section 194R is covered by Section 393(1), Table Sl. No. 8(iv) of the Income-tax Act, 2025. The 10% rate and ₹20,000 threshold are unchanged.
@@ -9,7 +9,7 @@ Program Design
 
 # How to create an FMCG retailer incentive program 
 
-In general trade, a brand's scheme for the kirana usually travels through a distributor and a salesman before it reaches the counter, and much of it never arrives. The retailer does not know the scheme exists, cannot see his progress and receives his benefit, if at all, as a few extra pieces in the next delivery. Building a retailer program means reaching the retailer directly, on proof both sides trust. 
+To create an FMCG retailer incentive program, pick one or two objectives, such as more lines per bill or a new launch, and build an outlet master from distributor billing. Prove purchases through distributor invoices or bill photos, pay small, frequent rewards on WhatsApp, and pilot with one distributor before scaling. 
 
 By [Abhay Singh](https://unotags.com/about.html), CTO, Unotag · Updated 14 October 2026 
 

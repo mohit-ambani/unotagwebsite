@@ -1,6 +1,6 @@
 Title: How to Make Masons Happy: A Cement Brand's Guide
 URL: https://unotags.com/blog/how-to-make-masons-happy.html
-Updated: 2026-07-21
+Updated: 2026-12-16
 Summary: What Indian masons really want from cement, AAC block, tile-adhesive and waterproofing brands — per-bag economics, the mistri's site authority and more.
 
 Tax law update: since 1 April 2026, Section 194R is covered by Section 393(1), Table Sl. No. 8(iv) of the Income-tax Act, 2025. The 10% rate and ₹20,000 threshold are unchanged.
@@ -8,6 +8,8 @@ Tax law update: since 1 April 2026, Section 194R is covered by Section 393(1), T
 Influencer Engagement 
 
 # How to make masons happy: a guide for cement, AAC and construction chemical brands 
+
+To make masons happy, give them respect and support beyond per-bag points, and focus on the raj mistri. He runs a gang of 4–15 and answers the owner's material questions. That makes him the specifier for cement, blocks, adhesives, admixtures and waterproofing on individual house-builder sites. 
 
 On the individual house-builder sites that consume most of India's cement, one man's sentence — "yeh wala lo" — is worth more than the entire above-the-line budget: the raj mistri's. Cement, block, tile-adhesive and waterproofing brands already run [mason loyalty programs](https://unotags.com/blog/mason-loyalty-programs.html); this guide is about the man behind the scan — his per-bag economics, the body-wearing reality of his trade, the respect gap society leaves him, and what a brand can do beyond points to become the name he says on every new plinth. 
 

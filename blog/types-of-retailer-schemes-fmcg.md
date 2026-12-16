@@ -1,6 +1,6 @@
 Title: Types of Retailer Schemes for FMCG Brands
 URL: https://unotags.com/blog/types-of-retailer-schemes-fmcg.html
-Updated: 2026-07-10
+Updated: 2026-12-16
 Summary: 12 retailer scheme types for FMCG brands in India's kirana and general trade — QPS, display schemes, lines-per-call schemes and more.
 
 Tax law update: since 1 April 2026, Section 194R is covered by Section 393(1), Table Sl. No. 8(iv) of the Income-tax Act, 2025. The 10% rate and ₹20,000 threshold are unchanged.
@@ -8,6 +8,8 @@ Tax law update: since 1 April 2026, Section 194R is covered by Section 393(1), T
 Retailer Schemes · FMCG 
 
 # Types of retailer schemes for FMCG brands 
+
+The main retailer schemes for FMCG brands are quantity purchase schemes (QPS), paid displays, lines-per-call rewards, wholesale bridging and festive gift packs. Use purchase schemes for volume, display payments for shelf space, and lines-per-call rewards to get more of your range onto each kirana's bill. 
 
 India's general trade is 8–13 million kirana stores doing 80%+ of FMCG volume — tiny counters, high velocity, brutal competition for every foot of shelf. This guide maps every major [retailer scheme](https://unotags.com/solutions/retailer-schemes.html) type FMCG brands run in kirana and general trade — QPS, paid displays, lines-per-call, wholesale bridging, festive gift packs — with typical ₹ economics, when each works, and the gaming risks that quietly drain trade budgets. 
 

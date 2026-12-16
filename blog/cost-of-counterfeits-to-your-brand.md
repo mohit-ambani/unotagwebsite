@@ -1,13 +1,13 @@
 Title: How Much Do Counterfeits Cost Your Brand?
 URL: https://unotags.com/blog/cost-of-counterfeits-to-your-brand.html
-Updated: 2026-09-08
+Updated: 2026-12-16
 Summary: A step-by-step method to estimate counterfeit loss: fake share by category, lost revenue, warranty claims on fakes and more.
 
 Brand Protection 
 
 # How much do counterfeits cost your brand? 
 
-The sales head knows fakes are in the market. Finance wants a number before approving a program. This page gives you a method to produce that number from data you already have, a worked example, and the calculator that does the arithmetic. The ranges are what we observe across programs Unotag runs; they are inputs to adjust, not statistics to quote. 
+Counterfeits cost your brand the total of lost sales, warranty claims on fakes, dealer margin erosion, lost repeat purchase and enforcement. In the worked example, a ₹200 crore Indian wires brand with an estimated 6 percent fake share loses ₹9 to ₹14 crore a year. Treat that as a method to adjust, not a statistic. 
 
 By [Mehul Jain](https://unotags.com/about.html), Co-founder & COO, Unotag · Updated 8 September 2026 
 

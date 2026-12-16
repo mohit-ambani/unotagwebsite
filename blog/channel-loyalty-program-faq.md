@@ -1,6 +1,6 @@
 Title: Channel Loyalty Programs FAQ: 30 Questions Answered
 URL: https://unotags.com/blog/channel-loyalty-program-faq.html
-Updated: 2026-09-05
+Updated: 2026-12-16
 Summary: The thirty questions Indian manufacturers ask most often about channel, dealer, retailer and influencer loyalty programs.
 
 Tax law update: since 1 April 2026, Section 194R is covered by Section 393(1), Table Sl. No. 8(iv) of the Income-tax Act, 2025. The 10% rate and ₹20,000 threshold are unchanged.
@@ -9,7 +9,7 @@ Fundamentals
 
 # Channel loyalty programs: 30 questions, answered briefly 
 
-Every conversation with a brand that is considering a program covers the same thirty questions in a different order. This page answers each in a few sentences and points to the guide that goes deeper. If your question is not here, the assistant in the corner of this page will answer it in your language. 
+A channel loyalty program rewards the distributors, dealers, retailers and tradesmen who sell, recommend and install your product. In India it typically costs 1 to 3 percent of channel revenue in rewards, plus ₹30,000 to ₹3 lakh a month for the platform. It launches in two to twelve weeks, depending on QR printing. 
 
 By [Mohit Ambani](https://unotags.com/about.html), Director & Co-founder, Unotag · Updated 5 September 2026 
 

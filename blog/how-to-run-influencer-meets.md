@@ -1,6 +1,6 @@
 Title: How to Run Electrician, Plumber and Painter Meets
 URL: https://unotags.com/blog/how-to-run-influencer-meets.html
-Updated: 2026-07-21
+Updated: 2026-12-16
 Summary: The complete influencer meet playbook for Indian brands — objectives, venue and timing, agenda, ₹10–18k cost per meet, OTP check-ins and more.
 
 Tax law update: since 1 April 2026, Section 194R is covered by Section 393(1), Table Sl. No. 8(iv) of the Income-tax Act, 2025. The 10% rate and ₹20,000 threshold are unchanged.
@@ -8,6 +8,8 @@ Tax law update: since 1 April 2026, Section 194R is covered by Section 393(1), T
 Engagement 
 
 # How to run electrician, plumber & painter meets that actually work 
+
+Run an electrician, plumber or painter meet with one objective, let the tradesmen handle the product and see its claims proven live, then enrol them in your app there. Aim for each person to make a first scan and receive a first UPI payout at the table. Measure activation, not applause. 
 
 Every trade brand in India runs meets. Most run them badly: a rented hall, a 45-minute corporate presentation, a signature sheet nobody can verify, dinner, and no idea three months later whether anything changed. Done properly, the meet is the single highest-leverage hour a brand spends with the tradesmen who specify its products — and the natural front door into an [influencer loyalty program](https://unotags.com/solutions/influencer-loyalty-program.html). Here is the full playbook: objectives, agenda, costs, fraud controls and the measurement that separates meets that work from meets that merely happen. 
 

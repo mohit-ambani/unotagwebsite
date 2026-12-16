@@ -1,6 +1,6 @@
 Title: How to Choose a Loyalty Platform Vendor: RFP Checklist
 URL: https://unotags.com/blog/loyalty-program-vendor-selection-rfp.html
-Updated: 2026-07-21
+Updated: 2026-12-16
 Summary: Loyalty platform vendor selection for Indian brands — build vs buy, a 40-point RFP checklist covering serialisation, payout rails and more.
 
 Tax law update: since 1 April 2026, Section 194R is covered by Section 393(1), Table Sl. No. 8(iv) of the Income-tax Act, 2025. The 10% rate and ₹20,000 threshold are unchanged.
@@ -8,6 +8,8 @@ Tax law update: since 1 April 2026, Section 194R is covered by Section 393(1), T
 Buying Guide 
 
 # How to choose a loyalty platform vendor: the RFP checklist for Indian brands 
+
+Choose a loyalty platform vendor with an RFP that tests what breaks in Indian trade programs: code serialisation, scan validation, UPI payouts, TDS and fraud control. Start with a pilot contract. An in-house build takes 9–12 months and ₹1–3 Cr before the first live scan, so it rarely makes sense unless loyalty is your product. 
 
 A channel loyalty platform decision locks in your trade experience for years — the scan that works or doesn't at a dusty counter in Bhiwandi, the UPI payout that lands in seconds or sits pending for a week, the fraud that leaks 1% of budget or 15%. Yet most RFPs are written for generic software and miss what actually breaks in Indian trade programs. Here is the build-vs-buy decision, a 40-point checklist grouped by capability, the red flags, the pricing models, and the pilot-first contracting structure that de-risks the whole choice. Ground the requirements in how a [QR scan-to-earn program](https://unotags.com/features/qr-programs.html) actually operates before you write yours. 
 

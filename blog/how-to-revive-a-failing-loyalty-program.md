@@ -1,6 +1,6 @@
 Title: How to Revive a Failing Loyalty Program
 URL: https://unotags.com/blog/how-to-revive-a-failing-loyalty-program.html
-Updated: 2026-07-21
+Updated: 2026-12-16
 Summary: How to revive a failing loyalty program — diagnose why trade programs die (unredeemed points, delayed payouts, app friction, scheme fatigue and more.
 
 Tax law update: since 1 April 2026, Section 194R is covered by Section 393(1), Table Sl. No. 8(iv) of the Income-tax Act, 2025. The 10% rate and ₹20,000 threshold are unchanged.
@@ -8,6 +8,8 @@ Tax law update: since 1 April 2026, Section 194R is covered by Section 393(1), T
 Program Design 
 
 # How to revive a failing loyalty program 
+
+To revive a failing loyalty program, run a four-week audit, choose between a rebrand and a fix, then win back lapsed users. Check redemption and payouts early, because points nobody can redeem and delayed payouts are two of the usual killers. A fading program is usually revivable, since enrolment, KYC and channel awareness already exist. 
 
 Most trade loyalty programs do not explode; they fade. Registrations still look respectable in the deck, but scans have gone quiet outside a few pockets, redemption has stalled, and the field team has gone back to fighting with ad-hoc discounts. The good news: a fading program is usually revivable, because the expensive parts — enrolment, KYC, channel awareness — already exist. This guide covers the diagnosis, the audit framework, the rebrand-versus-fix decision, balance migration and the win-back campaign. If you are still designing your first program, start instead with the [90-day launch playbook](https://unotags.com/blog/how-to-launch-a-loyalty-program.html) — and avoid needing this page at all. 
 

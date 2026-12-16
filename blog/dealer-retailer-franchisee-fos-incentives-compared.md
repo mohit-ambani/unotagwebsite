@@ -1,6 +1,6 @@
 Title: Dealer, Retailer, Franchisee and FOS Incentives Compared
 URL: https://unotags.com/blog/dealer-retailer-franchisee-fos-incentives-compared.html
-Updated: 2026-10-04
+Updated: 2026-12-16
 Summary: One comparison of incentives across the five partner types in a channel ecosystem: dealers and distributors, retailers and sub-dealers.
 
 Tax law update: since 1 April 2026, Section 194R is covered by Section 393(1), Table Sl. No. 8(iv) of the Income-tax Act, 2025. The 10% rate and ₹20,000 threshold are unchanged.
@@ -9,7 +9,7 @@ Program Design
 
 # Channel partner incentive programs across five partner types, compared 
 
-A unit of product passes through four or five pairs of hands before it is installed or consumed, and each pair controls a different decision. Paying all of them the same kind of incentive wastes money. Paying each through a separate program hides what the unit really cost to sell. This page puts the five side by side. 
+Match each incentive to what the partner controls. Use period slabs for dealers and distributors, monthly schemes on verified purchases for retailers, per-unit scan rewards for contractors and electricians, growth and audit-linked payouts for franchisees, and frequent payouts on verified activity for feet on street. 
 
 By [Mohit Ambani](https://unotags.com/about.html), Director & Co-founder, Unotag · Updated 4 October 2026 
 

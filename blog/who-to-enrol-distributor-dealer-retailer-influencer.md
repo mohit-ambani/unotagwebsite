@@ -1,6 +1,6 @@
 Title: Distributor, Dealer, Retailer or Influencer: Who First?
 URL: https://unotags.com/blog/who-to-enrol-distributor-dealer-retailer-influencer.html
-Updated: 2026-09-05
+Updated: 2026-12-16
 Summary: Each tier in the Indian channel answers a different business problem. A decision guide to which tier to enrol first, what each costs.
 
 Tax law update: since 1 April 2026, Section 194R is covered by Section 393(1), Table Sl. No. 8(iv) of the Income-tax Act, 2025. The 10% rate and ₹20,000 threshold are unchanged.
@@ -9,7 +9,7 @@ Program Design
 
 # Which channel tier should your loyalty program enrol first? 
 
-The Indian channel has four tiers between a factory and a wall, and a program that tries to enrol all four on day one usually rewards none of them well. The right first tier follows from the problem you are solving. This is the decision guide. 
+Enrol the tier that makes the buying decision first. Start with electricians, plumbers, painters or masons if the product is chosen at installation, retailers and sub-dealers if the counter's recommendation decides, and direct dealers if volume, range or payment discipline is the problem. Leave distributors for last, and use growth-on-base schemes rather than points. 
 
 By [Mohit Ambani](https://unotags.com/about.html), Director & Co-founder, Unotag · Updated 5 September 2026 
 

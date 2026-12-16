@@ -1,13 +1,13 @@
 Title: Animal Feed & Veterinary Channel Loyalty and Incentive Programs
 URL: https://unotags.com/industries/animal-feed-veterinary.html
-Updated: 2026-11-10
+Updated: 2026-12-16
 Summary: Cattle feed, mineral mixtures and veterinary supplies reach farmers through rural dealers. Unotag runs dealer schemes and rewards farmers for repeat purchase.
 
 Animal Feed & Veterinary 
 
 # Channel programs for animal feed & veterinary. 
 
-Cattle feed, mineral mixtures and veterinary supplies reach farmers through rural dealers, and the farmer's choice is shaped by the dealer and the local animal-health advisor. Unotag runs dealer schemes, rewards farmers for repeat purchase and verifies genuine packs, in the local language. 
+Unotag helps animal feed and veterinary brands turn repeat buying into a habit for farmers. Farmers earn on repeat purchase and scan packs to check they are genuine. Dealers get schemes explained in their own language, by voice, and are rewarded for paying on time. 
 
 What we solve
 

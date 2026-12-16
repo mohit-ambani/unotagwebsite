@@ -1,13 +1,13 @@
 Title: Pipes Fittings Loyalty & Dealer Incentive Programs | Unotag
 URL: https://unotags.com/industries/building-materials/pipes-fittings.html
-Updated: 2026-11-10
+Updated: 2026-12-16
 Summary: Channel loyalty programs for pipes fittings brands — QR code loyalty, dealer incentives and trade schemes engaging masons, contractors, painters and more.
 
 Building Materials → Pipes & Fittings 
 
 # Plumber programs for CPVC, UPVC, agri pipes. 
 
-Per-pipe QR with plumber rewards, hardware retailer slabs, agri-pipe farmer programs in regional languages. 
+Unotag helps pipe and fitting brands reward plumbers on every job through scans on pipes, fittings and tanks. Duplicate and fake claims are detected, so rewards are paid only on genuine scans. Dealers and retailers get slabs that raise the share of fittings, and farmer programs for agri pipes run in regional languages. 
 
 What we solve
 

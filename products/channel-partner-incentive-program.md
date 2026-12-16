@@ -1,13 +1,13 @@
 Title: Channel Partner Incentive Program Software
 URL: https://unotags.com/products/channel-partner-incentive-program.html
-Updated: 2026-11-10
+Updated: 2026-12-16
 Summary: Quantity slabs, growth over last year, focus-product pushes, spurt windows, collection schemes and contests.
 
 [Home](https://unotags.com/index.html) / [Products](https://unotags.com/products/index.html) / Channel Partner Incentive Program Incentives · Dealers, retailers, franchisees and feet on street 
 
 # Channel Partner Incentive Program 
 
-Time-bound targets that move volume, mix and payment discipline. 
+Unotag's channel partner incentive program software moves volume, product mix and payment discipline with time-bound targets. You configure quantity slabs, growth, focus-product, spurt and collection schemes without code, check the projected cost on real purchase history, and publish them to eligible partners with their own target and progress. 
 
 Quantity slabs, growth over last year, focus-product pushes, spurt windows, collection schemes and contests, configured in minutes and published to every eligible partner with their own target and progress. 
 

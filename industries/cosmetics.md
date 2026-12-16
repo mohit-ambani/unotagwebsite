@@ -1,13 +1,13 @@
 Title: Channel Loyalty for Cosmetics & Beauty Brands | Unotag
 URL: https://unotags.com/industries/cosmetics.html
-Updated: 2026-11-10
+Updated: 2026-12-16
 Summary: Beauty channel programs — salon loyalty, beauty advisor incentives, counter retail engagement and anti-counterfeit QR for cosmetics brands.
 
 Cosmetics & Personal Care 
 
 # Channel programs for cosmetics & personal care. 
 
-Salons recommend, beauty advisors convert, counters stock. Unotag engages all three — and protects premium SKUs from the counterfeit flood with per-unit QR authentication. 
+Unotag helps cosmetics and personal care brands reward the salons, beauty advisors and counters that sell their products. Advisors see today's incentive today, salons earn on product use, and counter sales are captured by scan or bill photo. A QR code on each unit helps protect premium products from counterfeits. 
 
 What we solve
 

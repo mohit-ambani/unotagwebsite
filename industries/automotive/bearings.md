@@ -1,13 +1,13 @@
 Title: Bearings Loyalty & Dealer Incentive Programs | Unotag
 URL: https://unotags.com/industries/automotive/bearings.html
-Updated: 2026-11-10
+Updated: 2026-12-16
 Summary: Channel loyalty programs for bearings brands — QR code loyalty, dealer incentives and trade schemes engaging mechanics.
 
 Automotive Parts → Bearings 
 
 # OE and aftermarket bearings. 
 
-Industrial distributor + workshop programs with traceability and machine-application rewards. 
+Unotag helps bearing brands reward distributors, workshops and mechanics for genuine product. A unique code on each box lets the buyer verify the bearing and lets you trace it. You can run distributor slabs, per-box workshop rewards, project slabs and bonuses for bearings fitted in specific machines. 
 
 24K
 

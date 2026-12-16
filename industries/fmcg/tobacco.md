@@ -1,13 +1,13 @@
 Title: Tobacco Loyalty & Dealer Incentive Programs | Unotag
 URL: https://unotags.com/industries/fmcg/tobacco.html
-Updated: 2026-11-10
+Updated: 2026-12-16
 Summary: Channel loyalty programs for tobacco brands — QR code loyalty, dealer incentives and trade schemes engaging kirana stores.
 
 FMCG → Tobacco & Confectionary 
 
 # Confectionary, mints, regulated tobacco. 
 
-Compliance-aware reward distribution with strong audit trails and regulated category guards. 
+Unotag helps confectionery, mint and other regulated-category brands run trade-only schemes with clear guardrails and audit trails. Eligibility, reward types and communication stay within set compliance limits. For confectionery and mints, you can reward counter displays, a full range of flavours and distributor coverage. 
 
 1.8L
 

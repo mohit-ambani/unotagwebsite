@@ -1,6 +1,6 @@
 Title: Electrician Incentive Programs: 24 Ideas That Move Real Volume
 URL: https://unotags.com/blog/electrician-incentive-program-ideas.html
-Updated: 2026-08-01
+Updated: 2026-12-16
 Summary: Electrician incentive ideas for wire, cable, switch, MCB, fan and lighting brands in India — coil scan rates, panel-completion bonuses and more.
 
 Tax law update: since 1 April 2026, Section 194R is covered by Section 393(1), Table Sl. No. 8(iv) of the Income-tax Act, 2025. The 10% rate and ₹20,000 threshold are unchanged.
@@ -9,7 +9,7 @@ Influencer Loyalty
 
 # Electrician incentive programs: 24 ideas that move real volume 
 
-The electrician is the most contested influencer in Indian building materials. Wire, switch, MCB, fan and lighting brands all want the same man, he is offered a scheme by every one of them, and he is entirely comfortable running four programs at once. Which means the question is not whether to incentivise him — it is what you can offer that the other three cannot simply match with a rupee. 
+The electrician incentive that shifts brand share is a full-house wiring completion bonus of ₹500–2,000, on top of coil and carton scans worth ₹15–60. Add status rewards such as certification, ID, uniform and introductions to builders. Spend most on wire and switchgear, where the electrician decides, and least on fans and lighting. 
 
 By [Mohit Ambani](https://unotags.com/about.html), Director & Co-founder, Unotag · Updated 1 August 2026 
 

@@ -1,13 +1,13 @@
 Title: How to Onboard Contractors and Bar Benders to Your App
 URL: https://unotags.com/blog/how-to-onboard-contractors-and-bar-benders-to-your-app.html
-Updated: 2026-10-14
+Updated: 2026-12-16
 Summary: How TMT steel brands get contractors, fabricators and bar benders onto their app or WhatsApp program: where to find them and more.
 
 Operations 
 
 # How to onboard contractors and bar benders to your app 
 
-On a house under construction, the steel is bought by the contractor, cut and bent by a bar-bending crew, and checked by an engineer if there is one. All of them influence which brand comes next time. Getting them onto a brand's app is a site job: the crew works as a team, the phone is often the head bender's, and the program has to be clear about who earns on each bundle. 
+To onboard contractors and bar benders, reach them at sites, dealer counters and contractor meets, and register the contractor and the head of each crew on WhatsApp in their language. Agree who earns on each bundle, then make the first bundle-tag scan at site with an instant UPI reward. 
 
 By [Mehul Jain](https://unotags.com/about.html), Co-founder & COO, Unotag · Updated 14 October 2026 
 

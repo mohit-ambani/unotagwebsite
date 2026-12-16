@@ -1,6 +1,6 @@
 Title: Loyalty Programs for Sanitaryware & Bath-Fittings Brands
 URL: https://unotags.com/blog/loyalty-programs-sanitaryware-brands.html
-Updated: 2026-07-21
+Updated: 2026-12-16
 Summary: How sanitaryware and bath-fittings brands run loyalty programs in India — showroom vs plumbing-counter economics and more.
 
 Tax law update: since 1 April 2026, Section 194R is covered by Section 393(1), Table Sl. No. 8(iv) of the Income-tax Act, 2025. The 10% rate and ₹20,000 threshold are unchanged.
@@ -8,6 +8,8 @@ Tax law update: since 1 April 2026, Section 194R is covered by Section 393(1), T
 Industry Playbook 
 
 # Loyalty programs for sanitaryware & bath-fittings brands 
+
+A sanitaryware and bath-fittings loyalty program needs linked dealer and influencer programs, not one scheme. Pay the showroom for display, the counter for share, the plumber for installation and the architect for specification, because any of them can swap your brand out. Cover projects too, since they are about 30–45% of the category. 
 
 A bathroom is specified three times before it is bought once: the architect draws it, the plumber installs it, and the showroom sells it — and each of the three can quietly swap your brand out. Sanitaryware and bath-fittings loyalty is therefore never one program; it is a synchronised set of [dealer](https://unotags.com/solutions/retailer-loyalty-program.html) and [influencer programs](https://unotags.com/solutions/influencer-loyalty-program.html) that pay the showroom for display, the counter for share, the plumber for installation and the architect for specification. Here is the full playbook with Indian channel structure, margin math and the fraud controls that keep it honest. 
 

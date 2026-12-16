@@ -1,13 +1,13 @@
 Title: What Is a Warranty Scanner? QR Warranty Scanning
 URL: https://unotags.com/blog/warranty-scanner.html
-Updated: 2026-09-08
+Updated: 2026-12-16
 Summary: A warranty scanner reads the serialised code on a unit and registers, verifies or claims its warranty.
 
 Technology 
 
 # What is a warranty scanner? 
 
-The phrase means different things to a dealer, an installer and a customer, and a good system serves all three with the same code. This page explains what a warranty scanner is, what each scan captures, how it behaves when the network is poor, and why the most used warranty scanner in India is WhatsApp. 
+A warranty scanner is any phone camera, app or WhatsApp flow that reads the code on a product and opens its warranty record. Dealers use it to register a sale, installers to confirm installation, and customers to check status or raise a claim. Most people need only a phone camera and WhatsApp, not an app. 
 
 By [Mehul Jain](https://unotags.com/about.html), Co-founder & COO, Unotag · Updated 8 September 2026 
 

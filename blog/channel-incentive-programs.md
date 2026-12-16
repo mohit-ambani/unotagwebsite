@@ -1,6 +1,6 @@
 Title: Channel Incentive Programs: The Complete Guide for Indian Brands
 URL: https://unotags.com/blog/channel-incentive-programs.html
-Updated: 2026-08-01
+Updated: 2026-12-16
 Summary: What a channel incentive program is, how it differs from channel loyalty, the six structures that work in India, budget bands, measurement and more.
 
 Tax law update: since 1 April 2026, Section 194R is covered by Section 393(1), Table Sl. No. 8(iv) of the Income-tax Act, 2025. The 10% rate and ₹20,000 threshold are unchanged.
@@ -9,7 +9,7 @@ Fundamentals
 
 # Channel incentive programs: the complete guide 
 
-Almost every Indian manufacturer runs channel incentives, and a surprising number cannot say what behaviour they are buying. The scheme was set last year, the rate has crept upward twice, and it now functions as a permanent discount that everyone budgets for and nobody credits with changing anything. This guide is about the version that works. 
+A channel incentive program is a time-bound reward scheme that pays distributors, dealers, retailers or influencers for a specific, measurable change in behaviour, such as volume, range width or new-SKU adoption. It works when it has a target and an end date. Without them it becomes a permanent discount that changes nothing. 
 
 By [Mohit Ambani](https://unotags.com/about.html), Director & Co-founder, Unotag · Updated 1 August 2026 
 

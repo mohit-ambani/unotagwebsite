@@ -1,6 +1,6 @@
 Title: Contractor Loyalty Programs: Engaging the Projects Channel
 URL: https://unotags.com/blog/contractor-loyalty-programs.html
-Updated: 2026-07-21
+Updated: 2026-12-16
 Summary: How brands design contractor loyalty programs in India — project registration, slab rebates on verified offtake, site-visit verification and more.
 
 Tax law update: since 1 April 2026, Section 194R is covered by Section 393(1), Table Sl. No. 8(iv) of the Income-tax Act, 2025. The 10% rate and ₹20,000 threshold are unchanged.
@@ -8,6 +8,8 @@ Tax law update: since 1 April 2026, Section 194R is covered by Section 393(1), T
 Influencer Loyalty 
 
 # Contractor loyalty programs: engaging the projects channel 
+
+A contractor loyalty program should reward the project, not the scan. Register each project before buying starts, then pay slab rebates on verified offtake at actual invoiced values, with site checks and early-payment incentives. The brand decision is made once per project and is nearly irreversible after that. 
 
 An electrician influences a coil; a contractor moves a truckload. Between the individual influencer and the institutional key account sits India's projects channel — civil, electrical, plumbing, painting and interior contractors who buy in lakhs per project, expect credit and negotiated rates, and cannot be engaged with the ₹20-per-scan mechanics of an [influencer loyalty program](https://unotags.com/solutions/influencer-loyalty-program.html). This guide covers what changes at contractor scale: project registration, slab rebates on verified offtake, site verification, early-payment incentives, clubs — and the gaming risks that come with bigger money. 
 

@@ -1,13 +1,13 @@
 Title: Anti-Copy QR Codes: Can a QR Code Be Made Copy-Proof?
 URL: https://unotags.com/blog/anti-copy-qr-codes.html
-Updated: 2026-09-08
+Updated: 2026-12-16
 Summary: No printed QR code is copy-proof; any camera can reproduce it. What makes a QR anti-copy is the system behind it: one code per unit, scratch panels and more.
 
 Brand Protection 
 
 # Anti-copy QR codes: can a QR really be copy-proof? 
 
-Vendors sell 'uncopyable' QR codes. Buyers ask for them. The honest answer is that a QR is a pattern of black and white squares designed to survive photography, so it cannot be uncopyable. What can be made copy-resistant is the system the code belongs to, and, for brands that need it, the print itself. This page separates the two. 
+No printed QR code can be made copy-proof, because anything a camera can read it can reproduce. You can make copies easy to catch by giving each unit its own code, hiding it under a scratch panel, and flagging codes scanned twice or in different places. Copy-detection patterns help against organised copying, at higher cost. 
 
 By [Abhay Singh](https://unotags.com/about.html), CTO, Unotag · Updated 8 September 2026 
 

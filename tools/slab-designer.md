@@ -1,6 +1,6 @@
 Title: Scheme Slab Designer — Design Purchase Slabs That Move Behaviour
 URL: https://unotags.com/tools/slab-designer.html
-Updated: 2026-11-10
+Updated: 2026-12-16
 Summary: Free scheme slab designer for Indian trade marketing: enter purchase slabs and payout percentages to see payout at each slab.
 
 Tax law update: since 1 April 2026, Section 194R is covered by Section 393(1), Table Sl. No. 8(iv) of the Income-tax Act, 2025. The 10% rate and ₹20,000 threshold are unchanged.
@@ -9,7 +9,7 @@ Free tool
 
 # Scheme slab designer. 
 
-Most slab schemes fail at the edges: the jump to the next slab is either too weak to change ordering, or so rich it invites bill-pooling. Enter your slabs and payouts — this tool computes the marginal rate at every edge, flags the risky ones, and prices the scheme per 1,000 counters. 
+The scheme slab designer works out the marginal payout rate at every slab edge, flags the risky jumps and prices your scheme per 1,000 counters. Enter your slabs, payout percentages, and average and target purchase per counter. You can then fix jumps too weak to change ordering or rich enough to invite bill-pooling. 
 
 ### Your scheme 
 

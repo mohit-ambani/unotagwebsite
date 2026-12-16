@@ -1,13 +1,13 @@
 Title: Euro Pratik Case Study — Influencer + Dealer Program | Unotag
 URL: https://unotags.com/case-studies/euro-pratik-carpenter-dealer.html
-Updated: 2026-06-05
+Updated: 2026-12-16
 Summary: How Unotag designed and ran a influencer + dealer program for carpenters & dealers in decorative panels & laminates — the full program architecture and more.
 
 Decorative Panels & Laminates · Influencer + Dealer 
 
 # Euro Pratik: influencer + dealer for carpenters & dealers 
 
-Decorative panels are specified twice: the carpenter or interior contractor proposes, and the customer chooses from what the dealer showroom displays. Premium designer ranges live or die on this specification chain — and the brand typically sees none of it until the sale is already shaped. 
+Euro Pratik used Unotag to reward carpenters for installing its designer panels and dealers for displaying them. Carpenters scan a QR code on each sheet and register full projects for a bonus. The brand can now see which designs, sheets, dealer and site belong to each registered project. 
 
 ## The challenge 
 

@@ -1,13 +1,13 @@
 Title: Dealer Incentive Programs: Structures, Rates and Examples
 URL: https://unotags.com/blog/dealer-incentive-programs.html
-Updated: 2026-08-01
+Updated: 2026-12-16
 Summary: How to design dealer incentive programs in India — slab and growth structures, non-monetary levers dealers rank above cash, credit and service benefits.
 
 Program Design 
 
 # Dealer incentive programs 
 
-Ask a dealer what he wants and he will say a better rate. Ask him why he stopped buying from a brand that gave him one, and the answer is almost never price — it is a delivery that did not arrive, a return that was argued about, or a field executive who did not turn up. That gap is the whole design problem. 
+A dealer incentive program rewards dealers for volume, growth, range width, launch stocking and payment timing, typically worth 1.0 to 2.5% of purchase value. What keeps dealers is consistency more than a higher rate: schemes that settle on time, delivery as promised, steady credit and returns without arguments. 
 
 By [Mehul Jain](https://unotags.com/about.html), Co-founder & COO, Unotag · Updated 1 August 2026 
 

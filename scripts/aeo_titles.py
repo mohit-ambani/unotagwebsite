@@ -4,6 +4,9 @@ ROOT_REL = '..'
 LINE_STYLE = 'max-width:1200px;margin:0 auto;padding:18px 24px;font-size:13px;line-height:1.5;color:#475569'
 SUFFIXES = [' | Unotag']
 TITLES = {
+    'blog/unotag-vs-xoxoday-giift': 'Xoxoday (Giift) vs Unotag: Rewards Store or Loyalty Engine?',
+    'blog/unotag-vs-loyaltyxpert': 'LoyaltyXpert vs Unotag: Two B2B Loyalty Platforms Compared',
+    'blog/unotag-vs-genefied': 'Genefied vs Unotag: Anti-Counterfeit First or Loyalty First?',
     'tools/tds-calculator': 'TDS Calculator for Dealer Incentives: Section 393 (194R)',
     'blog/50-retailer-scheme-examples-india': '50 Retailer Scheme Examples in India, Across Every Industry',
     'blog/adhesives-dealer-strategy': 'Adhesives Dealer Strategy: Distributors and Range Schemes',
@@ -194,9 +197,9 @@ TITLES = {
     'blog/types-of-retailer-schemes-paints': 'Types of Retailer Schemes for Paint Brands',
     'blog/types-of-retailer-schemes-plumbing': 'Types of Retailer Schemes for Plumbing Brands',
     'blog/unique-qr-codes-serialisation-guide': 'Unique QR Codes and Serialisation: A Guide for Brands',
-    'blog/unotag-vs-almonds-ai': 'Unotag vs Almonds AI: Channel Loyalty Platforms Compared',
-    'blog/unotag-vs-capillary': 'Unotag vs Capillary: Channel or Consumer Loyalty?',
-    'blog/unotag-vs-novus-nextbee': 'Unotag vs Novus Loyalty and NextBee Compared',
+    'blog/unotag-vs-almonds-ai': 'Almonds AI vs Unotag: Channel Loyalty Platforms Compared',
+    'blog/unotag-vs-capillary': 'Capillary vs Unotag: Consumer or Channel Loyalty?',
+    'blog/unotag-vs-novus-nextbee': 'Novus Loyalty and NextBee vs Unotag Compared',
     'blog/warranty-claim-tracking-portal-automotive': 'Automotive Warranty Claim Tracking Portals: How They Help',
     'blog/warranty-management-system-india': 'Warranty Management System in India: Features and Cost',
     'blog/warranty-scanner': 'What Is a Warranty Scanner? QR Warranty Scanning',
@@ -211,13 +214,13 @@ TITLES = {
     'index': 'Channel Loyalty and Incentive Platform for Dealers and Retailers',
     'industries/building-materials': 'Channel Loyalty Programs for Building Materials Brands',
     'industries/furniture-hardware': 'Furniture Fittings and Hardware Channel Loyalty Programs',
-    'platform': 'Unotag Platform: Scheme and Incentive Engine for Dealers',
+    'platform': 'Dealer Scheme and Incentive Engine: The Unotag Platform',
     'products/channel-partner-incentive-program': 'Channel Partner Incentive Program Software',
     'products/channel-partner-loyalty': 'Channel Partner Loyalty Software for Indian Brands',
     'products/dealer-management-system': 'Dealer Management System: Onboarding to Settlement',
     'products/distributor-management-system': 'Distributor Management System with Schemes Built In',
     'products/gamified-sales-team': 'Gamified Sales Team App: Targets as Levels and Quests',
-    'products/index': 'Unotag Products: Loyalty, Schemes, Incentives and DMS',
+    'products/index': 'Channel Loyalty, Scheme, Incentive and DMS Products | Unotag',
     'products/influencer-loyalty-program': 'Influencer Loyalty Program App for Electricians and Masons',
     'products/orders-and-ledgers': 'Dealer Orders and Ledgers App with Incentives',
     'products/retailer-incentive-program': 'Retailer Incentive Program Software for Indian Brands',
@@ -245,7 +248,7 @@ TITLES = {
     'tools/loyalty-program-cost-calculator': 'Loyalty Program Cost Calculator for Channel Programs',
     'tools/rebate-calculator': 'Rebate Calculator for Distributors and Dealers (Tiered)',
     'tools/warranty-registration-calculator': 'Warranty Registration Calculator: Rate, Leakage and ROI',
-    'videos': 'Unotag Product Videos: Dealer Schemes and Incentive Calculation',
+    'videos': 'Dealer Scheme and Incentive Calculation Videos | Unotag',
 }
 
 # Short note added to every page that still cites the old section.

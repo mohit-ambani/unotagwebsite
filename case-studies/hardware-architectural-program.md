@@ -1,13 +1,13 @@
 Title: Architectural Hardware Loyalty Program: Case Study
 URL: https://unotags.com/case-studies/hardware-architectural-program.html
-Updated: 2026-06-05
+Updated: 2026-12-16
 Summary: How Unotag designed and ran a influencer + retailer program for carpenters, fabricators & retail counters in hardware & fittings.
 
 Hardware & Fittings · Influencer + Retailer 
 
 # An architectural hardware brand: influencer + retailer for carpenters, fabricators & retail counters 
 
-Architectural hardware — locks, handles, hinges, channels — is specified by carpenters and fabricators but bought ad-hoc at hardware counters, where unbranded alternatives sit at half the price. The branded player's war is not against a rival brand but against the unbranded default, fought one installer recommendation at a time. 
+An architectural hardware brand used Unotag to help its locks, handles and hinges compete with unbranded stock. Carpenters and fabricators are paid instantly for scanning a fitting set at installation, and earn more for a complete solution at one site. Hardware counters earn on those installer scans and on branded displays. 
 
 ## The challenge 
 

@@ -1,13 +1,13 @@
 Title: How to Create a QR Code Loyalty Program: A 9-Step Guide
 URL: https://unotags.com/blog/how-to-create-a-qr-code-loyalty-program.html
-Updated: 2026-08-01
+Updated: 2026-12-16
 Summary: Step-by-step: choosing SKUs, generating serialised codes, placement, printing at line speed, reward rates, enrolment, payouts and more.
 
 How-To Guide 
 
 # How to create a QR code loyalty program 
 
-The software is the easy part. What actually determines whether a QR loyalty program works is a sequence of decisions made in the right order, several of which belong to your production team rather than your marketing team. This is that sequence. 
+To create a QR code loyalty program, define one outcome, choose the SKUs, decide where the code goes, then generate non-sequential unique codes and solve printing at line speed. Next, set rewards from margin, build WhatsApp enrolment, UPI payouts and fraud controls, and pilot in two districts. Budget roughly 100 days to a validated pilot. 
 
 By [Mehul Jain](https://unotags.com/about.html), Co-founder & COO, Unotag · Updated 1 August 2026 
 

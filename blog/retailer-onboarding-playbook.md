@@ -1,6 +1,6 @@
 Title: Retailer Onboarding Playbook: From New Counter to Scanner
 URL: https://unotags.com/blog/retailer-onboarding-playbook.html
-Updated: 2026-07-21
+Updated: 2026-12-16
 Summary: The retailer enrolment funnel end to end — QR discovery of off-book counters, KYC that doesn't scare, first-scan-to-first-payout in minutes and more.
 
 Tax law update: since 1 April 2026, Section 194R is covered by Section 393(1), Table Sl. No. 8(iv) of the Income-tax Act, 2025. The 10% rate and ₹20,000 threshold are unchanged.
@@ -8,6 +8,8 @@ Tax law update: since 1 April 2026, Section 194R is covered by Section 393(1), T
 How-To Guide 
 
 # The retailer onboarding playbook: from unknown counter to active scanner 
+
+Retailer onboarding has five stages: discovery, enrolment, first scan, first payout and a 30-day habit. Put a QR that pays on scan on every pack so unknown counters identify themselves, then manage the drop-off at each stage. A 10,000-counter universe yields perhaps 1,500 active scanners when run casually, and 4,500–6,000 with discipline. 
 
 Most brands can name their distributors and dealers; almost none can name the thousands of retail counters that actually sell their product — the sub-dealers, kiranas and hardware shops that buy from wholesale markets and never appear in the ERP. A [retailer loyalty program](https://unotags.com/solutions/retailer-loyalty-program.html) lives or dies on onboarding: finding those counters, enrolling them without scaring them, and converting the enrolment into a scanning habit inside 30 days. Here is the funnel, stage by stage, with the numbers to manage at each gate. 
 

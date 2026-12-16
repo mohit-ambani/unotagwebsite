@@ -1,13 +1,13 @@
 Title: Beauty Advisor Loyalty Program: Cosmetics Brand Case Study
 URL: https://unotags.com/case-studies/cosmetics-beauty-advisor.html
-Updated: 2026-06-05
+Updated: 2026-12-16
 Summary: How Unotag designed and ran a influencer + retail program for beauty advisors & salons in cosmetics — the full program architecture and more.
 
 Cosmetics · Influencer + Retail 
 
 # A leading cosmetics & personal care brand: influencer + retail for beauty advisors & salons 
 
-Premium beauty sells through human recommendation — the beauty advisor at the counter, the salon professional mid-service — while counterfeits exploit exactly the trust those recommendations build. The category's loyalty challenge is triple: motivate the recommender, protect the authenticity premium, and keep shade-range depth at counters where conversion happens. 
+A leading cosmetics brand used Unotag to reward beauty advisors at the moment of sale, with higher rewards on premium lines. Salons earn on verified professional-range purchases. Buyers can scan premium products to check they are genuine, and counters earn more for stocking complete shade ranges. 
 
 ## The challenge 
 

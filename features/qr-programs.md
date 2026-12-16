@@ -1,13 +1,13 @@
 Title: QR Code Loyalty Programs & Anti-Counterfeit Solutions | Unotag
 URL: https://unotags.com/features/qr-programs.html
-Updated: 2026-11-10
+Updated: 2026-12-16
 Summary: Per-pack cryptographic QR code loyalty programs with anti-counterfeit traceability and supply chain visibility — turn every product into a loyalty touchpoint.
 
 Per-pack QR loyalty 
 
 # One scan, end-to-end loyalty. 
 
-Cryptographic per-pack QR codes that turn every product into a programmable loyalty surface. From print-vendor to mechanic's phone in under 8 seconds. 
+Unotag's QR code loyalty programs put a unique code on every pack, so dealers, mechanics and other partners can scan it and receive a UPI reward in 8 seconds. Each code locks after the first scan, and location and device checks help you catch counterfeits and repeat offenders. 
 
 QR Scan Programs
 

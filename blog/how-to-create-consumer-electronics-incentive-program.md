@@ -1,6 +1,6 @@
 Title: How to Create a Consumer Electronics Incentive Program
 URL: https://unotags.com/blog/how-to-create-consumer-electronics-incentive-program.html
-Updated: 2026-10-14
+Updated: 2026-12-16
 Summary: How appliance and consumer electronics brands in India can create an incentive program across multi-brand retailers, counter staff and more.
 
 Tax law update: since 1 April 2026, Section 194R is covered by Section 393(1), Table Sl. No. 8(iv) of the Income-tax Act, 2025. The 10% rate and ₹20,000 threshold are unchanged.
@@ -9,7 +9,7 @@ Program Design
 
 # How to create a consumer electronics incentive program 
 
-In consumer electronics and appliances the customer walks into a multi-brand store with two or three models in mind and often leaves with whatever the counter staff recommended. A week later an installer or technician fits it, and that is the last time the brand hears about the unit until a service complaint. An incentive program connects those moments. 
+To create a consumer electronics incentive program, choose which retailers, counter staff, promoters, installers and technicians to reward, and use the product's serial QR code as proof of sale and installation. Pay counter staff and installers instantly by UPI, and run retailer slabs on distributor invoices or sell-out scans. 
 
 By [Mehul Jain](https://unotags.com/about.html), Co-founder & COO, Unotag · Updated 14 October 2026 
 

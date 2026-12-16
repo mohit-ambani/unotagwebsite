@@ -1,13 +1,13 @@
 Title: Bajaj Finserv Case Study — Partner Incentives Program | Unotag
 URL: https://unotags.com/case-studies/bajaj-finserv-partner-incentives.html
-Updated: 2026-06-05
+Updated: 2026-12-16
 Summary: How Unotag designed and ran a partner incentives program for channel partners & dsas in financial services — the full program architecture and more.
 
 Financial Services · Partner Incentives 
 
 # Bajaj Finserv: partner incentives for channel partners & dsas 
 
-Financial-services distribution runs on partner networks — DSAs, agents, connectors — whose incentive programs traditionally optimise gross sourcing volume. The structural flaw: volume-paid partners source volume, including applications that fail approval or sour early, and month-end spreadsheet settlement keeps everyone blind until the dispute. 
+Bajaj Finserv's partner incentive program with Unotag pays channel partners and DSAs for the quality of the business they source, not just the volume. Partners see their quality scores, slab position and projected payout on a dashboard updated daily. Milestone payouts arrive by UPI within 24 hours. 
 
 ## The challenge 
 

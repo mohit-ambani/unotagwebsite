@@ -1,13 +1,13 @@
 Title: Tyres Loyalty & Dealer Incentive Programs | Unotag
 URL: https://unotags.com/industries/automotive/tyres.html
-Updated: 2026-11-10
+Updated: 2026-12-16
 Summary: Channel loyalty programs for tyres brands — QR code loyalty, dealer incentives and trade schemes engaging mechanics.
 
 Automotive Parts → Tyres 
 
 # Passenger, commercial, 2W tyres. 
 
-Fitter loyalty, dealer slabs, fleet manager programs with mileage tracking and warranty registration. 
+Unotag helps tyre brands register the warranty, reward the fitter and update the dealer's slab by recording one serial number at sale. Dealers see daily progress to their next slab. Fleet programs add volume terms, dashboards for fleet managers and mileage tracking. 
 
 62K
 

@@ -1,6 +1,6 @@
 Title: Sales Claim Programs: How Claim-Based Schemes Work
 URL: https://unotags.com/blog/sales-claim-program.html
-Updated: 2026-09-08
+Updated: 2026-12-16
 Summary: A sales claim program pays a channel partner a scheme benefit only after the partner claims it with proof.
 
 Tax law update: since 1 April 2026, Section 194R is covered by Section 393(1), Table Sl. No. 8(iv) of the Income-tax Act, 2025. The 10% rate and ₹20,000 threshold are unchanged.
@@ -9,7 +9,7 @@ Program Design
 
 # Sales claim programs: how they work and how to digitise them 
 
-In most Indian trade schemes the brand does not know what it owes until the partner tells it. The partner's claim, a spreadsheet of invoices and a covering note, is the scheme's only ledger. This post explains the claim model, where it leaks, and how to keep the model while removing the paper. 
+In a sales claim program, your distributor, dealer or retailer claims a scheme benefit after the period by submitting invoices, DMS extracts or scan records. You check the proof, then settle by credit note or payout. It suits secondary sales you cannot see, and automated validation removes most late, duplicate and inflated claims. 
 
 By [Mohit Ambani](https://unotags.com/about.html), Director & Co-founder, Unotag · Updated 8 September 2026 
 

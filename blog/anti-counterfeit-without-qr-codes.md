@@ -1,13 +1,13 @@
 Title: Anti-Counterfeit Without QR Codes, Labels or Printing Changes
 URL: https://unotags.com/blog/anti-counterfeit-without-qr-codes.html
-Updated: 2026-08-01
+Updated: 2026-12-16
 Summary: How to run brand protection when you cannot serialise — no codes, no labels, no packing-line downtime.
 
 Brand Protection 
 
 # Anti-counterfeit without QR codes or printing changes 
 
-Serialisation is the standard answer to counterfeiting, and it is a good one — but it requires a packing-line change, a printing budget, and product that has not shipped yet. None of that helps with the stock already sitting in your channel, and for many brands the line change is a nine-month conversation with manufacturing. There is a second route. 
+You can detect counterfeits without QR codes, labels or printing changes by comparing field photos of suspect packs with a model built from photos of genuine units. Nothing is added to the product, so it works on stock already in your channel. Use it when your packing line cannot take unique codes. 
 
 By [Mohit Ambani](https://unotags.com/about.html), Director & Co-founder, Unotag · Updated 1 August 2026 
 

@@ -1,6 +1,6 @@
 Title: Loyalty Programs for Agri-Input Brands: Dealers and Retailers
 URL: https://unotags.com/blog/loyalty-programs-agri-input-brands.html
-Updated: 2026-07-21
+Updated: 2026-12-16
 Summary: Agri-input loyalty program design for India — krishi kendra dealer schemes, kharif/rabi season windows, farmer meets, empty-bottle returns and more.
 
 Tax law update: since 1 April 2026, Section 194R is covered by Section 393(1), Table Sl. No. 8(iv) of the Income-tax Act, 2025. The 10% rate and ₹20,000 threshold are unchanged.
@@ -8,6 +8,8 @@ Tax law update: since 1 April 2026, Section 194R is covered by Section 393(1), T
 Industry Playbook 
 
 # Loyalty programs for agri-input brands: dealers, retailers and farmers 
+
+An agri-input loyalty program should reward the krishi kendra counter in kharif and rabi windows, because its recommendation is the largest share lever in crop protection and seeds. Set rewards by category, since margins vary sharply. Keep incentive mechanics away from subsidised fertiliser, and use only engagement, service and visibility rewards there. 
 
 In agri-inputs the calendar is the boss: demand arrives in kharif and rabi windows measured in weeks, the krishi kendra counter doubles as the farmer's agronomist and banker, and every scheme competes with the dealer's real problem — season-long credit. This playbook maps the seeds, crop-protection and fertiliser channel in India, season-locked scheme design, per-pack ₹ economics, farmer meets and demo plots, empty-bottle returns and the compliance lines a serious [retailer loyalty program](https://unotags.com/solutions/retailer-loyalty-program.html) must respect. 
 

@@ -1,13 +1,13 @@
 Title: What Is an Anti-Counterfeit Code? Types and Cost in India
 URL: https://unotags.com/blog/anti-counterfeit-code.html
-Updated: 2026-09-08
+Updated: 2026-12-16
 Summary: An anti-counterfeit code is a unique, serialised identifier printed on each unit that a consumer or dealer can check against the brand's database.
 
 Brand Protection 
 
 # What is an anti-counterfeit code? 
 
-The phrase covers everything from a scratch code on a pesticide bottle to an NFC chip in a luxury handbag. What they share is one idea: each unit carries something unique that only the brand can vouch for. This page explains the types, how a check actually runs, what it stops, and what it costs to put on a pack in India. 
+An anti-counterfeit code is a unique identifier on each unit of a product that a buyer can check by scanning it or sending it on WhatsApp or SMS. Types include serialised QR codes, scratch codes, DataMatrix, holograms with serials and NFC tags. In India a printed serialised code costs roughly ₹0.05 to ₹1.50 per unit. 
 
 By [Mohit Ambani](https://unotags.com/about.html), Director & Co-founder, Unotag · Updated 8 September 2026 
 

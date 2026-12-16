@@ -1,13 +1,13 @@
 Title: TMT Steel Dealer Strategy: Distributors, Dealers and Projects
 URL: https://unotags.com/blog/tmt-steel-dealer-strategy.html
-Updated: 2026-10-14
+Updated: 2026-12-16
 Summary: A TMT steel dealer strategy for sales heads: how the distributor, dealer and project channel fits together, how to segment dealers by tonnage.
 
 Industry Playbooks 
 
 # A TMT steel dealer strategy for a volatile market 
 
-A TMT brand's channel usually has two layers it can see and one it cannot. Distributors buy from the mill on primary invoices; large dealers may buy directly too. Below them, hundreds of dealers and retailers buy from distributors, and their sales to home builders and contractors are invisible to the brand. A dealer strategy for steel starts by making that middle layer visible and then treating its dealers differently. 
+A TMT steel dealer strategy makes sales from distributors to dealers visible through distributor invoices or bill photos. Then segment dealers by tonnage, retail versus project mix and payment record, and give each segment a suitable per-tonne scheme mix. Tie scheme payouts to collections to keep credit under control. 
 
 By [Mohit Ambani](https://unotags.com/about.html), Director & Co-founder, Unotag · Updated 14 October 2026 
 

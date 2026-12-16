@@ -1,6 +1,6 @@
 Title: WhatsApp Loyalty Programs for Retailers and Trade
 URL: https://unotags.com/blog/whatsapp-loyalty-programs.html
-Updated: 2026-07-21
+Updated: 2026-12-16
 Summary: WhatsApp as the zero-install loyalty channel — AI bot flows for registration, QR scans, balance and redemption, template message costs and more.
 
 Tax law update: since 1 April 2026, Section 194R is covered by Section 393(1), Table Sl. No. 8(iv) of the Income-tax Act, 2025. The 10% rate and ₹20,000 threshold are unchanged.
@@ -8,6 +8,8 @@ Tax law update: since 1 April 2026, Section 194R is covered by Section 393(1), T
 Technology 
 
 # WhatsApp loyalty programs: running trade rewards where users already are 
+
+A WhatsApp loyalty program lets retailers, electricians and other trade members join and take part by chat, with no app to install. Members start by scanning a QR or giving a missed call. WhatsApp-first onboarding activates 70–90% of enrolled members, against 30–50% for app-first onboarding. 
 
 Every failed trade loyalty program has the same post-mortem slide: thousands enrolled, a fraction ever opened the app. The electrician with a 32GB phone, the retailer who runs his shop on two SIMs and a calculator — they will not install, update and remember another app. They will, however, answer a WhatsApp message within minutes, because they already do it all day. That is the entire thesis of WhatsApp-first loyalty: put the [channel loyalty program](https://unotags.com/blog/what-is-a-channel-loyalty-program.html) inside the one app with near-universal reach in Indian trade. This guide covers the bot flows, the template-message rules and costs, the WhatsApp-vs-app decision, and the fraud controls that make it safe. 
 

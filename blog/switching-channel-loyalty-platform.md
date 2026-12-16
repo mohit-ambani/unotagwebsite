@@ -1,6 +1,6 @@
 Title: Switching Channel Loyalty Platforms Without Losing Your Members
 URL: https://unotags.com/blog/switching-channel-loyalty-platform.html
-Updated: 2026-08-01
+Updated: 2026-12-16
 Summary: A migration plan for moving a live channel loyalty programme to a new vendor — what to extract, how to handle unredeemed points and Section 194R history.
 
 Tax law update: since 1 April 2026, Section 194R is covered by Section 393(1), Table Sl. No. 8(iv) of the Income-tax Act, 2025. The 10% rate and ₹20,000 threshold are unchanged.
@@ -9,7 +9,7 @@ How-To Guide
 
 # Switching channel loyalty platforms without losing your members 
 
-Migrations fail in the field, not in the database. The technical work of moving members and balances is a few weeks; the risk is that thirty thousand tradesmen experience a week of confusion, conclude the programme has been cancelled, and stop scanning. Almost everything below is designed around that single failure mode. 
+To switch channel loyalty platforms without losing members, carry over every balance correctly and run both platforms in parallel for at least one full payout cycle. Extract the member master, ledger history, unredeemed liability, code databases and TDS totals per PAN. Never cut over on a scheme boundary or festive window, and keep members informed. 
 
 By [Abhay Singh](https://unotags.com/about.html), CTO, Unotag · Updated 1 August 2026 
 

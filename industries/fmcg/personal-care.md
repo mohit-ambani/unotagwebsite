@@ -1,13 +1,13 @@
 Title: Personal Care Loyalty & Dealer Incentive Programs | Unotag
 URL: https://unotags.com/industries/fmcg/personal-care.html
-Updated: 2026-11-10
+Updated: 2026-12-16
 Summary: Channel loyalty programs for personal care brands — QR code loyalty, dealer incentives and trade schemes engaging kirana stores.
 
 FMCG → Personal Care 
 
 # Soaps, shampoos, oral care — beauty-advisor enabled. 
 
-Combine retailer slabs with beauty advisor loyalty and influencer programs for premium personal care SKUs. 
+Unotag helps personal care brands sell more premium products by rewarding both the retailer and the beauty advisor. Retailer slabs are calculated from invoices with extra weight on premium lines. Advisors earn individually on verified sales and can take short product lessons on the phone. 
 
 2.8L
 

@@ -1,13 +1,13 @@
 Title: How to Start an Electrician Loyalty Program
 URL: https://unotags.com/blog/how-to-start-an-electrician-loyalty-program.html
-Updated: 2026-08-01
+Updated: 2026-12-16
 Summary: Step-by-step plan for wire, cable, switch and switchgear brands launching an electrician loyalty program in India — SKU choice, coil code placement and more.
 
 How-To Guide 
 
 # How to start an electrician loyalty program: the practical build order 
 
-Wire and switchgear brands rarely fail at launching an electrician program — they fail at launching one that is still working in year two. The difference is decided almost entirely in the first hundred days, by four decisions taken in the right order: what the program is for, where the code sits, what the counter gets, and whether the money actually arrives. 
+To start an electrician loyalty program, pick one outcome, choose SKUs such as house wire and MCBs, place the code where only the electrician can reach it, then set rates from margin. Brief dealers two weeks before members. Pilot first, and expand only when more than 97% of payouts succeed on the first attempt. 
 
 By [Mehul Jain](https://unotags.com/about.html), Co-founder & COO, Unotag · Updated 1 August 2026 
 

@@ -1,6 +1,6 @@
 Title: Rural Trade Loyalty: Running Programs in Tier-3 Towns
 URL: https://unotags.com/blog/rural-trade-loyalty-programs.html
-Updated: 2026-07-21
+Updated: 2026-12-16
 Summary: How to run trade loyalty programs in rural India — haats, sub-wholesalers, offline-tolerant scanning, vernacular and voice UX, cash-out preferences and more.
 
 Tax law update: since 1 April 2026, Section 194R is covered by Section 393(1), Table Sl. No. 8(iv) of the Income-tax Act, 2025. The 10% rate and ₹20,000 threshold are unchanged.
@@ -8,6 +8,8 @@ Tax law update: since 1 April 2026, Section 194R is covered by Section 393(1), T
 Strategy 
 
 # Rural trade loyalty: running programs in tier-3 towns and villages 
+
+To run trade loyalty in tier-3 towns and villages, enrol the mandi-town sub-wholesalers first, since each one feeds 40–150 village counters and largely decides what they stock. Then design for offline scanning, local-language voice, easy cash-out and harvest timing. A QR on the pack also reaches weekly haat sellers that beat plans miss. 
 
 Most trade loyalty playbooks are written for the city counter — good connectivity, a smartphone-native owner, a distributor van outside twice a week. Drive three hours past the district headquarters and every one of those assumptions breaks. Yet rural and semi-urban India is where the growth is, and where competitor loyalty is thinnest. This is the field guide to making a [retailer loyalty program](https://unotags.com/solutions/retailer-loyalty-program.html) actually work in haats, mandi towns and village counters — channel structure, offline scanning, vernacular and voice UX, cash-out behaviour, harvest timing and honest cost-to-serve maths. 
 

@@ -1,13 +1,13 @@
 Title: Automotive Warranty Claim Tracking Portals: How They Help
 URL: https://unotags.com/blog/warranty-claim-tracking-portal-automotive.html
-Updated: 2026-09-08
+Updated: 2026-12-16
 Summary: How digital warranty portals streamline complex warranty claim tracking for automotive consumers of batteries, tyres and more.
 
 Industry Playbook 
 
 # How digital portals streamline warranty claim tracking for automotive consumers 
 
-An automotive warranty claim in India often means a customer carrying a battery back to the shop, the dealer calling the distributor, a paper form, and weeks of silence. Digital portals change the claim from a negotiation into a tracked process. This page covers how, for batteries, tyres, lubricants and spare parts, and what the customer actually gains. 
+An automotive warranty claim tracking portal lets you raise a claim by scanning the code on a battery, tyre, lubricant pack or spare part, then follow every status change on WhatsApp. The purchase date, dealer and terms are already on record, and any pro-rata amount is calculated automatically. Brands get fewer disputed claims. 
 
 By [Abhay Singh](https://unotags.com/about.html), CTO, Unotag · Updated 8 September 2026 
 

@@ -1,13 +1,13 @@
 Title: Akzo Nobel (Dulux) Case Study — Influencer + Dealer Program
 URL: https://unotags.com/case-studies/akzo-dulux-painter-dealer.html
-Updated: 2026-06-05
+Updated: 2026-12-16
 Summary: How Unotag designed and ran a influencer + dealer program for painters & dealers in paints — the full program architecture, rollout and value delivered.
 
 Paints · Influencer + Dealer 
 
 # Akzo Nobel (Dulux): influencer + dealer for painters & dealers 
 
-A premium paint brand faces a loyalty paradox: pay-per-can programs commoditise exactly the positioning the brand spends to build. Dulux's equity lives in finish quality and designer aspiration — its program needed to reinforce craft and premium specification, not discount them. 
+Akzo Nobel (Dulux) built a painter and dealer program with Unotag that rewards skill and premium sales, not just volume. Painters earn certification that brings them premium customer referrals. Dealers earn on verified painter activations and designer-range sales instead of billing volume alone. 
 
 ## The challenge 
 

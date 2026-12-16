@@ -1,6 +1,6 @@
 Title: Dealer Rewards Programs — Slabs, Gold, Travel & Instant Payouts
 URL: https://unotags.com/solutions/dealer-rewards.html
-Updated: 2026-11-10
+Updated: 2026-12-16
 Summary: Dealer rewards that build loyalty — quarterly slabs, growth bonuses, gold and travel tiers, platinum clubs and instant settlement with TDS automated.
 
 Tax law update: since 1 April 2026, Section 194R is covered by Section 393(1), Table Sl. No. 8(iv) of the Income-tax Act, 2025. The 10% rate and ₹20,000 threshold are unchanged.
@@ -9,7 +9,7 @@ Dealer Rewards
 
 # Dealer rewards beyond the credit note. 
 
-Margin keeps a dealer; rewards make a partisan. Unotag layers commercial slabs with the rewards dealers remember — gold, travel, platinum clubs and family gifting — settled instantly and TDS-clean. 
+Unotag's dealer rewards programs combine volume and growth slabs with gold, travel, club tiers and family gifts. Dealers see their progress daily on WhatsApp. Rewards settle within 7 days of the period closing through credit notes, UPI or gifts, with TDS calculations and certificates handled for your finance team. 
 
 -58%
 

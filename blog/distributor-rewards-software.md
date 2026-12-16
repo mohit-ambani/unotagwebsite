@@ -1,6 +1,6 @@
 Title: Distributor Rewards Software: What to Look For in India
 URL: https://unotags.com/blog/distributor-rewards-software.html
-Updated: 2026-09-08
+Updated: 2026-12-16
 Summary: A buyer's guide to distributor rewards software: the feature checklist from target setting and DMS integration to slab engine, ledger and more.
 
 Tax law update: since 1 April 2026, Section 194R is covered by Section 393(1), Table Sl. No. 8(iv) of the Income-tax Act, 2025. The 10% rate and ₹20,000 threshold are unchanged.
@@ -9,7 +9,7 @@ Buyer's Guide
 
 # Distributor rewards software: what to look for 
 
-The spreadsheet worked for forty distributors. At a hundred and forty, with three schemes running, secondary data arriving in four formats and the auditor asking about 194R, it does not. This is the checklist for choosing a distributor rewards platform, written from the operations side. 
+Look for distributor rewards software that handles a base per distributor, invoice and DMS integration, secondary-sales proof, slab rules, settlement reporting, TDS aggregation and multilingual statements. Pricing in India is typically a monthly subscription by active members, from ₹30,000 to ₹3 lakh a month. 
 
 By [Mehul Jain](https://unotags.com/about.html), Co-founder & COO, Unotag · Updated 8 September 2026 
 

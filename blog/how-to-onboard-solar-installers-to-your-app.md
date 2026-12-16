@@ -1,13 +1,13 @@
 Title: How to Onboard Solar Installers to Your App
 URL: https://unotags.com/blog/how-to-onboard-solar-installers-to-your-app.html
-Updated: 2026-10-14
+Updated: 2026-12-16
 Summary: How solar, inverter and battery brands can bring installers, electricians and EPC partners onto a loyalty app or WhatsApp program.
 
 Operations 
 
 # How to onboard solar installers and keep them through the off-season 
 
-Solar and backup installers range from a single electrician who fits inverters in his neighbourhood to EPC firms with several crews. Most already have the brands they trust. Getting them onto your program means making the first installation worth their while and giving them a reason to stay when the season turns. 
+To onboard solar installers, reach them through the dealers, distributors and EPC partners they buy from, and make the first serial scan at installation or commissioning the sign-up. Pay that reward by UPI immediately and register the warranty in the same step. Use product training to draw them in and keep them. 
 
 By [Mehul Jain](https://unotags.com/about.html), Co-founder & COO, Unotag · Updated 14 October 2026 
 

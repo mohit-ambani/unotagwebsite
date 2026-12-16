@@ -1,6 +1,6 @@
 Title: Warranty Management System in India: Features and Cost
 URL: https://unotags.com/blog/warranty-management-system-india.html
-Updated: 2026-09-08
+Updated: 2026-12-16
 Summary: A buyer's guide to warranty management systems in India: the feature checklist from registration to claims, service network, spare parts and more.
 
 Tax law update: since 1 April 2026, Section 194R is covered by Section 393(1), Table Sl. No. 8(iv) of the Income-tax Act, 2025. The 10% rate and ₹20,000 threshold are unchanged.
@@ -9,7 +9,7 @@ Buyer's Guide
 
 # Warranty management system in India: a buyer's guide 
 
-Warranty software built for global OEMs assumes an authorised service network, a CRM and customers who fill in forms. Indian brands selling through dealers to customers who register on WhatsApp, if at all, need a different checklist. This guide sets it out, with prices and the questions that separate vendors. 
+A warranty management system in India should register units by WhatsApp scan, take claims on the same code, route service by PIN code and check for fraud. Across programs Unotag runs, it costs ₹30,000 to ₹3 lakh a month, plus ₹0.05 to ₹0.80 per code. A pilot goes live in six to eight weeks. 
 
 By [Mohit Ambani](https://unotags.com/about.html), Director & Co-founder, Unotag · Updated 8 September 2026 
 

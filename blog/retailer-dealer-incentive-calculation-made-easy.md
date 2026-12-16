@@ -1,13 +1,13 @@
 Title: Retailer and Dealer Incentive Calculation Made Easy
 URL: https://unotags.com/blog/retailer-dealer-incentive-calculation-made-easy.html
-Updated: 2026-10-14
+Updated: 2026-12-16
 Summary: Why retailer and dealer incentive calculation takes days every month, and the seven changes that make it routine: schemes as configuration and more.
 
 Operations 
 
 # Retailer and dealer incentive calculation, made easy 
 
-In most brands the incentive calculation starts after the month closes. Someone exports invoices from the ERP, matches them to thirty or forty live circulars in separate spreadsheets, argues with sales about which dealer was eligible, and sends finance a number two to three weeks later. None of that work is hard arithmetic. It is hard because the rules, the data and the approvals all live in different places. 
+Retailer and dealer incentive calculation becomes easy when every scheme is stored as configuration, reads one ERP invoice feed, runs daily and shows the invoices behind each number. A new circular then becomes a configuration task, and month-end close becomes an approval task instead of a calculation project. 
 
 By [Abhay Singh](https://unotags.com/about.html), CTO, Unotag · Updated 14 October 2026 
 

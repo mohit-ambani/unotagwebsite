@@ -1,13 +1,13 @@
 Title: Beverages Cold Loyalty & Dealer Incentive Programs | Unotag
 URL: https://unotags.com/industries/fmcg/beverages-cold.html
-Updated: 2026-11-10
+Updated: 2026-12-16
 Summary: Channel loyalty programs for beverages cold brands — QR code loyalty, dealer incentives and trade schemes engaging kirana stores.
 
 FMCG → Carbonated & Juices 
 
 # Soft drinks, juices, energy drinks — visibility-led. 
 
-Cooler placement audits with photo-based verification and chilled-shelf compliance. 
+Unotag helps soft drink, juice and energy drink brands pay for cooler placement on evidence. The retailer or salesperson photographs the cooler, and the image is scored for compliance. Volume slabs are calculated from distributor invoices, and retailers can see their progress. 
 
 4L
 

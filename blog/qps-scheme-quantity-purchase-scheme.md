@@ -1,6 +1,6 @@
 Title: QPS Scheme: Full Form, Meaning and How It Works
 URL: https://unotags.com/blog/qps-scheme-quantity-purchase-scheme.html
-Updated: 2026-09-08
+Updated: 2026-12-16
 Summary: QPS stands for Quantity Purchase Scheme: a slab-based trade scheme that pays a dealer or retailer more per unit as the quantity bought in a period rises.
 
 Tax law update: since 1 April 2026, Section 194R is covered by Section 393(1), Table Sl. No. 8(iv) of the Income-tax Act, 2025. The 10% rate and ₹20,000 threshold are unchanged.
@@ -9,7 +9,7 @@ Fundamentals
 
 # QPS scheme: full form, meaning and how it works 
 
-Ask a paints or FMCG salesperson what QPS means and you get a shrug and a slab sheet. This page gives the full form, the mechanics, the maths on both sides of the counter and the ways a QPS goes wrong, so a brand manager or a retailer can read a slab sheet and know what it is really worth. 
+QPS full form is Quantity Purchase Scheme. It is a trade scheme in which a manufacturer pays a dealer or retailer a higher benefit, as cash, credit note or free goods, as the quantity bought in a set period crosses fixed slabs. The benefit is settled after the period, once purchases are verified. 
 
 By [Mohit Ambani](https://unotags.com/about.html), Director & Co-founder, Unotag · Updated 8 September 2026 
 

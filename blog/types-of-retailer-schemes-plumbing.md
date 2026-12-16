@@ -1,6 +1,6 @@
 Title: Types of Retailer Schemes for Plumbing Brands
 URL: https://unotags.com/blog/types-of-retailer-schemes-plumbing.html
-Updated: 2026-07-10
+Updated: 2026-12-16
 Summary: 11 retailer / sub-dealer scheme types for pipes, fittings and sanitaryware brands in India — slab schemes, QR secondary schemes and more.
 
 Tax law update: since 1 April 2026, Section 194R is covered by Section 393(1), Table Sl. No. 8(iv) of the Income-tax Act, 2025. The 10% rate and ₹20,000 threshold are unchanged.
@@ -8,6 +8,8 @@ Tax law update: since 1 April 2026, Section 194R is covered by Section 393(1), T
 Retailer Schemes · Plumbing 
 
 # Types of retailer schemes for plumbing brands 
+
+Retailer schemes for plumbing brands work best when they reward fittings and faucets as well as pipe, because that is where the counter makes its money. Retailer margins are 8% to 12% on commodity pipe but 18% to 30% on fittings. Reward steady monthly buying, and run the scheme alongside a plumber loyalty program. 
 
 In pipes, fittings and sanitaryware, the counter that wins is the counter the plumber trusts — and the counter that stocks your full fittings range when a site order lands at 8 a.m. This guide maps every major [retailer scheme](https://unotags.com/solutions/retailer-schemes.html) type used by Indian plumbing brands, with real ₹ economics, when to deploy each, and the gaming risks that quietly eat scheme budgets. 
 

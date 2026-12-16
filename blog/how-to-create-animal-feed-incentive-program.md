@@ -1,6 +1,6 @@
 Title: How to Create an Animal Feed Incentive Program for Dealers
 URL: https://unotags.com/blog/how-to-create-animal-feed-incentive-program.html
-Updated: 2026-10-14
+Updated: 2026-12-16
 Summary: A step-by-step guide for cattle feed, mineral mixture, poultry feed and veterinary supply brands to set up an incentive program.
 
 Tax law update: since 1 April 2026, Section 194R is covered by Section 393(1), Table Sl. No. 8(iv) of the Income-tax Act, 2025. The 10% rate and ₹20,000 threshold are unchanged.
@@ -9,7 +9,7 @@ Program Design
 
 # How to create an animal feed incentive program 
 
-Cattle feed and mineral mixture are bought every week or two, by farmers who compare prices at each purchase and listen to their dealer. That makes animal feed different from most trade categories: the program has to reward repeat buying at the farmer level as much as volume at the dealer level, and it has to work in the local language on a basic phone. 
+To create an animal feed incentive program, reward distributors and dealers on volume and timely payment, and reward dairy and poultry farmers for repeat purchase through a QR code on each bag or pack. Set dealer slabs on past purchases, and keep farmer rewards small, frequent and paid instantly. 
 
 By [Abhay Singh](https://unotags.com/about.html), CTO, Unotag · Updated 14 October 2026 
 

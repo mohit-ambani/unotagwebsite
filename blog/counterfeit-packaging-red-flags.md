@@ -1,13 +1,13 @@
 Title: Counterfeit Packaging: 15 Visual Red Flags to Check by Eye
 URL: https://unotags.com/blog/counterfeit-packaging-red-flags.html
-Updated: 2026-08-01
+Updated: 2026-12-16
 Summary: What actually differs between genuine and counterfeit packaging — typography, colour, registration, ornament, substrate and more.
 
 Brand Protection 
 
 # 15 visual red flags on counterfeit packaging 
 
-Before any software is involved, a trained eye with a genuine sample in the other hand catches a large share of counterfeit packaging. These are the fifteen things worth checking, roughly in the order that they betray a fake — and a note on the one comparison that matters more than all of them. 
+The clearest red flags on counterfeit packaging are a substituted font, shifted spot or metallic colours, poor colour registration, degraded fine detail, different paper weight or texture, and sloppy varnish, foil, gluing or die-cutting. Always hold the suspect pack next to a known-genuine sample, because almost nobody can spot a good fake from memory. 
 
 By [Mehul Jain](https://unotags.com/about.html), Co-founder & COO, Unotag · Updated 1 August 2026 
 

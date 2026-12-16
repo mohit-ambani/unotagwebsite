@@ -1,13 +1,13 @@
 Title: What Is a Dealer Scheme Engine? Parts and How It Works
 URL: https://unotags.com/blog/dealer-scheme-engine.html
-Updated: 2026-10-04
+Updated: 2026-12-16
 Summary: A dealer scheme engine holds trade schemes as configuration, reads invoices from the ERP, calculates each dealer's earning and passes it to finance.
 
 Fundamentals 
 
 # Dealer scheme engine: what it is and what it is not 
 
-Most manufacturers already own three systems that touch schemes: an ERP that bills, a DMS that tracks distributor stock and a loyalty platform that pays points. None of them can take this month's scheme circular and tell a dealer, today, what he has earned and what he needs to lift to reach the next slab. That gap is what a scheme engine fills. 
+A dealer scheme engine is software that stores your trade schemes as configuration, reads dealer invoices from the ERP and calculates what each dealer has earned. It shows the working to dealers and sales teams, then sends approved amounts to finance. A new circular should go live without a developer writing code. 
 
 By [Abhay Singh](https://unotags.com/about.html), CTO, Unotag · Updated 4 October 2026 
 

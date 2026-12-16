@@ -1,6 +1,6 @@
 Title: B2B Loyalty Programs in India: How They Differ
 URL: https://unotags.com/blog/b2b-loyalty-programs-india.html
-Updated: 2026-08-01
+Updated: 2026-12-16
 Summary: What makes B2B loyalty different — the buyer is a business, rewards are taxable benefits, decisions are economic not emotional.
 
 Tax law update: since 1 April 2026, Section 194R is covered by Section 393(1), Table Sl. No. 8(iv) of the Income-tax Act, 2025. The 10% rate and ₹20,000 threshold are unchanged.
@@ -9,7 +9,7 @@ Fundamentals
 
 # B2B loyalty programs in India 
 
-Consumer loyalty theory transfers to B2B badly. The member is a business rather than a person, the reward is a taxable benefit rather than a perk, the decision is economic rather than emotional, and — uniquely in India — a large share of the people you most want to influence do not appear anywhere in your records. 
+A B2B loyalty program in India rewards distributors, dealers, retailers, contractors and tradesmen for what they buy or specify. It differs from consumer loyalty because members judge it on economics, rewards are taxable benefits under Section 393 (formerly 194R), the person who decides may not hold the account, and many members never appear in your ERP. 
 
 By [Mohit Ambani](https://unotags.com/about.html), Director & Co-founder, Unotag · Updated 1 August 2026 
 

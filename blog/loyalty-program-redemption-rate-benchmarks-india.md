@@ -1,13 +1,13 @@
 Title: Loyalty Program Redemption Rate Benchmarks in India
 URL: https://unotags.com/blog/loyalty-program-redemption-rate-benchmarks-india.html
-Updated: 2026-09-05
+Updated: 2026-12-16
 Summary: What a healthy channel loyalty program looks like in numbers — enrolment-to-activation, monthly active share, scan frequency and more.
 
 Fundamentals 
 
 # Channel loyalty benchmarks in India 
 
-The question every program owner asks in month three is whether the numbers are normal. There is no published industry dataset for Indian channel programs, so this page gives the ranges we observe across the programs we run, with the caveat that your product, tier and reward mix move every one of them. 
+A healthy channel loyalty program in India typically sees 60 to 85 percent of reward value redeemed within 12 months when paid by UPI, and 40 to 65 percent for catalogue-only programs. These are ranges observed across programs Unotag runs, not an industry dataset, and your product, tier and reward mix will move them. 
 
 By [Mehul Jain](https://unotags.com/about.html), Co-founder & COO, Unotag · Updated 5 September 2026 
 

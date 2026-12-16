@@ -1,13 +1,13 @@
 Title: How to Onboard Beauty Advisors and Salons to Your App
 URL: https://unotags.com/blog/how-to-onboard-beauty-advisors-and-salons-to-your-app.html
-Updated: 2026-10-14
+Updated: 2026-12-16
 Summary: How beauty brands can bring beauty advisors and salon professionals onto an incentive app: enrolment at joining and through distributors.
 
 Operations 
 
 # How to onboard beauty advisors and salons to your app 
 
-Beauty advisors and salon professionals are on their feet with customers all day. An advisor joins a counter, is trained on the range and is expected to start selling within days; a stylist uses a product on a client between appointments. Neither will spend time on an app that does not show them something immediate. Onboarding has to fit into their first day at the counter or the first visit to the salon. 
+Onboard beauty advisors on their first day at the counter, with a WhatsApp sign-up, a first scanned sale and a visible earning before the shift ends. Onboard salons through the professional distributor and brand meets, with a first pack scan, a welcome reward and a clear tier path. 
 
 By [Abhay Singh](https://unotags.com/about.html), CTO, Unotag · Updated 14 October 2026 
 

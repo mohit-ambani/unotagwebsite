@@ -1,13 +1,13 @@
 Title: Pharma Stockist Strategy: Segmentation and Trade Schemes
 URL: https://unotags.com/blog/pharma-stockist-strategy.html
-Updated: 2026-10-14
+Updated: 2026-12-16
 Summary: How pharma companies can manage their stockist network: the C&F to stockist to chemist structure, segmenting stockists by coverage and more.
 
 Industry Playbooks 
 
 # A pharma stockist strategy for the trade channel 
 
-For most pharma companies the stockist is the business that actually reaches chemists, and it handles dozens of other companies' products on the same shelves and the same credit lines. Managing stockists well means knowing which ones reach which chemists, what they stock of your range, how clean their claims are and how they pay. This post sets out a structure for that. 
+A pharma stockist strategy segments stockists by chemist coverage, range carried, claim behaviour and payment, then gives each segment a small trade scheme mix agreed with compliance. Map the channel from C&F to chemist, work from a focus list, and manage collections through credit days, cash discounts and a visible ledger. 
 
 By [Mohit Ambani](https://unotags.com/about.html), Director & Co-founder, Unotag · Updated 14 October 2026 
 

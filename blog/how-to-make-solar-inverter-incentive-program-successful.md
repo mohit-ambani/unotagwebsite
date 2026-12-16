@@ -1,13 +1,13 @@
 Title: How to Make a Solar and Inverter Incentive Program Successful
 URL: https://unotags.com/blog/how-to-make-solar-inverter-incentive-program-successful.html
-Updated: 2026-10-14
+Updated: 2026-12-16
 Summary: What makes inverter, battery and solar incentive programs work after launch: instant installer payouts, installation scan rates and more.
 
 Growth 
 
 # How to make a solar and inverter program last beyond one summer 
 
-Power backup programs face a particular challenge: demand is seasonal and lumpy. Installers are flooded with work in a hot summer and quiet in the cool months. A program that only works in the peak loses its installers in the off-season, and has to win them back every year. 
+To make a solar and inverter incentive program successful, pay installers instantly on every verified installation and give bonuses for complete systems. Show dealers their slab and exchange progress daily in summer, and use the off-season for training, tier reviews and installer meets so you do not lose installers between peaks. 
 
 By [Mehul Jain](https://unotags.com/about.html), Co-founder & COO, Unotag · Updated 14 October 2026 
 

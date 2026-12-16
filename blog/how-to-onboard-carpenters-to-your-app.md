@@ -1,13 +1,13 @@
 Title: How to Onboard Carpenters to Your Loyalty App
 URL: https://unotags.com/blog/how-to-onboard-carpenters-to-your-app.html
-Updated: 2026-10-14
+Updated: 2026-12-16
 Summary: Practical tactics to get carpenters to join a plywood or laminate loyalty app and make their first scans: where to find them.
 
 Operations 
 
 # How to onboard carpenters to your app 
 
-Carpenters do not go looking for a loyalty app. They hear about it from the dealer, from another carpenter, or at a meet, and they decide in the first few days whether it is worth the trouble. Getting carpenters onboard is less about the app and more about where you meet them, how few steps it takes, and how quickly the first rupee arrives. 
+To onboard carpenters, sign them up where they already go: the dealer's counter, carpenter meets and sites. Keep the sign-up to one WhatsApp message, with no download and no form, and pay the first scan by UPI within minutes. Track how many are active in the first week, not total registrations. 
 
 By [Mohit Ambani](https://unotags.com/about.html), Director & Co-founder, Unotag · Updated 14 October 2026 
 

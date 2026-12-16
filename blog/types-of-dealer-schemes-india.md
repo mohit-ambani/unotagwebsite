@@ -1,6 +1,6 @@
 Title: 16 Types of Dealer Schemes in India and When to Use Them
 URL: https://unotags.com/blog/types-of-dealer-schemes-india.html
-Updated: 2026-10-04
+Updated: 2026-12-16
 Summary: A catalogue of 16 dealer scheme types used by Indian manufacturers: quantity discount slabs, growth over last year, milestone blocks and more.
 
 Tax law update: since 1 April 2026, Section 194R is covered by Section 393(1), Table Sl. No. 8(iv) of the Income-tax Act, 2025. The 10% rate and ₹20,000 threshold are unchanged.
@@ -9,7 +9,7 @@ Program Design
 
 # 16 types of dealer schemes used in Indian trade 
 
-Scheme circulars look different in every company, but underneath they are built from a small set of mechanics. Knowing the set helps in two ways: you pick the mechanic that matches the problem instead of repeating last year's slab sheet, and you can tell whether your systems can actually calculate what the sales team wants to announce. 
+The 16 types of dealer schemes in India cover volume, growth, timing, payment, range and loyalty. Use quantity slabs for steady volume, growth schemes when large dealers are coasting, milestone blocks for repeat orders, and cash discounts for early payment. Most brands run four to six types at once. 
 
 By [Mehul Jain](https://unotags.com/about.html), Co-founder & COO, Unotag · Updated 4 October 2026 
 

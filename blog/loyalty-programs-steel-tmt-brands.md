@@ -1,6 +1,6 @@
 Title: Loyalty Programs for Steel & TMT Brands: Dealers and Masons
 URL: https://unotags.com/blog/loyalty-programs-steel-tmt-brands.html
-Updated: 2026-07-21
+Updated: 2026-12-16
 Summary: Loyalty program design for steel and TMT bar brands in India — dealer channel, IHB buying patterns and more.
 
 Tax law update: since 1 April 2026, Section 194R is covered by Section 393(1), Table Sl. No. 8(iv) of the Income-tax Act, 2025. The 10% rate and ₹20,000 threshold are unchanged.
@@ -8,6 +8,8 @@ Tax law update: since 1 April 2026, Section 194R is covered by Section 393(1), T
 Industry Playbook 
 
 # Loyalty programs for steel & TMT brands: dealers, masons and IHB buyers 
+
+A steel and TMT loyalty program works when every reward is small, per tonne and verified, using bundle-tag QR and weighbridge records across linked dealer and mason tracks. Dealers earn only ₹500–1,500 a tonne, so there is no room for waste. Qualify partners on rolling averages and share-of-wallet, because monthly tonnage follows steel prices. 
 
 TMT is the hardest loyalty category in building materials: margins of ₹500–1,500 a tonne leave no room for waste, prices swing with scrap and ore the way wires swing with copper, and the buyer — the individual house builder — purchases over two years in 1–3 tonne lots on a mason's advice. The brands winning this category run tight, verified programs: bundle-tag QR, per-tonne slab math anchored to the weighbridge, and synchronised [dealer](https://unotags.com/solutions/retailer-loyalty-program.html) and [mason](https://unotags.com/blog/mason-loyalty-programs.html) tracks. Here is the full playbook. 
 

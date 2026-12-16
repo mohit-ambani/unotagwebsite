@@ -1,6 +1,6 @@
 Title: Influencer Loyalty Program App for Electricians and Masons
 URL: https://unotags.com/products/influencer-loyalty-program.html
-Updated: 2026-11-10
+Updated: 2026-12-16
 Summary: A loyalty program for the trade influencers who decide which brand goes into the wall, the pipe or the vehicle.
 
 Tax law update: since 1 April 2026, Section 194R is covered by Section 393(1), Table Sl. No. 8(iv) of the Income-tax Act, 2025. The 10% rate and ₹20,000 threshold are unchanged.
@@ -9,7 +9,7 @@ Tax law update: since 1 April 2026, Section 194R is covered by Section 393(1), T
 
 # Influencer Loyalty Program 
 
-Every scan pays the tradesman who chose your product, in seconds. 
+Unotag's influencer loyalty program pays electricians, plumbers, painters, masons, carpenters and mechanics for choosing your product. They scan a unique QR code on each pack, on WhatsApp or the app, and a valid scan pays by UPI within seconds or adds points. Duplicate and out-of-area scans are flagged before any payout. 
 
 A loyalty program for the trade influencers who decide which brand goes into the wall, the pipe or the vehicle. They scan a unique code on each pack and are paid instantly by UPI or in points, in their own language, on WhatsApp or the app. 
 

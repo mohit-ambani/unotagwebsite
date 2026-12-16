@@ -1,6 +1,6 @@
 Title: How to Create a Hardware Fittings Incentive Program
 URL: https://unotags.com/blog/how-to-create-hardware-fittings-incentive-program.html
-Updated: 2026-10-14
+Updated: 2026-12-16
 Summary: How door, window and architectural hardware brands in India can set up an incentive program: separating carpenters and more.
 
 Tax law update: since 1 April 2026, Section 194R is covered by Section 393(1), Table Sl. No. 8(iv) of the Income-tax Act, 2025. The 10% rate and ₹20,000 threshold are unchanged.
@@ -9,7 +9,7 @@ Program Design
 
 # How to create a hardware fittings incentive program 
 
-Door and window fittings, locks and architectural hardware are rarely chosen by the person who pays for them. The carpenter fixing a door picks the hinge and the mortise lock; the aluminium fabricator building a sliding window picks the rollers, handles and locking points; the architect specifies the door closer and the patch fittings on a glass entrance. An incentive program has to reach each of them in a way that suits how they work. 
+To create a hardware fittings incentive program, map who chooses each product family, then code each pack so carpenters and aluminium fabricators earn when they install it. Set rewards by family and value, reward retailers for range, keep project and counter sales separate, and check the cost on past purchases. 
 
 By [Abhay Singh](https://unotags.com/about.html), CTO, Unotag · Updated 14 October 2026 
 

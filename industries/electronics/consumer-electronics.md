@@ -1,13 +1,13 @@
 Title: Consumer Electronics Loyalty & Dealer Incentive Programs
 URL: https://unotags.com/industries/electronics/consumer-electronics.html
-Updated: 2026-11-10
+Updated: 2026-12-16
 Summary: Channel loyalty programs for consumer electronics brands — QR code loyalty, dealer incentives and trade schemes engaging dealers.
 
 Electronics → Consumer Electronics 
 
 # TVs, audio, home theater — installer-enabled. 
 
-Dealer high-margin push, installer onboarding, extended warranty programs with serial-no based activation. 
+Unotag helps TV and audio brands pay incentives on units sold to customers, using the serial number as proof of sale. One activation records the dealer's sale, the promoter's incentive and the customer's warranty. Installers earn for verified installations, and sales staff earn for each extended warranty they attach. 
 
 14K
 

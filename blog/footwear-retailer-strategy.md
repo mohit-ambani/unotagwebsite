@@ -1,13 +1,13 @@
 Title: Footwear Retailer Strategy: Winning MBOs and Size Runs
 URL: https://unotags.com/blog/footwear-retailer-strategy.html
-Updated: 2026-10-14
+Updated: 2026-12-16
 Summary: How footwear brands win and keep multi-brand outlets and franchise stores: choosing outlets, an opening size-run order and more.
 
 Industry Playbooks 
 
 # How footwear brands win the shelf and the try-on 
 
-In a footwear store, two decisions matter: how much shelf and size depth the owner gives the brand, and which box the salesman brings out when a customer sits down. A retailer strategy for footwear has to win both, one outlet at a time, and keep them through the seasons. 
+A strong footwear retailer strategy chooses outlets that fit your price band and articles, opens them with a size-run order of core articles, and enrols the owner and his salesmen on WhatsApp at that first order. Activate them with a welcome scheme and per-pair salesman rewards on box scans. 
 
 By [Mehul Jain](https://unotags.com/about.html), Co-founder & COO, Unotag · Updated 14 October 2026 
 

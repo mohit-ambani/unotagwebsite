@@ -1,6 +1,6 @@
 Title: Channel Loyalty for Pipes, Wires and Fittings Brands
 URL: https://unotags.com/blog/channel-loyalty-for-pipes-wires-fittings-brands.html
-Updated: 2026-08-01
+Updated: 2026-12-16
 Summary: A combined channel loyalty playbook for pipe, wire, cable and fittings brands in India: plumber, electrician, retailer and sub-dealer schemes on one platform.
 
 Tax law update: since 1 April 2026, Section 194R is covered by Section 393(1), Table Sl. No. 8(iv) of the Income-tax Act, 2025. The 10% rate and ₹20,000 threshold are unchanged.
@@ -9,7 +9,7 @@ Industry Playbook
 
 # Channel loyalty for pipes, wires and fittings: a combined playbook 
 
-Many Indian manufacturers sell both plumbing and electrical ranges — or wires alongside conduit, or pipes alongside fittings and sanitaryware — through overlapping counters, to overlapping trades. Running four separate schemes across those ranges is how brands end up with four ledgers, four support queues, four sets of tax aggregation errors and members who cannot explain what they have earned. This is how to run it as one program. 
+If you sell pipes, wires and fittings, run one channel loyalty program with one member identity, one ledger and one payout system. Keep separate scheme rules for plumbers, electricians, retailers and contractors. The counter then sees one clear scheme, and you can aggregate Section 393 (formerly 194R) benefits per PAN across all ranges, as the law requires. 
 
 By [Mehul Jain](https://unotags.com/about.html), Co-founder & COO, Unotag · Updated 1 August 2026 
 

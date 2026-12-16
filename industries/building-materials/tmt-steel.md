@@ -1,13 +1,13 @@
 Title: TMT Steel Channel Loyalty and Incentive Programs | Unotag
 URL: https://unotags.com/industries/building-materials/tmt-steel.html
-Updated: 2026-11-10
+Updated: 2026-12-16
 Summary: TMT bars are sold through distributors and dealers at prices that move almost daily, and the brand on site is chosen by the contractor.
 
 TMT Steel 
 
 # Channel programs for tmt steel. 
 
-TMT bars are sold through distributors and dealers at prices that move almost daily, and the brand on site is chosen by the contractor, fabricator and engineer. Unotag runs per-tonne dealer schemes that keep up with price changes, rewards the people who specify and fix the bars, and verifies genuine steel. 
+Unotag helps TMT steel brands become the default choice of fabricators and contractors, and shows dealers what they are earning at today's volume. Per-tonne schemes are calculated daily from invoices, bundle-tag scans verify genuine steel on site, and project incentives go through approvals and stay tied to real orders. 
 
 What we solve
 

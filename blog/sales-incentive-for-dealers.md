@@ -1,6 +1,6 @@
 Title: Sales Incentives for Dealers: 15 Structures That Work
 URL: https://unotags.com/blog/sales-incentive-for-dealers.html
-Updated: 2026-09-08
+Updated: 2026-12-16
 Summary: Fifteen sales incentive structures for dealers used in Indian trade, each with when to use it and a rupee example, a comparison table on cost predictability.
 
 Tax law update: since 1 April 2026, Section 194R is covered by Section 393(1), Table Sl. No. 8(iv) of the Income-tax Act, 2025. The 10% rate and ₹20,000 threshold are unchanged.
@@ -9,7 +9,7 @@ Program Design
 
 # Sales incentives for dealers: 15 structures that work 
 
-Every dealer incentive is a variation on a small number of structures. Knowing the fifteen, what each costs, how each is gamed and how much work each creates for the back office, is most of scheme design. The rest is choosing which two to run this quarter. 
+A sales incentive for dealers rewards a directly billed dealer for a measurable result beyond the invoice margin. Common structures pay for volume slabs, growth on a base, range width, launch quantity or sell-through proven by retailer scans. Across programs Unotag runs, dealer incentives cost between 1 and 2.5 percent of invoice value. 
 
 By [Abhay Singh](https://unotags.com/about.html), CTO, Unotag · Updated 8 September 2026 
 

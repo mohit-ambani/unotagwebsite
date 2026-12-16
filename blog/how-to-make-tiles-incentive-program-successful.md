@@ -1,13 +1,13 @@
 Title: How to Make a Tiles Incentive Program Successful
 URL: https://unotags.com/blog/how-to-make-tiles-incentive-program-successful.html
-Updated: 2026-10-14
+Updated: 2026-12-16
 Summary: What keeps a tiles incentive program working: fresh displays, range targets that move new collections, project approvals that protect margin.
 
 Growth 
 
 # How to make a tiles incentive program pay back 
 
-Tile programs often spend the most on the dealers who need it least. Large showrooms collect value slabs on volume they would have bought anyway, project discounts quietly spread to retail invoices, and display money is paid without anyone checking the display. Fixing that does not need a bigger budget. It needs a few levers applied consistently and a short list of numbers reviewed every quarter. 
+To make a tiles incentive program successful, pay display incentives only against approved, current displays, use range schemes to place new collections, and approve and cap incentives for each project. Pay tile masons instantly and train them on new formats. Track range coverage, display compliance and project leakage, not just payout. 
 
 By [Mohit Ambani](https://unotags.com/about.html), Director & Co-founder, Unotag · Updated 14 October 2026 
 

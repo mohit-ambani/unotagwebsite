@@ -1,6 +1,6 @@
 Title: How to Make Carpenters Happy: A Brand's Guide
 URL: https://unotags.com/blog/how-to-make-carpenters-happy.html
-Updated: 2026-07-21
+Updated: 2026-12-16
 Summary: What Indian carpenters really want from plywood, laminate, adhesive and hardware brands — job economics, designer pressure, estimate help and more.
 
 Tax law update: since 1 April 2026, Section 194R is covered by Section 393(1), Table Sl. No. 8(iv) of the Income-tax Act, 2025. The 10% rate and ₹20,000 threshold are unchanged.
@@ -8,6 +8,8 @@ Tax law update: since 1 April 2026, Section 194R is covered by Section 393(1), T
 Influencer Engagement 
 
 # How to make carpenters happy: a guide for plywood, laminate and hardware brands 
+
+To make carpenters happy, help them with the estimate that wins or loses them work, not just per-sheet points. Focus on the carpenter-contractor, who quotes wardrobes and kitchens per square foot and buys or specifies all the material. On homeowner-direct jobs, his word on the brand is close to final. 
 
 The carpenter is the only trade influencer who is also a manufacturer — he does not install your product, he builds furniture out of it, in the customer's home, over weeks. That changes everything about engaging him. If you already run a [carpenter loyalty program](https://unotags.com/blog/plumber-carpenter-loyalty-programs.html), this guide covers the layer beneath the points: his job economics, the interior designer squeezing him from above, the estimate that wins or loses him work, and what plywood, laminate, adhesive and hardware brands can do that a per-sheet reward cannot. 
 

@@ -1,13 +1,13 @@
 Title: Lubricants Loyalty & Dealer Incentive Programs | Unotag
 URL: https://unotags.com/industries/automotive/lubricants.html
-Updated: 2026-11-10
+Updated: 2026-12-16
 Summary: Channel loyalty programs for lubricants brands — QR code loyalty, dealer incentives and trade schemes engaging mechanics.
 
 Automotive Parts → Lubricants 
 
 # Engine oil, gear oil, greases — pouch-level QR. 
 
-Mechanic loyalty with foil-pouch QR and pour-test verification across 2.8L+ active mechanics. 
+Unotag helps lubricant brands reward mechanics for every pack they open and use. A unique code inside or under the seal can be scanned only once the pack is opened, which helps stop refilled and counterfeit packs. Mechanics scan, earn by UPI in 8 seconds and move up monthly tiers. 
 
 2.8L
 

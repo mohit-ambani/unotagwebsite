@@ -1,13 +1,13 @@
 Title: Incentive Slab Design: How to Set Slabs for Dealers and Retailers
 URL: https://unotags.com/blog/incentive-slab.html
-Updated: 2026-09-08
+Updated: 2026-12-16
 Summary: An incentive slab is a threshold at which the payout rate changes. How to set thresholds from your own base data, marginal versus retroactive payout.
 
 Program Design 
 
 # Incentive slab design for dealers, retailers and sales teams 
 
-Every slab sheet is a set of bets about where partners will land. Set the thresholds by feel and most partners land in the first slab, the ambitious few land in the top one, and the scheme pays for what would have happened anyway. This guide sets slabs from data instead. 
+An incentive slab is a threshold at which the payout rate in a trade or sales scheme changes. Set slabs from last period's purchases: the first near the 40th to 50th percentile and the top near the 85th to 90th. Use three to five slabs, pay on a marginal basis and cap each partner. 
 
 By [Mehul Jain](https://unotags.com/about.html), Co-founder & COO, Unotag · Updated 8 September 2026 
 

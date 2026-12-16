@@ -1,13 +1,13 @@
 Title: Tiles Dealer Strategy: Showrooms, Sub-Dealers and Projects
 URL: https://unotags.com/blog/tiles-dealer-strategy.html
-Updated: 2026-10-14
+Updated: 2026-12-16
 Summary: A tiles dealer strategy for sales heads: the showroom, sub-dealer and project channel, segmenting dealers by display, range and more.
 
 Industry Playbooks 
 
 # A tiles dealer strategy built on display, range and projects 
 
-Tile brands usually have three kinds of dealer that look similar on an invoice list: showroom dealers who sell to homeowners from a display, project dealers who supply builders on negotiated rates, and distributing dealers who feed sub-dealers in smaller towns. Each makes money differently and responds to different schemes. A dealer strategy starts by telling them apart. 
+A tiles dealer strategy separates showroom, project and distributing dealers and gives each its own schemes. Use display and range schemes for showrooms, approved project incentives for project dealers, and sub-dealer slabs for distributing dealers. Tie payouts to collections and give sales officers a daily focus list. 
 
 By [Mehul Jain](https://unotags.com/about.html), Co-founder & COO, Unotag · Updated 14 October 2026 
 

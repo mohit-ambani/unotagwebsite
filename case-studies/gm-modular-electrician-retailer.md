@@ -1,13 +1,13 @@
 Title: GM Modular Case Study — Influencer + Retailer Program | Unotag
 URL: https://unotags.com/case-studies/gm-modular-electrician-retailer.html
-Updated: 2026-06-05
+Updated: 2026-12-16
 Summary: How Unotag designed and ran a influencer + retailer program for electricians & retail counters in switches & modular electricals.
 
 Switches & Modular Electricals · Influencer + Retailer 
 
 # GM Modular: influencer + retailer for electricians & retail counters 
 
-Modular switches sit in a peculiar middle: low enough ticket that the counter can sway the choice, visible enough that the electrician's aesthetic recommendation matters, and premium-tiered enough that range-selling decides brand economics. Legacy engagement in the category ran on physical coupons inside boxes — a mechanism with no identity, no data, and leakage nobody could measure. 
+GM Modular moved from paper coupons to QR rewards with Unotag, without a field revolt. For one quarter, packs carried both, and the QR paid more and paid instantly. Electricians now earn by scanning inner boxes, and retail counters earn on verified invoices and AI-scored display photos. 
 
 ## The challenge 
 

@@ -1,6 +1,6 @@
 Title: Trade Marketing Strategies for Indian Brands
 URL: https://unotags.com/blog/trade-marketing-strategies-india.html
-Updated: 2026-07-21
+Updated: 2026-12-16
 Summary: The complete trade marketing playbook for Indian brands — visibility, push schemes, loyalty programs, trade meets and more.
 
 Tax law update: since 1 April 2026, Section 194R is covered by Section 393(1), Table Sl. No. 8(iv) of the Income-tax Act, 2025. The 10% rate and ₹20,000 threshold are unchanged.
@@ -8,6 +8,8 @@ Tax law update: since 1 April 2026, Section 194R is covered by Section 393(1), T
 Strategy 
 
 # Trade marketing strategies for Indian brands: the complete playbook 
+
+The main trade marketing strategies for Indian brands are in-shop visibility, push schemes, channel loyalty programs, trade meets and field programs. They matter most in general trade, where the shopkeeper's recommendation converts 40–70% of undecided purchases in categories from paint to lubricants. In such categories, the trade budget moves share faster than the media budget. 
 
 Advertising creates the desire; trade marketing decides whether the product is on the shelf, at eye level, and pushed by the person behind the counter when the customer asks "kaunsa achha hai?". In categories where retailers and influencer trades make the final call, the trade budget moves share faster than the media budget. This playbook covers the full toolkit — visibility, push schemes, [channel loyalty programs](https://unotags.com/blog/what-is-a-channel-loyalty-program.html), meets and field programs — plus budget split norms, the GT/MT/e-B2B split, and how to measure all of it. 
 

@@ -1,6 +1,6 @@
 Title: Loyalty Programs for Fan and Small-Appliance Brands
 URL: https://unotags.com/blog/loyalty-programs-fan-appliance-brands.html
-Updated: 2026-07-21
+Updated: 2026-12-16
 Summary: Fan and small-appliance loyalty program design for India — electrical counter schemes, electrician installation rewards, summer season windows and more.
 
 Tax law update: since 1 April 2026, Section 194R is covered by Section 393(1), Table Sl. No. 8(iv) of the Income-tax Act, 2025. The 10% rate and ₹20,000 threshold are unchanged.
@@ -8,6 +8,8 @@ Tax law update: since 1 April 2026, Section 194R is covered by Section 393(1), T
 Industry Playbook 
 
 # Loyalty programs for fan and small-appliance brands: retailers and electricians 
+
+A fan and small-appliance loyalty program should reward the retail counter for display and premium mix, and the electrician for installation. Retailers earn 15–30% margins, with economy ceiling fans at the thin end and premium, BLDC and designer fans at the rich end. Link rewards to serial-number warranty capture and plan around the summer peak. 
 
 A ceiling fan is chosen by looking up at a display wall, quoted by an electrical counter, and screwed into the ceiling by an electrician the household trusts more than any advertisement. Fans and small appliances share the electrical counter with wires and switchgear but behave like durables — display-driven, summer-spiked, warranty-carrying. This playbook covers the channel and its margins, electrician installation influence, per-unit ₹ economics, season windows, serial-number warranty capture and a complete [retailer loyalty](https://unotags.com/solutions/retailer-loyalty-program.html) blueprint for the category. 
 

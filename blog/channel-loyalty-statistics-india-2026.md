@@ -1,6 +1,6 @@
 Title: Channel Loyalty in India: Key Statistics & Benchmarks (2026)
 URL: https://unotags.com/blog/channel-loyalty-statistics-india-2026.html
-Updated: 2026-07-21
+Updated: 2026-12-16
 Summary: Channel loyalty statistics and benchmarks for India in 2026 — Unotag platform data (5M users, 1M retailers, 4M trade influencers, ₹100cr+ rewards) and more.
 
 Tax law update: since 1 April 2026, Section 194R is covered by Section 393(1), Table Sl. No. 8(iv) of the Income-tax Act, 2025. The 10% rate and ₹20,000 threshold are unchanged.
@@ -8,6 +8,8 @@ Tax law update: since 1 April 2026, Section 194R is covered by Section 393(1), T
 Data & Benchmarks 
 
 # Channel loyalty in India: key statistics & benchmarks (2026) 
+
+In 2026, Unotag's network covers 25 channel loyalty programs in India, with 5 million registered users, including 1 million retailers. These are Unotag's own platform figures, not a market-sizing study. Other benchmarks on reward spend, payout speed and participation are marked as practitioner benchmarks where they are not sourced facts. 
 
 Channel loyalty in India runs on numbers that rarely make it into public reports — how many electricians and masons actually participate, how fast a reward has to settle to be believed, and how much a scheme really costs as a share of revenue. This page collects the figures we can stand behind: real [Unotag platform data](https://unotags.com/features/qr-programs.html) across our network, plus the directional realities of Indian general trade. Every stat below is written to be quotable and self-contained. Where a number is our own platform data we say so; where it is a practitioner benchmark rather than a sourced fact, we say that too. 
 

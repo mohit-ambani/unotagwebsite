@@ -1,13 +1,13 @@
 Title: Festive Trade Schemes in India: Diwali and Season Design
 URL: https://unotags.com/blog/festive-trade-schemes-india.html
-Updated: 2026-06-04
+Updated: 2026-12-16
 Summary: How to design festive trade schemes — Diwali multipliers, regional festival calendars, pre-stocking windows, gifting strategy and post-festive dormancy defence.
 
 Festive Programs 
 
 # Festive trade schemes: riding India's demand peaks 
 
-40–60% of annual sales in many categories land in festive windows. Festive trade schemes don't create that demand — they decide which brand captures it. The design challenge: stand out when every competitor is also running a scheme. 
+A festive trade scheme works when you win the stocking decision early and pay fast. Open early-bird dealer slabs 6 to 8 weeks before the festival, raise point rates as the date approaches, and pay by instant UPI. Plan around regional peaks such as Onam, Durga Puja and Pongal as well as Diwali. 
 
 ## The festive calendar beyond Diwali 
 

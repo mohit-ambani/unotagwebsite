@@ -1,6 +1,6 @@
 Title: How to Create a Plywood Incentive Program for Carpenters
 URL: https://unotags.com/blog/how-to-create-plywood-incentive-program.html
-Updated: 2026-10-14
+Updated: 2026-12-16
 Summary: A step-by-step guide to setting up a plywood and laminate incentive program in India: who to reward, how to code every sheet, reward value by grade and more.
 
 Tax law update: since 1 April 2026, Section 194R is covered by Section 393(1), Table Sl. No. 8(iv) of the Income-tax Act, 2025. The 10% rate and ₹20,000 threshold are unchanged.
@@ -9,7 +9,7 @@ Program Design
 
 # How to create a plywood incentive program 
 
-In plywood and laminates the carpenter decides which sheet goes into the kitchen, the wardrobe and the bed. The retailer stocks what carpenters ask for, and the dealer stocks what retailers pull. An incentive program that works in this category is built in that order: the person who chooses, then the counter that sells, then the dealer who supplies. 
+To create a plywood incentive program, reward carpenters and contractors for every genuine sheet they use, retailers for the range they sell, and dealers through volume and mix schemes. Code the products, set a reward for each grade, test the cost on past purchases, and launch in the carpenter's language. 
 
 By [Mohit Ambani](https://unotags.com/about.html), Director & Co-founder, Unotag · Updated 14 October 2026 
 

@@ -1,13 +1,13 @@
 Title: How to Make an FMCG Incentive Program Successful
 URL: https://unotags.com/blog/how-to-make-fmcg-incentive-program-successful.html
-Updated: 2026-10-14
+Updated: 2026-12-16
 Summary: What separates FMCG trade incentive programs that change retailer and distributor behaviour from those that only add cost.
 
 Growth 
 
 # How to make an FMCG incentive program change behaviour 
 
-Most FMCG brands spend heavily on trade schemes, and most cannot say which of them changed what a retailer or distributor did. Money is spent, primary sales rise at month end, and the next month starts with high stock in the channel. A program that works changes behaviour that lasts after the scheme closes. This post covers the levers that get there, the mistakes that waste the budget, and how to measure the difference. 
+To make an FMCG incentive program successful, reach every eligible retailer directly, keep reward cycles short, and point distributor, salesman and retailer incentives at the same goal. Time schemes to the festive calendar, and measure incremental retailer purchases and focus-SKU distribution rather than month-end primary billing. 
 
 By [Mohit Ambani](https://unotags.com/about.html), Director & Co-founder, Unotag · Updated 14 October 2026 
 

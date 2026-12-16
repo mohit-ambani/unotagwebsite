@@ -1,6 +1,6 @@
 Title: Gamification in Trade Loyalty: Spin Wheels and Streaks
 URL: https://unotags.com/blog/gamification-trade-loyalty.html
-Updated: 2026-07-21
+Updated: 2026-12-16
 Summary: The gamification catalogue for trade loyalty — spin-the-wheel, scratch cards, streaks, leaderboards and more.
 
 Tax law update: since 1 April 2026, Section 194R is covered by Section 393(1), Table Sl. No. 8(iv) of the Income-tax Act, 2025. The 10% rate and ₹20,000 threshold are unchanged.
@@ -8,6 +8,8 @@ Tax law update: since 1 April 2026, Section 194R is covered by Section 393(1), T
 Program Design 
 
 # Gamification in trade loyalty: spin wheels, streaks and leaderboards that move sales 
+
+Gamification in trade loyalty uses spin wheels, streaks and leaderboards to get more repeat scans from a similar reward budget. A spin averaging ₹11 is remembered and repeated more than a flat ₹10. Match the mechanic to the audience, and remember the 30% deduction on lucky-draw winnings under Section 194B. 
 
 A flat ₹10 per scan is forgettable by the fourth scan. The same average value delivered as a spin — usually ₹5, sometimes ₹25, once in a while ₹100 — gets talked about at the tea stall. Gamification in trade loyalty is not decoration on top of a [channel loyalty program](https://unotags.com/blog/what-is-a-channel-loyalty-program.html); it is reward psychology applied to the same budget. This guide catalogues the mechanics that work on Indian trade audiences, the psychology behind them, the tax lines they must respect — including the 30% deduction on lucky-draw winnings under Section 194B — and the honest risks of overdoing it. 
 

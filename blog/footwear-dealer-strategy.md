@@ -1,13 +1,13 @@
 Title: Footwear Dealer Strategy: Wholesalers and Distributors
 URL: https://unotags.com/blog/footwear-dealer-strategy.html
-Updated: 2026-10-14
+Updated: 2026-12-16
 Summary: A dealer strategy for footwear brands: how distribution is structured from brand to wholesaler to MBO, segmenting wholesalers and distributors by price band.
 
 Industry Playbooks 
 
 # A dealer strategy for footwear brands 
 
-Outside the large cities, most footwear reaches stores through distributors and wholesalers who buy in cartons, break them into size sets for small retailers and carry their credit. Which wholesalers a brand builds with, what it rewards them for and how it sees through to the stores decides how much of the season sells. 
+A good footwear dealer strategy segments wholesalers and distributors by price band, article mix, retailer reach and returns behaviour, and gives each segment matching schemes counted in pairs. Plan size sets to match what stores in each territory sell, and tie scheme payouts to collections. 
 
 By [Mohit Ambani](https://unotags.com/about.html), Director & Co-founder, Unotag · Updated 14 October 2026 
 

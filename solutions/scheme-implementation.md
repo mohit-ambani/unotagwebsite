@@ -1,13 +1,13 @@
 Title: Dealer and Retailer Scheme Implementation in 4 Weeks
 URL: https://unotags.com/solutions/scheme-implementation.html
-Updated: 2026-11-10
+Updated: 2026-12-16
 Summary: End-to-end trade scheme implementation — scheme design, slab math, platform configuration, channel onboarding, launch execution and first settlement in 4 weeks.
 
 Implementation 
 
 # From scheme idea to first payout in four weeks. 
 
-A scheme is design + configuration + adoption + settlement — and most fail at adoption. Unotag's implementation runs all four: we design the slab math, configure the platform, onboard your channel and settle the first cycle with you. 
+Unotag takes a dealer or retailer scheme from idea to first payout in four weeks. Week 1 covers design and budget, week 2 platform setup and testing, week 3 partner onboarding and launch, and week 4 the first settlement with your finance team and handover. 
 
 4 weeks
 

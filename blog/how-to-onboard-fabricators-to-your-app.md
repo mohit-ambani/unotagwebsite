@@ -1,13 +1,13 @@
 Title: How to Onboard Aluminium Fabricators to Your Loyalty App
 URL: https://unotags.com/blog/how-to-onboard-fabricators-to-your-app.html
-Updated: 2026-10-14
+Updated: 2026-12-16
 Summary: How door and window hardware brands can get aluminium and uPVC fabricators to join a loyalty app and keep scanning.
 
 Operations 
 
 # How to onboard aluminium fabricators to your app 
 
-Aluminium and uPVC fabricators are a smaller, more concentrated audience than carpenters. A town may have a few dozen workshops, each run by an owner with a team of fitters, buying sections from one or two dealers and fittings from whoever has the system in stock. Onboarding them is closer to account development than mass enrolment. 
+To onboard aluminium fabricators, go through the section and hardware dealers they already buy from, visit workshops and run training-led meets. Keep sign-up to one step on WhatsApp, pay out the first batch of scanned window kits the same day, and give the workshop owner and his fitters clear roles. 
 
 By [Abhay Singh](https://unotags.com/about.html), CTO, Unotag · Updated 14 October 2026 
 

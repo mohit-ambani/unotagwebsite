@@ -1,13 +1,13 @@
 Title: A premium plywood brand Case Study — Influencer Loyalty Program
 URL: https://unotags.com/case-studies/plywood-carpenter-program.html
-Updated: 2026-06-05
+Updated: 2026-12-16
 Summary: How Unotag designed and ran a influencer loyalty program for carpenters & dealers in plywood & panels — the full program architecture and more.
 
 Plywood & Panels · Influencer Loyalty 
 
 # A premium plywood brand: influencer loyalty for carpenters & dealers 
 
-Premium plywood fights two wars at once: first-copy counterfeits riding its brand, and grade substitution at the counter — MR-grade sold against a BWP specification, the customer none the wiser behind the laminate. Both wars are lost or won at the carpenter's judgment and the dealer's counter. 
+A premium plywood brand used Unotag to tackle counterfeits and grade substitution with QR codes that are revealed only when the sheet is cut. Carpenters earn on each sheet they use, with higher rewards for marine and BWP grades. Dealer incentives are based on scan-verified genuine sheet movement. 
 
 ## The challenge 
 

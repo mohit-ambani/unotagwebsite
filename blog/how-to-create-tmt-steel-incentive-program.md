@@ -1,6 +1,6 @@
 Title: How to Create a TMT Steel Incentive Program
 URL: https://unotags.com/blog/how-to-create-tmt-steel-incentive-program.html
-Updated: 2026-10-14
+Updated: 2026-12-16
 Summary: Step-by-step setup of a TMT steel incentive program: per-tonne schemes for distributors and dealers that do not break when prices move.
 
 Tax law update: since 1 April 2026, Section 194R is covered by Section 393(1), Table Sl. No. 8(iv) of the Income-tax Act, 2025. The 10% rate and ₹20,000 threshold are unchanged.
@@ -9,7 +9,7 @@ Program Design
 
 # How to create a TMT steel incentive program 
 
-TMT bars are priced almost daily, sold through distributors and dealers on credit, and chosen on site by contractors, fabricators and the engineers who sign off the grade. A steel incentive program has to work in tonnes rather than rupees of price, reach people who never see your invoice, and help a home builder tell your bars from look-alikes. This guide sets it up step by step. 
+To create a TMT steel incentive program, set dealer and distributor schemes per tonne so they hold when prices move. Put a unique QR code on each bundle tag so contractors, fabricators and bar benders can scan to earn. Decide how secondary sales are proved, and test draft schemes on last year's tonnage. 
 
 By [Mehul Jain](https://unotags.com/about.html), Co-founder & COO, Unotag · Updated 14 October 2026 
 

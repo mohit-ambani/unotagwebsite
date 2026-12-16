@@ -1,13 +1,13 @@
 Title: Retailer Schemes — Trade Scheme Management Software for India
 URL: https://unotags.com/solutions/retailer-schemes.html
-Updated: 2026-11-10
+Updated: 2026-12-16
 Summary: Design, run and settle retailer schemes — slab schemes, QPS, display schemes, festive offers — with transparent rules and more.
 
 Scheme Management 
 
 # Retailer schemes without the Excel chaos. 
 
-Most retailer schemes die in spreadsheets — opaque rules, claim disputes, 90-day settlements. Unotag runs the full scheme lifecycle: design, publish, verify, settle — transparently, in days not quarters. 
+Unotag's retailer scheme software lets you design, publish, verify and settle trade schemes in one place, with settlement in 7 days on average. Retailers see the rules, their progress and projected earnings on WhatsApp in their language. Invoices and QR scans verify achievement, so there are no claim forms. 
 
 -87%
 

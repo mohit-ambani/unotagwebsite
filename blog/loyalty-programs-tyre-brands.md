@@ -1,6 +1,6 @@
 Title: Loyalty Programs for Tyre Brands: Dealers and Fitters
 URL: https://unotags.com/blog/loyalty-programs-tyre-brands.html
-Updated: 2026-07-21
+Updated: 2026-12-16
 Summary: Tyre loyalty program design for India — dealer counter schemes, fitter scan rewards, fleet influence, per-tyre ₹ economics and more.
 
 Tax law update: since 1 April 2026, Section 194R is covered by Section 393(1), Table Sl. No. 8(iv) of the Income-tax Act, 2025. The 10% rate and ₹20,000 threshold are unchanged.
@@ -8,6 +8,8 @@ Tax law update: since 1 April 2026, Section 194R is covered by Section 393(1), T
 Industry Playbook 
 
 # Loyalty programs for tyre brands: dealers, fitters and fleet buyers 
+
+A tyre loyalty program should reward the dealer counter, the fitment-centre technician and the fleet workshop, because they decide the brand, not the consumer. Dealers earn roughly 6–10% on truck and bus radials, so a 1% verified reward on a truck radial is a 10–15% uplift in dealer profit on that unit. 
 
 A tyre is bought perhaps once in three years by a consumer who cannot tell one tread pattern from another — so the dealer counter, the fitment-centre technician and the fleet workshop decide the brand. This playbook maps the Indian replacement-tyre channel, per-tyre reward economics in ₹, warranty-registration linkage, pre-monsoon seasonality, the retreading segment and a complete [channel engagement](https://unotags.com/solutions/channel-partner-engagement.html) blueprint for tyre brands. 
 

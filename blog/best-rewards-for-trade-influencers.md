@@ -1,6 +1,6 @@
 Title: Best Rewards for Electricians, Plumbers and Painters
 URL: https://unotags.com/blog/best-rewards-for-trade-influencers.html
-Updated: 2026-07-21
+Updated: 2026-12-16
 Summary: What electricians, plumbers, painters and mechanics actually redeem — instant UPI, gold, smartphones, insurance.
 
 Tax law update: since 1 April 2026, Section 194R is covered by Section 393(1), Table Sl. No. 8(iv) of the Income-tax Act, 2025. The 10% rate and ₹20,000 threshold are unchanged.
@@ -8,6 +8,8 @@ Tax law update: since 1 April 2026, Section 194R is covered by Section 393(1), T
 Rewards 
 
 # The best rewards for electricians, plumbers, painters & mechanics — what trade influencers actually redeem 
+
+The best rewards for electricians, plumbers, painters and mechanics are instant UPI cash for small amounts and gold, or something the family can see, for large ones. Below ₹500, cash wins: small transfers typically make up 60–80% of redemptions in programs that offer instant UPI. Branded T-shirts are what almost nobody wants. 
 
 Every brand builds a rewards catalog; very few build it from redemption data. Watch what a lakh electricians, plumbers, painters and mechanics actually do with their points and the pattern is unmistakable: small money wants to be instant cash, big money wants to be gold or something the family can see, and almost nobody wants your branded T-shirt. This guide distils the redemption behaviour behind successful [influencer loyalty programs](https://unotags.com/solutions/influencer-loyalty-program.html) into a catalog design you can copy — with ticket-size math, trade-by-trade differences and the seasonal cycles that move redemptions. 
 

@@ -1,6 +1,6 @@
 Title: 25 Dealer Engagement Ideas Beyond Discounts
 URL: https://unotags.com/blog/dealer-engagement-ideas.html
-Updated: 2026-07-21
+Updated: 2026-12-16
 Summary: 25 concrete dealer engagement ideas beyond discounts — recognition, business support, experiences and more.
 
 Tax law update: since 1 April 2026, Section 194R is covered by Section 393(1), Table Sl. No. 8(iv) of the Income-tax Act, 2025. The 10% rate and ₹20,000 threshold are unchanged.
@@ -8,6 +8,8 @@ Tax law update: since 1 April 2026, Section 194R is covered by Section 393(1), T
 Engagement 
 
 # 25 dealer engagement ideas beyond discounts 
+
+The 25 dealer engagement ideas fall into five groups: recognition, business support, experiences, digital and family. Together they typically cost 0.5–1% of dealer-channel revenue, against 3–5% for discount-led loyalty. They build a relationship that a competitor cannot copy overnight, while a discount lasts only until someone offers more. 
 
 A discount is the most copyable currency in the trade: whatever percentage you give, a competitor can add half a point next quarter and erase it. What cannot be copied overnight is a relationship — recognition the dealer's market sees, support that grows his business, experiences his family remembers. Here are 25 concrete ideas, grouped and priced, each tagged with the behaviour it actually drives — the raw material for a [channel partner engagement](https://unotags.com/solutions/channel-partner-engagement.html) layer that discounting can't dislodge. 
 

@@ -1,13 +1,13 @@
 Title: Nuvoco Cement Case Study — Influencer Loyalty Program | Unotag
 URL: https://unotags.com/case-studies/nuvoco-mason-loyalty.html
-Updated: 2026-06-05
+Updated: 2026-12-16
 Summary: How Unotag designed and ran a influencer loyalty program for masons & contractors in cement & building materials — the full program architecture and more.
 
 Cement & Building Materials · Influencer Loyalty 
 
 # Nuvoco Cement: influencer loyalty for masons & contractors 
 
-Cement is bought twice a lifetime by a homeowner and every week by a mason — and the mason's word at the site overrides advertising, dealer suggestion and often price. The category also has India's most aggressive counter-bulk-scanning culture: dealers scanning entire stacks before sale to harvest influencer rewards, corrupting both the budget and the data. 
+Nuvoco Cement used Unotag to reward masons for bags used at site, not bags scanned in bulk at dealer counters. Several bags scanned at one location within a work window count as verified use. Contractors earn on their team's verified scans, and higher tiers add accident insurance and family benefits. 
 
 ## The challenge 
 

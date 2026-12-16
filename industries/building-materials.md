@@ -1,6 +1,6 @@
 Title: Channel Loyalty Programs for Building Materials Brands
 URL: https://unotags.com/industries/building-materials.html
-Updated: 2026-11-10
+Updated: 2026-12-16
 Summary: QR loyalty, influencer loyalty programs for masons, painters, carpenters and plumbers, plus dealer incentives for paints, cement, tiles and more.
 
 Tax law update: since 1 April 2026, Section 194R is covered by Section 393(1), Table Sl. No. 8(iv) of the Income-tax Act, 2025. The 10% rate and ₹20,000 threshold are unchanged.
@@ -9,7 +9,7 @@ Flagship vertical · Trusted by paints & cement leaders
 
 # Painters, plumbers, carpenters — every channel partner, rewarded. 
 
-Building materials runs on relationships with painters, contractors, plumbers, carpenters and influencer-retailers. Unotag turns those relationships into measurable, fraud-proof, instant-payout programs. 
+Unotag helps building materials brands reward painters, plumbers, carpenters, masons and contractors for the products they choose at site. They scan a bag, box or sheet and earn by UPI in seconds. Dealers see every scheme calculated daily, and one unique code per unit blocks duplicate claims before payout. 
 
 180+
 

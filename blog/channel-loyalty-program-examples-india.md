@@ -1,6 +1,6 @@
 Title: Channel Loyalty Program Examples: 12 Structures for India
 URL: https://unotags.com/blog/channel-loyalty-program-examples-india.html
-Updated: 2026-08-01
+Updated: 2026-12-16
 Summary: Twelve concrete channel loyalty program structures used by Indian manufacturers — retailer slabs, influencer scan-to-earn, installer registration and more.
 
 Tax law update: since 1 April 2026, Section 194R is covered by Section 393(1), Table Sl. No. 8(iv) of the Income-tax Act, 2025. The 10% rate and ₹20,000 threshold are unchanged.
@@ -9,7 +9,7 @@ Program Design
 
 # 12 channel loyalty program structures that work in India 
 
-Most channel loyalty advice stops at principles. This is the opposite: twelve structures actually running in Indian manufacturing, described concretely enough to copy — what the member does, what triggers the reward, roughly what it pays, and the specific situation each one is right for. Almost every real program is a combination of two or three of these. 
+The 12 channel loyalty program structures cover influencers, retailers and sub-dealers, distributors and installers. Examples include scan-to-earn at ₹2–10 a fitting, job-completion bonuses of ₹500–2,000, certification multipliers, milestone ladders and purchase slabs. Almost every real program combines two or three. Use job-completion bonuses when you need to displace an incumbent brand. 
 
 By [Mohit Ambani](https://unotags.com/about.html), Director & Co-founder, Unotag · Updated 1 August 2026 
 

@@ -1,6 +1,6 @@
 Title: Scheme Management Software in India: Features and Pricing
 URL: https://unotags.com/blog/scheme-management-software.html
-Updated: 2026-09-08
+Updated: 2026-12-16
 Summary: A buyer's guide to scheme management software for Indian manufacturers: the scheme types it must support, the rule engine, proof capture by invoice and more.
 
 Tax law update: since 1 April 2026, Section 194R is covered by Section 393(1), Table Sl. No. 8(iv) of the Income-tax Act, 2025. The 10% rate and ₹20,000 threshold are unchanged.
@@ -9,7 +9,7 @@ Buyer's Guide
 
 # Scheme management software: features, pricing and how to choose 
 
-A scheme is a promise with conditions. Scheme management software is what keeps the promise, checks the conditions and pays, for a few hundred dealers or a hundred thousand retailers, without a coordinator and a spreadsheet in between. This guide is for the person who has to choose one. 
+Scheme management software sets up your trade schemes as rules, captures proof of sale, calculates what each partner has earned and settles by credit note or UPI. In India it is priced per user, by active partners (roughly ₹30,000 to ₹3 lakh a month on Unotag), or as a share of scheme value. 
 
 By [Mehul Jain](https://unotags.com/about.html), Co-founder & COO, Unotag · Updated 8 September 2026 
 

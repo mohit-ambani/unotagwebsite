@@ -1,6 +1,6 @@
 Title: Types of Retailer Schemes for Electrical Brands
 URL: https://unotags.com/blog/types-of-retailer-schemes-electrical.html
-Updated: 2026-07-10
+Updated: 2026-12-16
 Summary: 11 retailer / sub-dealer scheme types for wires, cables, switchgear and lighting brands in India — coil QR schemes, copper-cycle stocking and more.
 
 Tax law update: since 1 April 2026, Section 194R is covered by Section 393(1), Table Sl. No. 8(iv) of the Income-tax Act, 2025. The 10% rate and ₹20,000 threshold are unchanged.
@@ -8,6 +8,8 @@ Tax law update: since 1 April 2026, Section 194R is covered by Section 393(1), T
 Retailer Schemes · Electrical 
 
 # Types of retailer schemes for electrical brands 
+
+Retailer schemes for electrical brands work best when wires and lighting are treated separately. Wire margins are thin, so a 1% verified reward can lift the counter's profit on your brand by 15% to 25%. Switchgear and lighting respond more to display and demos, and wire schemes need to follow copper prices. 
 
 Wires and cables move on copper prices and electrician trust; switchgear and lighting move on display and counter push. That split personality is why electrical brands run more scheme variety than almost any other trade. Here is the full menu of [retailer / sub-dealer schemes](https://unotags.com/solutions/retailer-schemes.html) for wires, cables, switchgear and lighting — with real ₹ economics, festive timing and the gaming controls that keep budgets honest. 
 

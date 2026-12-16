@@ -1,6 +1,6 @@
 Title: 50 Retailer Scheme Examples in India, Across Every Industry
 URL: https://unotags.com/blog/50-retailer-scheme-examples-india.html
-Updated: 2026-07-10
+Updated: 2026-12-16
 Summary: 50 real-world retailer and sub-dealer scheme examples from Indian paints, cement, electrical, plumbing, FMCG, automotive and more.
 
 Tax law update: since 1 April 2026, Section 194R is covered by Section 393(1), Table Sl. No. 8(iv) of the Income-tax Act, 2025. The 10% rate and ₹20,000 threshold are unchanged.
@@ -9,7 +9,7 @@ Scheme Playbook
 
 # 50 retailer scheme examples in India — real brand-style schemes across every industry 
 
-A field-level catalogue of the schemes Indian brands actually run for retailers and sub-dealers — from paint tinting-machine deals and cement gold slabs to wire-coil QR coupons and kirana display contests — with the mechanic, the reward economics and the behaviour each one drives. 
+Common retailer schemes in India include paint tinting-machine deals, cement gold slabs, wire-coil QR coupons and kirana display contests. Brands use them to earn the counter's recommendation. They verify sales through distributor slab claims, photographed invoices or QR codes inside packs, and that choice affects fraud risk and settlement speed. 
 
 ## How Indian brands run retailer schemes 
 

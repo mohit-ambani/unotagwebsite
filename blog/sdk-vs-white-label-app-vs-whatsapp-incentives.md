@@ -1,13 +1,13 @@
 Title: SDK vs White-Label App vs WhatsApp for Dealer Incentives
 URL: https://unotags.com/blog/sdk-vs-white-label-app-vs-whatsapp-incentives.html
-Updated: 2026-10-04
+Updated: 2026-12-16
 Summary: A decision guide to the four surfaces for delivering dealer, retailer and channel-partner incentives: an SDK inside your existing app.
 
 Strategy 
 
 # SDK, white-label app, WhatsApp or portal: how to deliver channel incentives 
 
-The question "should we build a dealer app or use WhatsApp" is usually asked too early and framed too narrowly. There are four surfaces, not two, they are not exclusive, and the right mix depends on who the partner is and whether the brand already has an app the trade uses. This guide gives the comparison and a set of decision rules. 
+Choose an SDK if dealers already order through your app, and a white-label app or PWA if you have no such app and partners need progress, calculator and invoice screens. Use WhatsApp for retailers and influencers, and a web portal for distributors and accountants. You can run several together on one scheme engine. 
 
 By [Mehul Jain](https://unotags.com/about.html), Co-founder & COO, Unotag · Updated 4 October 2026 
 

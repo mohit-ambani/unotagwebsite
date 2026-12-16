@@ -1,13 +1,13 @@
 Title: Dealer Scheme Digitisation: From Circular to Live App
 URL: https://unotags.com/blog/dealer-scheme-digitisation-rollout.html
-Updated: 2026-10-04
+Updated: 2026-12-16
 Summary: A step-by-step rollout for digitising dealer schemes: collect circulars and worked examples, structure each scheme into configuration.
 
 How-To Guide 
 
 # Scheme digitisation: from a circular to the dealer's hand 
 
-Every manufacturer's dealer schemes exist today, in a circular drafted in Word, a spreadsheet that someone in commercial maintains, and the memory of the regional sales heads. Digitising them is less a software project than an exercise in writing down, precisely, what the company already does. This guide gives the sequence, who has to be in the room, and where rollouts usually stall. 
+Dealer scheme digitisation turns a Word or PDF circular into rules that a scheme engine calculates from invoices and shows to dealers. Collect the circulars, configure each scheme, connect invoices, clean the dealer master, test every worked example and set approvals. Then pilot in a few sales offices before you widen. 
 
 By [Mehul Jain](https://unotags.com/about.html), Co-founder & COO, Unotag · Updated 4 October 2026 
 

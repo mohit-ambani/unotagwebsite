@@ -1,13 +1,13 @@
 Title: Pidilite Case Study — Influencer Loyalty Program | Unotag
 URL: https://unotags.com/case-studies/pidilite-carpenter-loyalty.html
-Updated: 2026-06-05
+Updated: 2026-12-16
 Summary: How Unotag designed and ran a influencer loyalty program for carpenters & contractors in adhesives & construction chemicals.
 
 Adhesives & Construction Chemicals · Influencer Loyalty 
 
 # Pidilite: influencer loyalty for carpenters & contractors 
 
-When a brand owns its category's mindshare the way Fevicol-maker Pidilite does, the loyalty question inverts: the risk isn't awareness but complacency, as competitors buy carpenter attention with aggressive cashback. The strategic asset to defend is the carpenter relationship itself — and the opportunity is transferring flagship trust onto newer categories like waterproofing and sealants. 
+Pidilite used Unotag to build carpenter loyalty on skills and access, not just cashback. Carpenters use voice-led WhatsApp flows in their own language that work on 2G networks, take video courses for points and certificates, and earn more when adhesive, sealant and waterproofing are scanned at one site. 
 
 ## The challenge 
 

@@ -1,13 +1,13 @@
 Title: EV Parts Loyalty & Dealer Incentive Programs | Unotag
 URL: https://unotags.com/industries/automotive/ev-parts.html
-Updated: 2026-11-10
+Updated: 2026-12-16
 Summary: Channel loyalty programs for ev parts brands — QR code loyalty, dealer incentives and trade schemes engaging mechanics.
 
 Automotive Parts → EV Components 
 
 # EV batteries, motors, chargers, controllers. 
 
-Service partner certification and e-rickshaw mechanic programs with charging-cycle tracking. 
+Unotag helps EV component brands certify service partners and reward workshops for each battery, motor, charger or controller they fit and register. You can run e-rickshaw mechanic programs, warranty registration incentives and fleet programs, and track charging cycles and battery health on the same platform. 
 
 12K
 

@@ -1,13 +1,13 @@
 Title: How to Onboard Chemists to Your App: A Trade-Only Activation Plan
 URL: https://unotags.com/blog/how-to-onboard-chemists-to-your-app.html
-Updated: 2026-10-14
+Updated: 2026-12-16
 Summary: How pharma companies can bring chemists and OTC counters onto a trade scheme and ordering app: enrolling from stockist data and more.
 
 Operations 
 
 # How to onboard chemists to your app 
 
-A chemist runs a busy counter, deals with many companies and stockists, and has little time for another app. He will use one that shows him something useful about his own business: which of a company's products he is missing, how close he is to a trade scheme slab, what he owes his stockist, or a faster way to place an order. Onboarding is about getting him to that first useful moment. 
+To onboard chemists, enrol them from stockist billing so their purchases already count, capture GSTIN and drug licence at sign-up, and let them join on WhatsApp in their language. Show range gaps and scheme progress on day one. Have your trade team run it, within the scope agreed with compliance. 
 
 By [Mehul Jain](https://unotags.com/about.html), Co-founder & COO, Unotag · Updated 14 October 2026 
 

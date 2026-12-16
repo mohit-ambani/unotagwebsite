@@ -1,13 +1,13 @@
 Title: Solar Installer Incentive Programs in India
 URL: https://unotags.com/blog/solar-installer-incentive-programs.html
-Updated: 2026-08-01
+Updated: 2026-12-16
 Summary: How solar module, inverter and BOS brands design installer and integrator incentives in India — per-kW rewards, commissioning verification and more.
 
 Influencer Loyalty 
 
 # Solar installer incentive programs: rewarding capacity, not cartons 
 
-Solar is the one influencer category where the reward unit is obvious and almost nobody uses it. Modules are sold in cartons, inverters in boxes, cable in coils — but what the installer actually delivers, and what the brand actually wants more of, is commissioned kilowatts on a roof that keep generating. Design the program around kW commissioned and monitored, and most of the usual fraud and attribution problems disappear on their own. 
+A solar installer incentive program should pay per kW commissioned and verified through monitoring, not per module scanned. The inverter reports generation, so ghost claims become very difficult, and you learn where systems are and how they perform. Plan for channel conflict, because the same integrator may also buy from your competitor. 
 
 By [Mohit Ambani](https://unotags.com/about.html), Director & Co-founder, Unotag · Updated 1 August 2026 
 

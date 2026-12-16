@@ -1,13 +1,13 @@
 Title: FMCG Distributor Strategy: Structure, Segmentation and Schemes
 URL: https://unotags.com/blog/fmcg-distributor-strategy.html
-Updated: 2026-10-14
+Updated: 2026-12-16
 Summary: How FMCG brands can organise super-stockists, distributors and wholesalers: direct and indirect coverage, segmenting distributors by role and performance.
 
 Industry Playbooks 
 
 # An FMCG distributor strategy built on secondary data 
 
-An FMCG brand's distributors are its route to tens of thousands of retailers it will never bill directly. Yet many distributor relationships are managed on primary sales and an annual negotiation, with claims settled weeks late and little view of which retailers the distributor actually serves. A distributor strategy turns that into a managed network: clear roles, schemes that reward coverage, and claims and collections that run on data. 
+An FMCG distributor strategy gives each layer a clear role, segments distributors by coverage, growth and claim hygiene, and rewards coverage and secondary sales rather than month-end primary loading. Settle claims on secondary invoices with the working attached, and use cash discounts and visible ledgers to keep collections on track. 
 
 By [Mehul Jain](https://unotags.com/about.html), Co-founder & COO, Unotag · Updated 14 October 2026 
 

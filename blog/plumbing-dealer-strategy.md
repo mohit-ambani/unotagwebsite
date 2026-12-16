@@ -1,13 +1,13 @@
 Title: Plumbing Dealer Strategy: Channel Structure and Scheme Mix
 URL: https://unotags.com/blog/plumbing-dealer-strategy.html
-Updated: 2026-10-14
+Updated: 2026-12-16
 Summary: A plumbing dealer strategy for pipe, fitting, tank and bath brands in India: how to structure distributors and more.
 
 Industry Playbooks 
 
 # A plumbing dealer strategy built on product families 
 
-A plumbing dealer runs two businesses under one roof. The counter sells small quantities to plumbers and sub-dealers every day. The project desk sells large lots to contractors and builders on long cycles. Pipes, fittings, tanks and bath products each carry their own price list and margin. A dealer strategy that ignores these differences ends up paying for volume that would have come anyway. 
+An effective plumbing dealer strategy segments dealers by counter versus project business and by product-family strength. Reward fittings depth and growth rather than only pipe tonnage, set separate project rules, and link part of every scheme to collections. Use plumber scan data to see where demand is growing. 
 
 By [Mehul Jain](https://unotags.com/about.html), Co-founder & COO, Unotag · Updated 14 October 2026 
 

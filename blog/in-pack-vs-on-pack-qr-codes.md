@@ -1,13 +1,13 @@
 Title: In-Pack vs On-Pack QR Codes: Where the Code Should Go
 URL: https://unotags.com/blog/in-pack-vs-on-pack-qr-codes.html
-Updated: 2026-08-01
+Updated: 2026-12-16
 Summary: The commercial consequences of QR code placement — on-pack, in-pack, under-cap, on-product — with cost and more.
 
 Program Design 
 
 # In-pack vs on-pack QR codes 
 
-This is the most consequential decision in a QR program and it is usually made by whoever owns packaging artwork, in a meeting nobody from sales attends. Where the code sits determines who can physically reach it, and therefore who your reward budget actually pays. 
+Use on-pack QR codes to reward retailers, sub-dealers or consumers, and in-pack or under-cap codes to reward electricians, plumbers, masons or installers. The deciding difference is who can reach the code. Anyone handling the pack can scan an on-pack code, while only the person who opens the product can scan one inside. 
 
 By [Mehul Jain](https://unotags.com/about.html), Co-founder & COO, Unotag · Updated 1 August 2026 
 

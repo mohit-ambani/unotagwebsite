@@ -1,13 +1,13 @@
 Title: Lighting Loyalty & Dealer Incentive Programs | Unotag
 URL: https://unotags.com/industries/electronics/lighting.html
-Updated: 2026-11-10
+Updated: 2026-12-16
 Summary: Channel loyalty programs for lighting brands — QR code loyalty, dealer incentives and trade schemes engaging dealers.
 
 Electronics → Lighting 
 
 # LED bulbs, panels, smart lighting. 
 
-Electrician loyalty, hardware retailer programs, project ordering for builders and MEP contractors. 
+Unotag helps lighting brands reward electricians for each bulb, batten, panel or downlight they scan, with payment by UPI. The whole flow works on WhatsApp in regional languages. Retailer slabs are calculated from invoices or bill photos, and builders and MEP contractors get their own project programs. 
 
 1.2L
 

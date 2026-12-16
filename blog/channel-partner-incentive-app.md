@@ -1,13 +1,13 @@
 Title: Channel Partner Incentive App: What It Must Do
 URL: https://unotags.com/blog/channel-partner-incentive-app.html
-Updated: 2026-10-04
+Updated: 2026-12-16
 Summary: What a channel partner incentive app has to show a dealer, distributor or retailer: schemes that apply to them, live progress, the next target and more.
 
 Platform 
 
 # Channel partner incentive app: what it must do, and what it should not 
 
-Most dealer apps are built from the brand's side of the table: a catalogue, an order form and a banner for the current scheme. The dealer opens the app with a different question in mind, which is what he is earning and what he should buy next. This page sets out what a partner-facing incentive app has to answer, what to leave off the home screen, and how to tell whether it is working. 
+A channel partner incentive app must show each partner which schemes apply, where they stand, the next target, which invoices counted, what they have earned and when it will be paid. It should work in their own language, include a calculator, and keep earnings behind a tap instead of on the home screen. 
 
 By [Mohit Ambani](https://unotags.com/about.html), Director & Co-founder, Unotag · Updated 4 October 2026 
 

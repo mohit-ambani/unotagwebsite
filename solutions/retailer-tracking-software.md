@@ -1,13 +1,13 @@
 Title: Retailer Tracking Software: Outlet-Level Secondary Sales
 URL: https://unotags.com/solutions/retailer-tracking-software.html
-Updated: 2026-11-10
+Updated: 2026-12-16
 Summary: Track every retail outlet — secondary sales, scheme participation, stock movement, geo-verified activity and dead-counter alerts.
 
 Retail Visibility 
 
 # Every counter, tracked to the truth. 
 
-Which outlets stock you? Which stopped? Where does your product actually sell? Unotag answers at outlet level — from verified scans and invoices, not field-team guesses or distributor claims. 
+Unotag's retailer tracking software shows which outlets stock your products, which have gone quiet and what each one sells. The data comes from verified scans and invoices, not field-team guesses or distributor claims. Alerts flag inactive counters, so your team can visit before you lose them. 
 
 3.2L+
 

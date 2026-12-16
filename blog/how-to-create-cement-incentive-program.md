@@ -1,6 +1,6 @@
 Title: How to Create a Cement Incentive Program for Dealers
 URL: https://unotags.com/blog/how-to-create-cement-incentive-program.html
-Updated: 2026-10-14
+Updated: 2026-12-16
 Summary: A step-by-step guide to setting up a cement incentive program: mapping dealers, retailers and masons, choosing scheme kinds for bags lifted.
 
 Tax law update: since 1 April 2026, Section 194R is covered by Section 393(1), Table Sl. No. 8(iv) of the Income-tax Act, 2025. The 10% rate and ₹20,000 threshold are unchanged.
@@ -9,7 +9,7 @@ Program Design
 
 # How to create a cement incentive program 
 
-A cement brand usually has three incentive programs that grew up separately: dealer circulars run from the sales office, retailer offers run through dealers, and a mason program run by marketing with paper coupons. Creating one program means deciding, tier by tier, what behaviour you pay for, what counts as proof, and how the money reaches the person. This guide covers the setup in the order it should be done. 
+To create a cement incentive program, choose a scheme, a proof of purchase and a reward route for each tier. Use ERP invoices for dealers, distributor invoices, bill photos or scans for retailers, and a QR code on each bag for masons. Run the draft schemes on last year's lifting to check the cost first. 
 
 By [Mohit Ambani](https://unotags.com/about.html), Director & Co-founder, Unotag · Updated 14 October 2026 
 

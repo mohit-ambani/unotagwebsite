@@ -1,13 +1,13 @@
 Title: 25 Live Incentive Program Examples From Indian Trade
 URL: https://unotags.com/blog/live-incentive-program-examples.html
-Updated: 2026-09-08
+Updated: 2026-12-16
 Summary: Twenty-five incentive program structures running in Indian trade today, grouped by distributor, dealer, retailer, influencer and more.
 
 Program Design 
 
 # 25 live incentive program examples from Indian trade 
 
-Most example lists describe what a program could be. This one describes what programs are: the structures currently running across the brands Unotag serves, with the mechanic, the reward and the range of results we see. They are anonymised composites of program types, not descriptions of named clients, and the numbers are ranges, not promises. 
+Live incentive programs in Indian trade include quarterly turnover discounts for distributors, quantity slabs for dealers, scan-based stock-in schemes for retailers, per-unit scan rewards for electricians and plumbers, sales-team contests and consumer scan-and-win promotions. The 25 examples are anonymised composites of programs Unotag runs, and their results are ranges, not promises. 
 
 By [Abhay Singh](https://unotags.com/about.html), CTO, Unotag · Updated 8 September 2026 
 

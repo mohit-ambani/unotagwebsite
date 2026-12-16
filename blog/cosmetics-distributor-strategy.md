@@ -1,13 +1,13 @@
 Title: Cosmetics Distributor Strategy: Segmentation and Scheme Mix
 URL: https://unotags.com/blog/cosmetics-distributor-strategy.html
-Updated: 2026-10-14
+Updated: 2026-12-16
 Summary: How beauty and personal care brands can structure their general-trade and professional distribution: distributor roles and more.
 
 Industry Playbooks 
 
 # A cosmetics distributor strategy for general trade and salons 
 
-Beauty brands often run two channels through distributors: general trade, where distributors supply cosmetic counters, chemists and general stores, and the professional channel, where distributors supply salons. Many distributors handle several beauty brands at once, and their claims for tester stock, promotional discounts and schemes arrive in a different format every month. A distributor strategy gives each channel a structure and puts claims on rules. 
+A cosmetics distributor strategy runs general trade and salon distribution as two separate channels. Segment distributors by coverage, range and claim behaviour, give each segment a small scheme mix, treat tester and promotional stock as separate SKUs in claims, and link schemes to collections through cash discounts and visible ledgers. 
 
 By [Mohit Ambani](https://unotags.com/about.html), Director & Co-founder, Unotag · Updated 14 October 2026 
 

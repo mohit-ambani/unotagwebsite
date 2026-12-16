@@ -1,6 +1,6 @@
 Title: Types of Channel Loyalty Programs: Which Do You Need?
 URL: https://unotags.com/blog/types-of-channel-loyalty-programs.html
-Updated: 2026-08-01
+Updated: 2026-12-16
 Summary: The seven types of channel loyalty program used by Indian manufacturers — points, tiered, cashback, scan-to-earn, invoice-based and more.
 
 Tax law update: since 1 April 2026, Section 194R is covered by Section 393(1), Table Sl. No. 8(iv) of the Income-tax Act, 2025. The 10% rate and ₹20,000 threshold are unchanged.
@@ -9,7 +9,7 @@ Fundamentals
 
 # Types of channel loyalty programs 
 
-Seven models cover essentially everything running in Indian channels today. Most real programs are a hybrid of two or three, but knowing which primary model you are choosing determines your cost structure, your data, and what will go wrong. 
+There are seven types of channel loyalty programs: points-based, tiered, instant cashback, scan-to-earn, invoice-based slab, coalition and hybrid. Choose scan-to-earn for trade influencers such as electricians, and invoice-based slabs for distributors and direct dealers. Most Indian programs combine two or three, adding tiers and points for retention. 
 
 By [Mehul Jain](https://unotags.com/about.html), Co-founder & COO, Unotag · Updated 1 August 2026 
 

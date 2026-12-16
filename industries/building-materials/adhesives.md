@@ -1,13 +1,13 @@
 Title: Adhesives Loyalty & Dealer Incentive Programs | Unotag
 URL: https://unotags.com/industries/building-materials/adhesives.html
-Updated: 2026-11-10
+Updated: 2026-12-16
 Summary: Channel loyalty programs for adhesives brands — QR code loyalty, dealer incentives and trade schemes engaging masons, contractors, painters and more.
 
 Building Materials → Adhesives & Chemicals 
 
 # Construction chemicals & tile adhesives loyalty. 
 
-Applicator and contractor loyalty for waterproofing, tile adhesives, sealants with site-level audits. 
+Unotag helps adhesive, sealant and waterproofing brands become the applicator's default choice. Applicators and contractors scan each pack to earn, and unique codes block duplicate claims. Retailers earn for stocking a fuller range, and waterproofing jobs can be registered for warranty by scan. 
 
 What we solve
 

@@ -1,6 +1,6 @@
 Title: Influencer Loyalty Programs: Masons, Electricians and Painters
 URL: https://unotags.com/solutions/influencer-loyalty-program.html
-Updated: 2026-11-10
+Updated: 2026-12-16
 Summary: Influencer loyalty programs for trade influencers — masons, electricians, painters, carpenters, plumbers and mechanics.
 
 Tax law update: since 1 April 2026, Section 194R is covered by Section 393(1), Table Sl. No. 8(iv) of the Income-tax Act, 2025. The 10% rate and ₹20,000 threshold are unchanged.
@@ -9,7 +9,7 @@ Influencer Loyalty
 
 # The trade influencer decides the brand. Reward them. 
 
-Masons choose the cement. Electricians choose the wire. Mechanics choose the oil. Unotag turns every trade influencer into a loyal advocate with per-pack QR rewards paid to UPI in seconds. 
+Unotag's influencer loyalty program rewards masons, electricians, painters and mechanics each time they scan a QR code on your product. The reward reaches them by UPI in 8 seconds, with no app to install. Tiers and referrals keep them active, while speed, location and bulk-scan checks protect your budget. 
 
 1.8L+
 

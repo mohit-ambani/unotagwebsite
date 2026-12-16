@@ -1,13 +1,13 @@
 Title: How to Onboard Plumbers to Your App: Acquisition and Activation
 URL: https://unotags.com/blog/how-to-onboard-plumbers-to-your-app.html
-Updated: 2026-10-14
+Updated: 2026-12-16
 Summary: How pipe, fitting and tank brands can bring plumbers onto a loyalty app or WhatsApp program and keep them active: where plumbers are found and more.
 
 Operations 
 
 # How to onboard plumbers without losing them in week one 
 
-Plumbers move between many small jobs in a day, buy from whichever counter is nearest and have little patience for registration forms. They join a program when the first reward is immediate and the steps are explained in their own language, usually by someone they already trust at the counter. 
+To onboard plumbers, recruit them at plumbing counters, plumber meets and through product packaging, and let the first QR scan be the sign-up. Ask only for a mobile number and name, pay the first reward by UPI immediately, and aim for a second scan within 14 days. 
 
 By [Abhay Singh](https://unotags.com/about.html), CTO, Unotag · Updated 14 October 2026 
 

@@ -1,13 +1,13 @@
 Title: Electricals Loyalty & Dealer Incentive Programs | Unotag
 URL: https://unotags.com/industries/building-materials/electricals.html
-Updated: 2026-11-10
+Updated: 2026-12-16
 Summary: Channel loyalty programs for electricals brands — QR code loyalty, dealer incentives and trade schemes engaging masons, contractors, painters and more.
 
 Building Materials → Electricals & Wires 
 
 # Electrician loyalty at India's largest scale. 
 
-House wires, switchgear, MCBs — with electrician programs, spool-level QR and linear-meter validation. 
+Unotag helps electrical brands reward electricians for every coil, switch and MCB they install, with UPI in seconds. A unique code on each unit verifies that the product is genuine. Dealers get one combined next target across wires, switchgear, fans and lighting. 
 
 What we solve
 

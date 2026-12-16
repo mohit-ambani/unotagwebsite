@@ -1,13 +1,13 @@
 Title: Dealer Management System: Onboarding to Settlement
 URL: https://unotags.com/products/dealer-management-system.html
-Updated: 2026-11-10
+Updated: 2026-12-16
 Summary: Onboard and verify dealers, keep one profile per partner, and run their schemes, orders, ledger, claims and more.
 
 [Home](https://unotags.com/index.html) / [Products](https://unotags.com/products/index.html) / Dealer Management System Operations · Dealers and channel partners, end to end 
 
 # Dealer Management System 
 
-Onboarding to settlement: every dealer process on one platform. 
+Unotag's dealer management system handles every dealer process on one platform that your sales team and dealers both use. You onboard and verify dealers, keep one profile for each partner, and run schemes, orders, ledgers, claims, communication and service in one place. 
 
 Onboard and verify dealers, keep one profile per partner, and run their schemes, orders, ledger, claims, communication and service on one platform that your sales team and the dealer both use. 
 

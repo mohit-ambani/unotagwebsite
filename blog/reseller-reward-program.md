@@ -1,13 +1,13 @@
 Title: Reseller Reward Programs for Resellers and Sub-Dealers
 URL: https://unotags.com/blog/reseller-reward-program.html
-Updated: 2026-09-08
+Updated: 2026-12-16
 Summary: How to design a reseller reward program for the sub-dealers and counters that buy through distributors: earn on scan versus invoice, tiering and more.
 
 Program Design 
 
 # Reseller reward programs that do not cost margin 
 
-The reseller is the tier the brand cannot see. They buy from your distributor, not from you; they stock four competing brands; and they decide which one comes off the shelf when a customer asks for a switch, a tap or a charger. A reseller reward program reaches them without a discount on the invoice. 
+A reseller reward program pays sub-dealers and small retailers who buy through your distributors, not directly from you. They earn by scanning QR codes on cartons or units, or by uploading distributor bills, and redeem by UPI or from a gift catalogue. You pay only on verified stock, with no discount on the invoice. 
 
 By [Abhay Singh](https://unotags.com/about.html), CTO, Unotag · Updated 8 September 2026 
 

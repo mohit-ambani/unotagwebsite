@@ -1,13 +1,13 @@
 Title: Scan-Based vs Invoice-Based Loyalty Programs
 URL: https://unotags.com/blog/scan-based-vs-invoice-based-loyalty-programs.html
-Updated: 2026-09-05
+Updated: 2026-12-16
 Summary: QR scan-to-earn proves a unit reached a member; invoice or bill-upload programs prove a purchase happened.
 
 Program Design 
 
 # Scan-based vs invoice-based loyalty programs 
 
-Every channel program has to answer one question before it pays anyone: what is the evidence that this member deserves this reward? There are two workable answers in India, a scanned code on the product or an invoice, and the choice shapes everything downstream. 
+Choose a scan-based loyalty program for electricians, other influencers and retailers, and an invoice-based one for dealers and distributors. A scan proves a specific unit reached the member, while an invoice proves a purchase happened. Invoice programs launch in 2–6 weeks, and scan programs in 6–12 weeks including printing. Most mature Indian programs run both. 
 
 By [Mehul Jain](https://unotags.com/about.html), Co-founder & COO, Unotag · Updated 5 September 2026 
 

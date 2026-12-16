@@ -1,6 +1,6 @@
 Title: How to Make Mechanics Happy: A Brand's Guide
 URL: https://unotags.com/blog/how-to-make-mechanics-happy.html
-Updated: 2026-07-21
+Updated: 2026-12-16
 Summary: What Indian mechanics really want from lubricant, battery and spares brands — garage economics, counterfeit protection, EV upskilling and more.
 
 Tax law update: since 1 April 2026, Section 194R is covered by Section 393(1), Table Sl. No. 8(iv) of the Income-tax Act, 2025. The 10% rate and ₹20,000 threshold are unchanged.
@@ -8,6 +8,8 @@ Tax law update: since 1 April 2026, Section 194R is covered by Section 393(1), T
 Influencer Engagement 
 
 # How to make mechanics happy: engaging India's garage owners and technicians 
+
+To make mechanics happy, engage the garage owner and the technician separately. The owner decides what the garage stocks and cares about margin, credit terms, claim-settlement speed and customer leads. The technician decides what goes on the vehicle and wants money in his UPI, training and someone who knows his name. 
 
 When a customer asks "kaunsa oil daalu?", the mechanic's answer is the sale. Lubricant, battery and spares brands know this, and most already run a [mechanic loyalty program](https://unotags.com/blog/mechanic-loyalty-programs.html). This guide covers what the program alone cannot: who actually holds power inside a garage, what the owner's and technician's months look like in rupees, why counterfeit parts and the EV transition dominate their private worries, and the gestures — beyond points — that turn a garage into your brand's showroom. 
 

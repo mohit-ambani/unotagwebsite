@@ -1,13 +1,13 @@
 Title: How to Onboard Technicians and Installers to Your App
 URL: https://unotags.com/blog/how-to-onboard-technicians-and-installers-to-your-app.html
-Updated: 2026-10-14
+Updated: 2026-12-16
 Summary: How appliance and electronics brands can bring installers, service technicians and in-store promoters onto a loyalty app or WhatsApp program.
 
 Operations 
 
 # How to onboard technicians and installers at the first installation 
 
-Installers and technicians are scattered across thousands of small teams, many working for distributors, retailers or service partners rather than the brand. They have little time and no reason to install another app. The most reliable way in is the installation itself: the moment they are already holding the product. 
+To onboard technicians and installers, reach them through the distributors, retailers and service partners who dispatch them, and make the first serial scan at an installation the sign-up. Ask for a mobile number and name, pay the reward by UPI immediately, and register the customer's warranty in the same step. 
 
 By [Mohit Ambani](https://unotags.com/about.html), Director & Co-founder, Unotag · Updated 14 October 2026 
 

@@ -1,13 +1,13 @@
 Title: Gamified Sales Team App: Targets as Levels and Quests
 URL: https://unotags.com/products/gamified-sales-team.html
-Updated: 2026-11-10
+Updated: 2026-12-16
 Summary: Each salesperson's plan becomes a game: levels from Starter to Titan, quests for each incentive component.
 
 [Home](https://unotags.com/index.html) / [Products](https://unotags.com/products/index.html) / Gamified Sales Team Sales team · Field sales teams and promoters 
 
 # Gamified Sales Team 
 
-Targets turned into levels, quests and a journey the team wants to finish. 
+Unotag's gamified sales team app turns each salesperson's real incentive plan into levels, quests and gates, so progress in the game is progress on real targets and pay. Your team moves through seven levels, from Starter to Titan, with leaderboards refreshed from live sales data, plus contests and sprints. 
 
 Each salesperson's plan becomes a game: levels from Starter to Titan, quests for each incentive component, keys for each gate and a journey that upgrades from bicycle to scooter to car to aeroplane as targets fall. Contests and leaderboards add the team element. 
 

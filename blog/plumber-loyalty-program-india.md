@@ -1,6 +1,6 @@
 Title: Plumber Loyalty Program in India: The Complete 2026 Guide
 URL: https://unotags.com/blog/plumber-loyalty-program-india.html
-Updated: 2026-08-01
+Updated: 2026-12-16
 Summary: How CPVC, UPVC, sanitaryware and fittings brands run plumber loyalty programs in India — QR scan-to-earn, reward rates, enrolment, TDS 194R and more.
 
 Tax law update: since 1 April 2026, Section 194R is covered by Section 393(1), Table Sl. No. 8(iv) of the Income-tax Act, 2025. The 10% rate and ₹20,000 threshold are unchanged.
@@ -9,7 +9,7 @@ Influencer Loyalty
 
 # Plumber loyalty program in India: the complete guide 
 
-In plumbing, the person who chooses the brand is almost never the person who pays for it. A plumber writes the material list, the homeowner signs the cheque, and the counter bills whatever the list says. That single fact is why pipe, fitting and sanitaryware brands run plumber loyalty programs — and why the ones that treat it as a discount scheme fail while the ones that treat it as a trust programme compound for years. 
+A plumber loyalty program is a brand-run scheme that pays the plumber directly for scanning the QR on pipes, fittings and solvent cement he installs. Realistic rates in India are ₹2–10 per fitting and ₹10–30 per pipe length or solvent-cement tin. Budget 0.6–1.5% of channel revenue for rewards, plus TDS where Section 393 (formerly 194R) applies. 
 
 By [Mehul Jain](https://unotags.com/about.html), Co-founder & COO, Unotag · Updated 1 August 2026 
 

@@ -1,13 +1,13 @@
 Title: Retailer Loyalty Programs for FMCG Brands in India | Unotag
 URL: https://unotags.com/industries/fmcg.html
-Updated: 2026-11-10
+Updated: 2026-12-16
 Summary: Best retailer loyalty programs for FMCG companies — invoice incentives, kirana retailer engagement and more.
 
 High-velocity SKU programs 
 
 # 5 lakh kiranas. One platform. Zero spreadsheets. 
 
-FMCG channels move on volume, frequency and visibility. Unotag automates SKU-level retailer slabs, secondary sales tracking and merchandising audits across India's 13 million kirana stores. 
+Unotag helps FMCG brands run retailer loyalty programs that reach each eligible kirana directly, not only the distributor. Retailers see the scheme and their progress on the phone. Distributor claims are calculated from secondary invoices, so they settle faster, and your field team gets a daily incentive statement. 
 
 5L+
 

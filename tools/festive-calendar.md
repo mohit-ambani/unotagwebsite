@@ -1,13 +1,13 @@
 Title: Festive Scheme Calendar India: Festival Windows for Trade Schemes
 URL: https://unotags.com/tools/festive-calendar.html
-Updated: 2026-11-10
+Updated: 2026-12-16
 Summary: Free festive scheme calendar: region-wise festival windows across India with category opportunities and scheme-launch lead times for Diwali, Onam and more.
 
 Free tool 
 
 # Festive Scheme Calendar 
 
-When should your trade schemes launch? Pick a region and see the festival windows that matter, what sells in each, and how many weeks ahead to brief the channel. 
+Brief dealer pre-stocking schemes 6 to 8 weeks before a festival, launch retailer and influencer multipliers 3 to 4 weeks before, and start consumer offers 1 to 2 weeks before. Pick your region to see its festival windows and what sells in each. Dates are indicative, so confirm them before you lock a scheme. 
 
 Select region / state focus 
 

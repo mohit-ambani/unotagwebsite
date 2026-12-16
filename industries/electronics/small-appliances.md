@@ -1,13 +1,13 @@
 Title: Small Appliances Loyalty & Dealer Incentive Programs | Unotag
 URL: https://unotags.com/industries/electronics/small-appliances.html
-Updated: 2026-11-10
+Updated: 2026-12-16
 Summary: Channel loyalty programs for small appliances brands — QR code loyalty, dealer incentives and trade schemes engaging dealers.
 
 Electronics → Small Appliances 
 
 # Mixer-grinders, irons, water purifiers. 
 
-Counter-staff loyalty, SKU-level retailer push and demo-led programs in modern + general trade. 
+Unotag helps small appliance brands reward the counter salesperson who recommended the product, on sales verified by serial number or bill. Retailers earn through slabs set for each model. You can add product demos and festival campaigns across modern trade and general trade. 
 
 2.2L
 

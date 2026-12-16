@@ -1,13 +1,13 @@
 Title: QR Code Loyalty Programs Explained: Serialisation and Scanning
 URL: https://unotags.com/blog/qr-code-loyalty-programs-explained.html
-Updated: 2026-06-04
+Updated: 2026-12-16
 Summary: How QR code loyalty programs work end-to-end — serialisation at print, scan validation, anti-gaming, instant UPI rewards and the data layer brands gain.
 
 QR & Anti-Counterfeit 
 
 # QR code loyalty programs, explained end-to-end 
 
-A QR code on a pack turns every unit sold into a data point and every trade interaction into a rewardable moment. Here's the full machinery — from print-vendor serialisation to the 8-second UPI payout — and why QR has become the backbone of Indian channel loyalty. 
+A QR code loyalty program gives every pack a unique code that a retailer, mason or mechanic scans on WhatsApp to earn a reward. The platform checks the code, location, scan speed and KYC, then pays by UPI in roughly 8 seconds. Your brand sees which SKU sold, where and when. 
 
 ## Key takeaways
 

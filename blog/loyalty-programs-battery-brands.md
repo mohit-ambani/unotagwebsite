@@ -1,6 +1,6 @@
 Title: Loyalty Programs for Battery Brands: Retailers and Mechanics
 URL: https://unotags.com/blog/loyalty-programs-battery-brands.html
-Updated: 2026-07-21
+Updated: 2026-12-16
 Summary: Battery loyalty program design for India — automotive and inverter battery retailer schemes, QR warranty digitisation, exchange economics and more.
 
 Tax law update: since 1 April 2026, Section 194R is covered by Section 393(1), Table Sl. No. 8(iv) of the Income-tax Act, 2025. The 10% rate and ₹20,000 threshold are unchanged.
@@ -8,6 +8,8 @@ Tax law update: since 1 April 2026, Section 194R is covered by Section 393(1), T
 Industry Playbook 
 
 # Loyalty programs for battery brands: retailers, mechanics and warranty loops 
+
+A battery loyalty program works best when you build it on warranty registration. One QR scan can pay the retailer, register the customer, log the exchanged old battery and start the replacement-cycle clock. For inverter batteries, include the electrician, who usually declares the old battery dead and names its successor. 
 
 Batteries are the one trade product where everyone wants the serial number recorded — the warranty depends on it. That makes battery loyalty uniquely powerful: a single QR scan can pay the retailer, register the customer, log the exchanged old battery and start a replacement-cycle clock worth a sale three years later. This playbook covers the automotive and inverter battery channels in India, per-unit ₹ economics, exchange and scrap logistics, electrician influence and a full [digital warranty](https://unotags.com/solutions/digital-warranty-management.html)-anchored program blueprint. 
 

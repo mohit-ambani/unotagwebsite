@@ -1,6 +1,6 @@
 Title: Scan and Win QR Campaigns: Design, Odds, Legality and Results
 URL: https://unotags.com/blog/scan-and-win-qr-campaigns.html
-Updated: 2026-08-01
+Updated: 2026-12-16
 Summary: How scan-and-win QR campaigns work in India — prize structures, publishing odds, guaranteed floors, legal considerations and more.
 
 Tax law update: since 1 April 2026, Section 194R is covered by Section 393(1), Table Sl. No. 8(iv) of the Income-tax Act, 2025. The 10% rate and ₹20,000 threshold are unchanged.
@@ -9,7 +9,7 @@ Coupon Mechanics
 
 # Scan and win QR campaigns 
 
-Scan-and-win is the most emotionally effective QR mechanic available and the easiest to run badly. Done well it produces participation rates that a flat reward cannot buy at the same cost. Done badly it teaches an entire channel that your promotions are rigged, and that belief does not reverse. 
+A scan and win QR campaign gives every scanner a chance at a variable prize instead of a fixed reward. At the same average cost it gets more scans, provided you publish the odds, pay something on every scan and pay large wins fast. Typical trade participation is 55–80% of eligible units. 
 
 By [Mohit Ambani](https://unotags.com/about.html), Director & Co-founder, Unotag · Updated 1 August 2026 
 

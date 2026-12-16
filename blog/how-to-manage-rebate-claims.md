@@ -1,6 +1,6 @@
 Title: How to Manage Rebate Claims: Step-by-Step Process
 URL: https://unotags.com/blog/how-to-manage-rebate-claims.html
-Updated: 2026-09-08
+Updated: 2026-12-16
 Summary: A seven-step process to manage rebate claims from channel partners: agreement setup, accrual tracking and more.
 
 Tax law update: since 1 April 2026, Section 194R is covered by Section 393(1), Table Sl. No. 8(iv) of the Income-tax Act, 2025. The 10% rate and ₹20,000 threshold are unchanged.
@@ -9,7 +9,7 @@ How-To Guide
 
 # How to manage rebate claims, step by step 
 
-Rebate claims arrive as a WhatsApp photo of a spreadsheet, two months late, with invoices that may or may not exist. The finance team approves what it cannot check and rejects what it cannot understand, and neither the brand nor the partner trusts the number. This is the process that replaces that. 
+To manage rebate claims, write the agreement as clear rules, track accruals during the period, collect claims with invoice or DMS proof, and validate them automatically. Then resolve disputes with reasons, settle by credit note or UPI within a stated number of days, and keep an audit trail. 
 
 By [Mohit Ambani](https://unotags.com/about.html), Director & Co-founder, Unotag · Updated 8 September 2026 
 

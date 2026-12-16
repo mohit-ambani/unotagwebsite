@@ -1,13 +1,13 @@
 Title: How to Make a Plywood Incentive Program Successful
 URL: https://unotags.com/blog/how-to-make-plywood-incentive-program-successful.html
-Updated: 2026-10-14
+Updated: 2026-12-16
 Summary: Why plywood and laminate incentive programs stall after launch, the levers that keep carpenters scanning, the mistakes that waste budget.
 
 Growth 
 
 # How to make a plywood incentive program actually work 
 
-Launching a carpenter program is the easy part. The launch meet is full, the first month's scans look healthy, and by the fourth month most of the activity comes from a small group while the rest have stopped scanning. Whether a plywood program succeeds is decided in those months, by a handful of levers and a few avoidable mistakes. 
+To make a plywood incentive program successful, pay carpenters within minutes of a scan, reward premium grades clearly more than commercial ones, and include retailers so the counter supports the scheme. Review a small set of KPIs every month. Most programs stall because of slow payouts, flat rewards or an uninvolved counter. 
 
 By [Mehul Jain](https://unotags.com/about.html), Co-founder & COO, Unotag · Updated 14 October 2026 
 

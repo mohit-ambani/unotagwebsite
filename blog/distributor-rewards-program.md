@@ -1,6 +1,6 @@
 Title: Distributor Rewards Program: Complete Guide for India
 URL: https://unotags.com/blog/distributor-rewards-program.html
-Updated: 2026-09-08
+Updated: 2026-12-16
 Summary: What a distributor rewards program is, how it differs from dealer and retailer loyalty, the reward types that work for distributors in India.
 
 Tax law update: since 1 April 2026, Section 194R is covered by Section 393(1), Table Sl. No. 8(iv) of the Income-tax Act, 2025. The 10% rate and ₹20,000 threshold are unchanged.
@@ -9,7 +9,7 @@ Fundamentals
 
 # Distributor rewards program: the complete guide 
 
-A brand may have fifty thousand retailers and two hundred distributors. The two hundred move every unit the fifty thousand sell, hold the credit, and decide which of your SKUs get pushed this month. A distributor rewards program is how you shape that decision without giving away margin on the invoice. 
+A distributor rewards program pays your distributors for results beyond their invoice margin: growth on their base, range stocked, new outlets covered and verified secondary sales. Well-run programs in India return 0.4 to 1 percent of secondary value, usually as cash or credit notes on slabs, trips, gold or co-branded debit cards. 
 
 By [Mohit Ambani](https://unotags.com/about.html), Director & Co-founder, Unotag · Updated 8 September 2026 
 

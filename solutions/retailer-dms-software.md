@@ -1,13 +1,13 @@
 Title: Retailer DMS Software with Loyalty Built In
 URL: https://unotags.com/solutions/retailer-dms-software.html
-Updated: 2026-11-10
+Updated: 2026-12-16
 Summary: Retailer DMS software for Indian brands — outlet masters, ordering, secondary sales capture, scheme engine and loyalty in one stack.
 
 Distribution Management 
 
 # The DMS that retailers actually use. 
 
-Classic DMS dies at the last mile because retailers won't open another app. Unotag's WhatsApp-first DMS layer captures orders, secondary sales and outlet data — with loyalty rewards as the reason retailers participate. 
+Unotag's retailer DMS software captures orders, secondary sales and outlet data through WhatsApp, so retailers have no extra app to install. Loyalty rewards give them a reason to take part. Retailers reorder in two taps, and schemes run on the same verified data, with connectors for SAP, Oracle and Tally. 
 
 19k+
 

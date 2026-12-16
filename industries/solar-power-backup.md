@@ -1,13 +1,13 @@
 Title: Solar & Power Backup Channel Loyalty and Incentive Programs
 URL: https://unotags.com/industries/solar-power-backup.html
-Updated: 2026-11-10
+Updated: 2026-12-16
 Summary: Inverters, batteries and solar systems are chosen by the installer and the dealer, registered (or not) at installation, and serviced for years.
 
 Solar & Power Backup 
 
 # Channel programs for solar & power backup. 
 
-Inverters, batteries and solar systems are chosen by the installer and the dealer, registered (or not) at installation, and serviced for years. Unotag rewards the people who decide, registers every unit at installation and runs dealer schemes on real sales. 
+Unotag helps solar and power backup brands become the default fit for installers and dealers. Installers and electricians scan and earn, each serial scan registers the warranty at installation, and dealer schemes are calculated daily from invoices. The same serial numbers verify genuine units and trace them to the dealer. 
 
 What we solve
 

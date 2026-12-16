@@ -1,6 +1,6 @@
 Title: How to Create an Agrochemical and Fertilizer Incentive Program
 URL: https://unotags.com/blog/how-to-create-agrochemical-fertilizer-incentive-program.html
-Updated: 2026-10-14
+Updated: 2026-12-16
 Summary: A step-by-step guide to building an incentive program for agrochemical, seed and fertilizer brands: mapping distributors and agro-dealers.
 
 Tax law update: since 1 April 2026, Section 194R is covered by Section 393(1), Table Sl. No. 8(iv) of the Income-tax Act, 2025. The 10% rate and ₹20,000 threshold are unchanged.
@@ -9,7 +9,7 @@ Program Design
 
 # How to create an agrochemical and fertilizer incentive program 
 
-Agri input brands sell in two short windows a year, through distributors who carry season credit and agro-dealers who advise the farmer across the counter. An incentive program for this channel has to fit that calendar, prove what moved at each tier, and speak the dealer's language. This guide covers the setup, step by step. 
+To create an agrochemical or fertilizer incentive program, decide which distributors, agro-dealers and field staff to reward, build schemes around kharif and rabi, and choose how each tier proves its sales. Set slabs on last season's purchases, pair every volume scheme with a collection condition, and explain the rules before the season opens. 
 
 By [Mohit Ambani](https://unotags.com/about.html), Director & Co-founder, Unotag · Updated 14 October 2026 
 

@@ -1,6 +1,6 @@
 Title: Distributor Educational Package: What to Include
 URL: https://unotags.com/blog/distributor-educational-package.html
-Updated: 2026-09-08
+Updated: 2026-12-16
 Summary: What goes into a distributor educational package in India: product training, scheme rules, margin math, merchandising and more.
 
 Tax law update: since 1 April 2026, Section 194R is covered by Section 393(1), Table Sl. No. 8(iv) of the Income-tax Act, 2025. The 10% rate and ₹20,000 threshold are unchanged.
@@ -9,7 +9,7 @@ Program Design
 
 # Distributor educational package: what to include 
 
-A new distributor is appointed, stock is billed, and the field team moves on. Six months later the distributor's salesmen cannot explain your range, misquote the scheme and push the competitor's SKU because they understand it better. An educational package is the fix, and it is cheaper than the lost quarter. 
+A distributor educational package should include product training, scheme rules, margin math, merchandising standards, secondary-sales coaching and compliance. Deliver it as WhatsApp micro-lessons, short videos, quizzes and certification, not a one-day classroom, and pay points for completed modules so the distributor's salesmen finish them. 
 
 By [Abhay Singh](https://unotags.com/about.html), CTO, Unotag · Updated 8 September 2026 
 

@@ -1,6 +1,6 @@
 Title: Digital Scratch Cards vs Physical In-Pack Coupons
 URL: https://unotags.com/blog/digital-scratch-cards-vs-in-pack-coupons.html
-Updated: 2026-07-21
+Updated: 2026-12-16
 Summary: Digital scratch cards vs physical in-pack coupons for Indian trade promotions — per-unit cost maths and more.
 
 Tax law update: since 1 April 2026, Section 194R is covered by Section 393(1), Table Sl. No. 8(iv) of the Income-tax Act, 2025. The 10% rate and ₹20,000 threshold are unchanged.
@@ -8,6 +8,8 @@ Tax law update: since 1 April 2026, Section 194R is covered by Section 393(1), T
 Program Design 
 
 # Digital scratch cards vs physical in-pack coupons: the shift in trade promotions 
+
+Choose QR-based digital scratch cards over physical in-pack coupons for most trade promotions: they cost a fraction as much, have near-zero leakage and give you live data. Paper coupons are open to pilferage, counterfeiting and trade self-redemption, and typically settle in 45–90 days. If your channel still expects paper, move across through a hybrid phase. 
 
 For three decades the printed in-pack coupon — the slip inside the biscuit carton, the token under the paint-tin lid, the card in the wire coil — was how Indian brands paid the trade for pushing product. It leaked, it got counterfeited, and it told the brand nothing. The QR-based digital scratch card does the same job at a fraction of the cost, with near-zero leakage and a live data stream. Here is the full comparison — per-unit economics, fraud maths, data capture — and the hybrid transition path for brands whose channel still expects paper, built on the same rails as modern [QR-based trade programs](https://unotags.com/features/qr-programs.html). 
 

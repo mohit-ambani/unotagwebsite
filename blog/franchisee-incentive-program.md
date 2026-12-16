@@ -1,6 +1,6 @@
 Title: Franchisee Incentive Program: Metrics and Sample Structures
 URL: https://unotags.com/blog/franchisee-incentive-program.html
-Updated: 2026-10-04
+Updated: 2026-12-16
 Summary: How a franchisee incentive program differs from a dealer scheme: the royalty relationship, brand standards, same-store growth and more.
 
 Tax law update: since 1 April 2026, Section 194R is covered by Section 393(1), Table Sl. No. 8(iv) of the Income-tax Act, 2025. The 10% rate and ₹20,000 threshold are unchanged.
@@ -9,7 +9,7 @@ Program Design
 
 # Franchisee incentive program: what to pay for and how 
 
-A franchisee is not a dealer with a bigger signboard. The franchisee has invested in your format, pays you a royalty and carries your name over the door. An incentive scheme copied from the dealer channel misses most of what you need from that outlet. This guide sets out what is different and how to structure the payout. 
+A franchisee incentive program should pay for same-store sales growth, brand-standard audit scores, customer experience and sell-out of focus products. Pay on growth over the outlet's own base, release the payout only above a minimum audit score, and add a separate incentive for outlet staff. 
 
 By [Mehul Jain](https://unotags.com/about.html), Co-founder & COO, Unotag · Updated 4 October 2026 
 

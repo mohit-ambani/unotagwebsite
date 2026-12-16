@@ -1,13 +1,13 @@
 Title: Incentive SDK: Add Dealer Schemes to an Existing App
 URL: https://unotags.com/blog/incentive-sdk-for-existing-mobile-app.html
-Updated: 2026-10-04
+Updated: 2026-12-16
 Summary: A scheme and incentive SDK embeds scheme progress, incentive calculation and rewards inside a dealer or retailer app the brand already has.
 
 Platform 
 
 # Incentive SDK: adding dealer schemes to the app you already have 
 
-Many manufacturers have already won the hardest battle in channel technology: their dealers use the company's app to place orders and check the ledger. Asking those dealers to install a second app for schemes throws that away. An incentive SDK puts schemes, progress and rewards inside the app that is already on the phone. This page explains the pattern, the division of work, and the questions an IT head should ask before agreeing to it. 
+An incentive SDK is a module that adds dealer schemes, live progress, next targets, earnings and rewards to the app your dealers already use. Your app keeps login, ordering and ledger, while the scheme rules and calculation run on the incentive platform's servers. New schemes reach dealers without an app-store release. 
 
 By [Abhay Singh](https://unotags.com/about.html), CTO, Unotag · Updated 4 October 2026 
 

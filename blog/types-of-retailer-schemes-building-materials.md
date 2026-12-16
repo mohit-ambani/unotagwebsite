@@ -1,6 +1,6 @@
 Title: Types of Retailer Schemes for Cement & Building Materials Brands
 URL: https://unotags.com/blog/types-of-retailer-schemes-building-materials.html
-Updated: 2026-07-10
+Updated: 2026-12-16
 Summary: 12 retailer / sub-dealer scheme types for cement, steel, tiles and plywood brands in India — tonnage slabs, mason linkage, branded-shop conversion and more.
 
 Tax law update: since 1 April 2026, Section 194R is covered by Section 393(1), Table Sl. No. 8(iv) of the Income-tax Act, 2025. The 10% rate and ₹20,000 threshold are unchanged.
@@ -8,6 +8,8 @@ Tax law update: since 1 April 2026, Section 194R is covered by Section 393(1), T
 Retailer Schemes · Cement & Building Materials 
 
 # Types of retailer schemes for cement & building materials brands 
+
+The main retailer schemes for cement and building materials brands are tonnage slabs, mason linkage, branded-shop conversion and tile display showrooms. Match the scheme to the material: pay per bag or per tonne on cement, reward display space for tiles, and link counters to masons or carpenters who decide the brand. 
 
 Cement, steel, tiles and plywood share one truth: the counter's own margin is thin, the mason or carpenter decides the brand, and the tonnage moves through counters the company never bills directly. This guide maps every major [retailer scheme](https://unotags.com/solutions/retailer-schemes.html) type building-material brands run — tonnage slabs, mason linkage, branded-shop conversion, tiles display showrooms — with typical ₹ economics, when each works, and the gaming risks that quietly eat scheme budgets. 
 

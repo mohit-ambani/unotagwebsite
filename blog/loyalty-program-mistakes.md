@@ -1,6 +1,6 @@
 Title: 15 Mistakes That Kill Trade Loyalty Programs
 URL: https://unotags.com/blog/loyalty-program-mistakes.html
-Updated: 2026-07-21
+Updated: 2026-12-16
 Summary: The 15 mistakes that kill Indian trade loyalty programs — no pilot, unredeemable points, delayed payouts, mid-scheme rule changes and more.
 
 Tax law update: since 1 April 2026, Section 194R is covered by Section 393(1), Table Sl. No. 8(iv) of the Income-tax Act, 2025. The 10% rate and ₹20,000 threshold are unchanged.
@@ -8,6 +8,8 @@ Tax law update: since 1 April 2026, Section 194R is covered by Section 393(1), T
 Program Design 
 
 # 15 mistakes that kill trade loyalty programs 
+
+The mistakes that kill trade loyalty programs include launching across India without a pilot, offering points nobody can redeem and, worst of all, paying late. Most of the fifteen are avoidable at the design stage. Pilot in two or three districts for 8–12 weeks, keep redemption thresholds at ₹50–100 and pay in seconds to days. 
 
 Trade loyalty programs rarely die of one dramatic failure. They die of accumulated small betrayals — a payout that came late, a slab that changed quietly, points that bought nothing anyone wanted — until one day the scans stop and nobody can say exactly when the program lost the room. After watching programs live and die across paints, wires, cement, lubricants and FMCG, these are the fifteen killers we see again and again, each with its fix. Most of them are avoidable at the design stage — which is exactly what a disciplined approach to [launching a loyalty program](https://unotags.com/blog/how-to-launch-a-loyalty-program.html) is for. 
 

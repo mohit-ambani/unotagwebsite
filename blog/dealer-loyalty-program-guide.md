@@ -1,6 +1,6 @@
 Title: Dealer Loyalty Programs in India: Design, Slabs and Payouts
 URL: https://unotags.com/blog/dealer-loyalty-program-guide.html
-Updated: 2026-06-04
+Updated: 2026-12-16
 Summary: How to design dealer loyalty programs — slab structures, growth bonuses, quarterly settlements, credit-note vs UPI payouts.
 
 Tax law update: since 1 April 2026, Section 194R is covered by Section 393(1), Table Sl. No. 8(iv) of the Income-tax Act, 2025. The 10% rate and ₹20,000 threshold are unchanged.
@@ -9,7 +9,7 @@ Dealer Loyalty
 
 # Dealer loyalty programs: design, slabs and payouts that work 
 
-Dealers run businesses, not hobbies. A dealer loyalty program succeeds when it behaves like a transparent commercial agreement — clear slabs, visible progress, instant settlement — and fails the moment it feels like an opaque Excel scheme settled three months late. 
+A dealer loyalty program rewards dealers for purchase volume and business growth, using quarterly slabs, growth bonuses and product-mix multipliers settled through credit notes or UPI. Payouts typically run 0.5% to 2.5% of dealer billing. Set the top slab so about 30% of dealers can reach it, and show progress daily. 
 
 ## Key takeaways
 

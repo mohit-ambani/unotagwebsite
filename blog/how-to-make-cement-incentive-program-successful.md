@@ -1,13 +1,13 @@
 Title: How to Make a Cement Incentive Program Successful
 URL: https://unotags.com/blog/how-to-make-cement-incentive-program-successful.html
-Updated: 2026-10-14
+Updated: 2026-12-16
 Summary: Why cement incentive programs stall after launch and what fixes them: smoother lifting with milestone blocks, near-miss nudges, mason scan habits and more.
 
 Growth 
 
 # How to make a cement incentive program actually work 
 
-Most cement incentive programs launch well. The first month brings scans, dealers ask about the new slab, and the sales team talks about it in every visit. By the third month lifting is back to its old month-end pattern, mason scans have flattened and the scheme budget is being spent on dealers who would have bought anyway. The difference between a program that holds and one that fades is in a handful of levers. 
+To make a cement incentive program successful, show dealers their position every day, reward steady lifting through the month with milestone blocks, and pay masons quickly enough for scanning to become a habit. Measure incremental bags against a baseline. Late visibility, unreachable slabs and slow settlement cause most failures. 
 
 By [Mehul Jain](https://unotags.com/about.html), Co-founder & COO, Unotag · Updated 14 October 2026 
 

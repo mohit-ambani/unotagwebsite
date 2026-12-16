@@ -1,13 +1,13 @@
 Title: Plywood Dealer Strategy: Segmentation, Scheme Mix and Collections
 URL: https://unotags.com/blog/plywood-dealer-strategy.html
-Updated: 2026-10-14
+Updated: 2026-12-16
 Summary: A practical plywood and laminate dealer strategy for Indian brands: how the channel is structured, how to segment dealers by category mix and premium share.
 
 Industry Playbooks 
 
 # Plywood dealer strategy: segment, scheme, collect 
 
-A plywood brand's dealer network is not one network. Some dealers sell mostly commercial plywood to contractors, some are laminate galleries with a design-led showroom, and some are full-range stockists who also supply smaller retailers. Running the same circular for all of them pays some for what they would have done anyway and gives others nothing they can reach. 
+A plywood dealer strategy gives each dealer segment its own scheme mix. Use volume and growth schemes for full-range stockists, range and design schemes for laminate galleries, and premium-mix conditions where you want grade upgrades. Add collection or cash discount schemes everywhere, and pay only on collected or on-time invoices. 
 
 By [Abhay Singh](https://unotags.com/about.html), CTO, Unotag · Updated 14 October 2026 
 

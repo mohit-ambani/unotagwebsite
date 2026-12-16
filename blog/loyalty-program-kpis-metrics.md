@@ -1,6 +1,6 @@
 Title: Loyalty Program KPIs: The Metrics That Actually Matter
 URL: https://unotags.com/blog/loyalty-program-kpis-metrics.html
-Updated: 2026-07-21
+Updated: 2026-12-16
 Summary: Loyalty program KPIs for Indian channel programs — enrolment vs activation, 30-day active %, scan frequency, share-of-wallet lift and more.
 
 Tax law update: since 1 April 2026, Section 194R is covered by Section 393(1), Table Sl. No. 8(iv) of the Income-tax Act, 2025. The 10% rate and ₹20,000 threshold are unchanged.
@@ -8,6 +8,8 @@ Tax law update: since 1 April 2026, Section 194R is covered by Section 393(1), T
 Analytics 
 
 # Loyalty program KPIs: the metrics that actually matter 
+
+The loyalty program KPIs that matter are enrolment coverage, activation, frequency, share-of-wallet, incrementality and payback, in that order. Activation is the best early predictor: a healthy program sees 50–70% of enrolments scanning within 30 days. Do not celebrate registrations until first scans follow. 
 
 Most loyalty dashboards celebrate the wrong number. Registrations climb, the launch review applauds — and six months later nobody can say whether the program moved a single incremental carton. This guide sets out the metric ladder for channel programs — from enrolment through activation to incrementality and payback — with the realistic ranges Indian trade programs actually hit, and the dashboard cadence that keeps a [retailer loyalty program](https://unotags.com/solutions/retailer-loyalty-program.html) honest from war room to boardroom. 
 

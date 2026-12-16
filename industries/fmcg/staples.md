@@ -1,13 +1,13 @@
 Title: Staples Loyalty & Dealer Incentive Programs | Unotag
 URL: https://unotags.com/industries/fmcg/staples.html
-Updated: 2026-11-10
+Updated: 2026-12-16
 Summary: Channel loyalty programs for staples brands — QR code loyalty, dealer incentives and trade schemes engaging kirana stores.
 
 FMCG → Staples & Atta 
 
 # Atta, rice, pulses, oil — volume-driven. 
 
-Volume-tier programs for kirana, modern trade, and B2B HoReCa with weight-based slab logic. 
+Unotag helps atta, rice, pulses and edible oil brands run slabs based on weight, so price changes do not affect the scheme. Slabs are calculated from distributor invoices, and retailers and wholesalers see progress on the phone. Hotels, restaurants and caterers can place orders and track their volume commitments. 
 
 2.6L
 

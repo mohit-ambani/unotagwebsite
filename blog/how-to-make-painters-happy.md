@@ -1,6 +1,6 @@
 Title: How to Make Painters Happy: Beyond Per-Litre Points
 URL: https://unotags.com/blog/how-to-make-painters-happy.html
-Updated: 2026-07-21
+Updated: 2026-12-16
 Summary: What Indian painters really want from paint brands — daily-rate economics, the painter-to-contractor ladder, waterproofing skills, Diwali crunch and more.
 
 Tax law update: since 1 April 2026, Section 194R is covered by Section 393(1), Table Sl. No. 8(iv) of the Income-tax Act, 2025. The 10% rate and ₹20,000 threshold are unchanged.
@@ -8,6 +8,8 @@ Tax law update: since 1 April 2026, Section 194R is covered by Section 393(1), T
 Influencer Engagement 
 
 # How to make painters happy: beyond per-litre points 
+
+To make painters happy, offer what per-litre points do not: new skills, waterproofing above all, and support that fits their seasonal income and the dealer credit they work on. Points are now table stakes. Focus on the painter-contractor, who moves 300–800 litres a month in season and holds the customer relationship. 
 
 The paint industry invented the trade loyalty program in India, and every painter now carries two or three brand apps he barely distinguishes. Per-litre points have become table stakes — rate parity, not relationship. This guide is about what the points do not touch: the painter's brutal seasonality, his ladder from brush hand to contractor, the dealer khata that finances his working capital, and the benefits — waterproofing skills above all — that make one brand his brand. For the mechanics themselves, start with our [painter loyalty programs](https://unotags.com/blog/painter-loyalty-programs.html) guide. 
 

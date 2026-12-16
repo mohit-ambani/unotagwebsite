@@ -1,6 +1,6 @@
 Title: Electrician Coupons and Scratch Codes: What Works in India
 URL: https://unotags.com/blog/electrician-coupons-and-scratch-codes.html
-Updated: 2026-08-01
+Updated: 2026-12-16
 Summary: How electrician coupons work — in-coil scratch cards, under-wrapper codes, serialised QR coupons and digital scratch cards for wire, switch and MCB brands.
 
 Tax law update: since 1 April 2026, Section 194R is covered by Section 393(1), Table Sl. No. 8(iv) of the Income-tax Act, 2025. The 10% rate and ₹20,000 threshold are unchanged.
@@ -9,7 +9,7 @@ Coupon Mechanics
 
 # Electrician coupons and scratch codes: what actually works 
 
-Wire brands have been putting coupons inside coils for thirty years, and most of the design decisions in the category were made before smartphones existed. The mechanic still works — but the carrier, the placement and the reconciliation model all deserve rethinking, because in electrical goods the difference between a coupon the electrician gets and a coupon the counter gets is usually just three inches of packaging. 
+Electrician coupons work best as serialised QR codes placed where only the electrician can reach them, such as inside the coil core, on the wire sheath or inside the switch or MCB box. A code on the outer label is claimed at the counter. Serialised QR coupons redeem at 55–80%, against 25–45% for paper cards. 
 
 By [Abhay Singh](https://unotags.com/about.html), CTO, Unotag · Updated 1 August 2026 
 

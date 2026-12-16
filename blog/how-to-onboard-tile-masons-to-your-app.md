@@ -1,13 +1,13 @@
 Title: How to Onboard Tile Masons to Your App
 URL: https://unotags.com/blog/how-to-onboard-tile-masons-to-your-app.html
-Updated: 2026-10-14
+Updated: 2026-12-16
 Summary: How tile brands get tile masons and applicators onto their app or WhatsApp program: where to find them and more.
 
 Operations 
 
 # How to onboard tile masons to your app 
 
-Tile masons are a smaller, more skilled group than general masons, and they move from site to site with the same tools and often the same helpers. They tell homeowners which tiles lay flat, which adhesive to use and which brand gives trouble. Getting them onto a brand's app takes a reason to join beyond cash: training on new formats, recognition, and rewards that arrive the moment they scan. 
+To onboard tile masons, reach them through showroom dealers, sub-dealers, sites and training on large-format tiles, which is the strongest hook. Register them on WhatsApp with voice help in their language, and make the first box scan happen at site with an instant UPI reward. 
 
 By [Abhay Singh](https://unotags.com/about.html), CTO, Unotag · Updated 14 October 2026 
 

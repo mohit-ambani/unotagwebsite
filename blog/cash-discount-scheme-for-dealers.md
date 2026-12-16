@@ -1,13 +1,13 @@
 Title: Cash Discount Scheme for Dealers: Slabs and Calculation
 URL: https://unotags.com/blog/cash-discount-scheme-for-dealers.html
-Updated: 2026-10-04
+Updated: 2026-12-16
 Summary: How a cash discount scheme for dealers works: a per-unit or percentage benefit by days from billing to full payment, day slabs.
 
 Program Design 
 
 # Cash discount scheme for dealers: rules, day slabs and calculation 
 
-Cash discount is the oldest scheme in Indian trade and the one dealers argue about most. The rate is rarely the issue. The argument is about which invoice a payment was applied to and how the days were counted. This page sets out the rules that need to be written down and works one example to the rupee. 
+A cash discount scheme for dealers pays a fixed amount per unit, or a percentage of invoice value, for paying an invoice early. Count the days from billing to full payment, find the day slab, and apply its rate. On-account payments clear the oldest unpaid invoices first, and settlement is normally by credit note. 
 
 By [Mohit Ambani](https://unotags.com/about.html), Director & Co-founder, Unotag · Updated 4 October 2026 
 

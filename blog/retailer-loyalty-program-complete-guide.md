@@ -1,6 +1,6 @@
 Title: Retailer Loyalty Programs: Complete Guide for India (2026)
 URL: https://unotags.com/blog/retailer-loyalty-program-complete-guide.html
-Updated: 2026-06-04
+Updated: 2026-12-16
 Summary: What a retailer loyalty program is, how kiranas and counters earn via invoices and QR scans, which rewards work and more.
 
 Tax law update: since 1 April 2026, Section 194R is covered by Section 393(1), Table Sl. No. 8(iv) of the Income-tax Act, 2025. The 10% rate and ₹20,000 threshold are unchanged.
@@ -9,7 +9,7 @@ Retailer Loyalty
 
 # Retailer loyalty programs: the complete guide for Indian brands 
 
-In Indian general trade, the retailer decides which of five similar SKUs reaches the customer's hand. A retailer loyalty program converts that daily recommendation into a measurable, rewardable behaviour — and it is the single highest-ROI channel investment most brands can make. 
+A retailer loyalty program rewards kiranas, hardware stores, chemists and other outlets for stocking, displaying and selling your brand. Retailers earn points on verified invoices or QR scans and redeem them as UPI cash, vouchers or merchandise. Most Indian brands budget 1.5% to 3% of channel revenue. 
 
 ## Key takeaways
 

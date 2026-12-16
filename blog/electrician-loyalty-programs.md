@@ -1,13 +1,13 @@
 Title: Electrician Loyalty Programs for Wire and Cable Brands
 URL: https://unotags.com/blog/electrician-loyalty-programs.html
-Updated: 2026-06-04
+Updated: 2026-12-16
 Summary: Electrician loyalty program design for wires, cables, switchgear and lighting — coil QR rewards, counter-meet strategy, upsell training and instant UPI payouts.
 
 Influencer Loyalty 
 
 # Electrician loyalty programs: the wire behind the wall is his choice 
 
-The customer never sees the wire behind the wall — the electrician chooses it. Wires, cables, switches, MCBs and lighting brands win or lose at the electrician's recommendation, making electrician loyalty the core growth engine of the electrical category. 
+An electrician loyalty program rewards electricians for each wire coil, switch box or carton they scan. They scan the QR code on WhatsApp, earn instant UPI and move up through tiers. Set points by SKU value, pay more on premium lines, and reward the retail counter that sold the product too. 
 
 ## Program mechanics for electrical 
 

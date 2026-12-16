@@ -1,6 +1,6 @@
 Title: 18 Channel Incentive Program Examples With Real Numbers
 URL: https://unotags.com/blog/channel-incentive-program-examples.html
-Updated: 2026-08-01
+Updated: 2026-12-16
 Summary: Eighteen concrete channel incentive structures used by Indian manufacturers — slabs, growth-on-base, range width, launch bonuses, display and more.
 
 Tax law update: since 1 April 2026, Section 194R is covered by Section 393(1), Table Sl. No. 8(iv) of the Income-tax Act, 2025. The 10% rate and ₹20,000 threshold are unchanged.
@@ -9,7 +9,7 @@ Program Design
 
 # 18 channel incentive examples with real numbers 
 
-Principles are easy to agree with and hard to act on. These are eighteen structures actually running in Indian manufacturing, described concretely enough to copy — what the partner does, what triggers the payout, roughly what it pays, and the specific situation each one is for. 
+Common channel incentive examples include a monthly volume slab of 1% at ₹2 lakh rising to 2.5% at ₹10 lakh, 2–4% on growth over the same quarter last year, and ₹3,000–₹15,000 a quarter for stocking eight of ten focus SKUs. Most working programs combine three or four structures rather than relying on one. 
 
 By [Mehul Jain](https://unotags.com/about.html), Co-founder & COO, Unotag · Updated 1 August 2026 
 

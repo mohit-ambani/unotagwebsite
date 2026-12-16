@@ -1,13 +1,13 @@
 Title: Components Loyalty & Dealer Incentive Programs | Unotag
 URL: https://unotags.com/industries/electronics/components.html
-Updated: 2026-11-10
+Updated: 2026-12-16
 Summary: Channel loyalty programs for components brands — QR code loyalty, dealer incentives and trade schemes engaging dealers.
 
 Electronics → Electronic Components 
 
 # B2B components, switchgear, MCBs. 
 
-Distributor secondary sales tracking with engineer loyalty and panel-builder programs. 
+Unotag helps switchgear, MCB and component brands see what retailers and panel builders actually buy from distributors. Electricians and contractors earn on the products they scan. You can also run panel-builder agreements, engineer loyalty programs and project schemes, and check MCBs and RCCBs for counterfeits. 
 
 18K
 

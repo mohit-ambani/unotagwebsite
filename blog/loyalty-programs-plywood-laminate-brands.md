@@ -1,6 +1,6 @@
 Title: Loyalty Programs for Plywood and Laminate Brands
 URL: https://unotags.com/blog/loyalty-programs-plywood-laminate-brands.html
-Updated: 2026-07-21
+Updated: 2026-12-16
 Summary: Loyalty program design for plywood and laminate brands in India — dealer counters, carpenter and designer rewards, catalog-folder placement and more.
 
 Tax law update: since 1 April 2026, Section 194R is covered by Section 393(1), Table Sl. No. 8(iv) of the Income-tax Act, 2025. The 10% rate and ₹20,000 threshold are unchanged.
@@ -8,6 +8,8 @@ Tax law update: since 1 April 2026, Section 194R is covered by Section 393(1), T
 Industry Playbook 
 
 # Loyalty programs for plywood & laminate brands: dealers, carpenters and OEMs 
+
+A plywood and laminate loyalty program should cover three groups: the dealer counter, the carpenter and designer, and modular-furniture OEMs. Use tight percentage rewards on plywood, where dealer margins are 8–15%. Laminates carry 15–25% and can afford richer rewards tied to sample-folder placement. Sheet-level QR verifies sales at counters you do not bill. 
 
 Nobody buys a wardrobe by brand of plywood — they buy the carpenter's word. And nobody picks a laminate from a website — they pick from whichever sample folder lands in their hands first. Plywood and laminate loyalty is therefore a three-front campaign: the dealer counter, the carpenter and designer, and the fast-growing modular-furniture OEM segment — each with its own economics. This playbook covers all three, built on [sheet-level QR](https://unotags.com/features/qr-programs.html) and verified [influencer rewards](https://unotags.com/solutions/influencer-loyalty-program.html). 
 

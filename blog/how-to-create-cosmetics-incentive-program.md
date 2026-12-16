@@ -1,6 +1,6 @@
 Title: How to Create a Cosmetics Incentive Program for Counters
 URL: https://unotags.com/blog/how-to-create-cosmetics-incentive-program.html
-Updated: 2026-10-14
+Updated: 2026-12-16
 Summary: A setup guide for cosmetics and personal care incentive programs covering distributors, cosmetic counters and more.
 
 Tax law update: since 1 April 2026, Section 194R is covered by Section 393(1), Table Sl. No. 8(iv) of the Income-tax Act, 2025. The 10% rate and ₹20,000 threshold are unchanged.
@@ -9,7 +9,7 @@ Program Design
 
 # How to create a cosmetics incentive program 
 
-A cosmetics brand reaches its customer through several hands: the distributor who supplies general trade, the counter owner who decides what goes on the display, the beauty advisor who recommends a shade, and the salon professional who uses a product on a client and tells her where to buy it. Each needs a different reward on a different proof. A program designed for only one of them leaves the others choosing another brand. 
+To create a cosmetics incentive program, set one objective and one proof for each tier: distributor coverage, counter range, advisor sell-out and salon usage. Keep tester and promotional stock out of scheme calculations, combine cash with recognition in short-cycle schemes, and pilot in one city before you roll out. 
 
 By [Abhay Singh](https://unotags.com/about.html), CTO, Unotag · Updated 14 October 2026 
 

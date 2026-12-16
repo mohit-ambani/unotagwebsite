@@ -1,6 +1,6 @@
 Title: How to Create a Footwear Incentive Program for Dealers
 URL: https://unotags.com/blog/how-to-create-footwear-incentive-program.html
-Updated: 2026-10-14
+Updated: 2026-12-16
 Summary: A step-by-step guide for footwear brands to build a trade incentive program: wholesalers, multi-brand outlets and more.
 
 Tax law update: since 1 April 2026, Section 194R is covered by Section 393(1), Table Sl. No. 8(iv) of the Income-tax Act, 2025. The 10% rate and ₹20,000 threshold are unchanged.
@@ -9,7 +9,7 @@ Program Design
 
 # How to create a footwear incentive program 
 
-Footwear is bought in pairs, stocked in size runs and sold by a salesman who brings out the box. A store that has the style but not the customer's size loses the sale. A trade program for footwear has to reward the right size depth as much as the number of pairs, and it has to reach the salesman who decides which box to open. 
+To create a footwear incentive program, reward wholesalers and distributors on season bookings in pairs, outlets on purchases and complete size runs, and salesmen on each pair sold and verified by a QR code on the box. Net off returns of unsold sizes before payout, and plan around each region's seasons. 
 
 By [Abhay Singh](https://unotags.com/about.html), CTO, Unotag · Updated 14 October 2026 
 

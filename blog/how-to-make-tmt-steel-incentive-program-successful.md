@@ -1,13 +1,13 @@
 Title: How to Make a TMT Steel Incentive Program Successful
 URL: https://unotags.com/blog/how-to-make-tmt-steel-incentive-program-successful.html
-Updated: 2026-10-14
+Updated: 2026-12-16
 Summary: What keeps a TMT steel incentive program working after launch: tonnage visibility in volatile months, short-window schemes for price dips.
 
 Growth 
 
 # How to make a TMT steel incentive program hold up 
 
-A TMT program meets its first real test the first time prices fall sharply. Dealers stop lifting and wait for a lower rate, distributors chase collections, and the tonnage slab that looked reachable at launch now looks far away. Programs that survive these swings are built around a few levers, and they measure the right things when the market moves. 
+To make a TMT steel incentive program successful, show dealers their tonnage position daily, use short-window schemes to keep buying steady when prices dip, and tie payouts to collections. Pay fabricators and bar benders soon after each bundle-tag scan, and measure incremental tonnage rather than total scheme spend. 
 
 By [Abhay Singh](https://unotags.com/about.html), CTO, Unotag · Updated 14 October 2026 
 

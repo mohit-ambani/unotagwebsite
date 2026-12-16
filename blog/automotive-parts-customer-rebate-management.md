@@ -1,6 +1,6 @@
 Title: Automotive Parts Customer Rebate Management Guide
 URL: https://unotags.com/blog/automotive-parts-customer-rebate-management.html
-Updated: 2026-09-08
+Updated: 2026-12-16
 Summary: How aftermarket parts brands manage customer rebates across distributors, counter retailers and garages: rebate types by tier.
 
 Tax law update: since 1 April 2026, Section 194R is covered by Section 393(1), Table Sl. No. 8(iv) of the Income-tax Act, 2025. The 10% rate and ₹20,000 threshold are unchanged.
@@ -9,7 +9,7 @@ Industry
 
 # Automotive parts customer rebate management across the aftermarket 
 
-An aftermarket parts brand has three customers between the factory and the car, and each one can be rebated on something different. The distributor on volume and range, the counter on sell-out, the garage on fitment. Managing all three from one set of proof is the whole problem, and serialised parts have made it solvable. 
+Automotive parts customer rebate management means calculating, checking and settling rebates for distributors, counter retailers, and garages or mechanics. Distributors earn on primary value, range and growth, retailers on proven sell-out, and garages per part fitted. Serialised QR codes, returns-adjusted settlement and one ledger across the tiers address returns and duplicate proof. 
 
 By [Abhay Singh](https://unotags.com/about.html), CTO, Unotag · Updated 8 September 2026 
 

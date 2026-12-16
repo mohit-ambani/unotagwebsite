@@ -1,6 +1,6 @@
 Title: UPI Reward Payouts: The Engine Room of Indian Loyalty Programs
 URL: https://unotags.com/blog/upi-reward-payouts-guide.html
-Updated: 2026-07-21
+Updated: 2026-12-16
 Summary: How UPI reward payouts work in Indian loyalty programs — instant rails, name-match and PAN checks, failure handling, bank reconciliation and more.
 
 Tax law update: since 1 April 2026, Section 194R is covered by Section 393(1), Table Sl. No. 8(iv) of the Income-tax Act, 2025. The 10% rate and ₹20,000 threshold are unchanged.
@@ -8,6 +8,8 @@ Tax law update: since 1 April 2026, Section 194R is covered by Section 393(1), T
 Technology 
 
 # UPI reward payouts: the engine room of Indian loyalty programs 
+
+UPI reward payouts send a loyalty reward to a member's bank account within seconds of a verified scan, 24×7, at ₹1–3 per transaction. To run them well, match the UPI name to PAN, handle failed payments without paying twice, reconcile with the bank and deduct TDS under Section 393 (formerly 194R) where it applies. 
 
 Everything visible in a trade loyalty program — the QR scan, the scratch reveal, the leaderboard — is theatre compared to the machinery underneath: getting ₹27 into a retailer's bank account in eight seconds, ten thousand times a day, without paying mules, double-paying failures, or forgetting the taxman. This is the operator's guide to that machinery: rails, verification, retries, reconciliation, leakage, TDS and the voucher-vs-cash decision — the layer that makes or breaks every [QR scan-to-earn program](https://unotags.com/features/qr-programs.html). 
 

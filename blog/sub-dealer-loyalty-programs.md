@@ -1,13 +1,13 @@
 Title: Sub-Dealer Loyalty Programs: Reaching the Tier You Cannot See
 URL: https://unotags.com/blog/sub-dealer-loyalty-programs.html
-Updated: 2026-08-01
+Updated: 2026-12-16
 Summary: How Indian brands run loyalty programs for sub-dealers who buy through distributors — scan-based visibility, enrolment without invoices and more.
 
 Retailer Loyalty 
 
 # Sub-dealer loyalty programs: reaching the tier you cannot see 
 
-Most Indian brands can name their distributors and perhaps their top direct dealers. Below that sits the tier that actually meets the customer — thousands of sub-dealers buying through a distributor, invisible in the brand's invoicing, unknown by name, and collectively responsible for the majority of what gets sold. Reaching them is the highest-value unsolved problem in Indian channel management. 
+A sub-dealer loyalty program rewards counters that buy through your distributor and never appear in your invoices. You cannot run slabs on purchases you do not see, so use scan-based rewards and enrol shops by identity, location and GST where available. Reward the distributor too, since distributor conflict is the main risk. 
 
 By [Mohit Ambani](https://unotags.com/about.html), Director & Co-founder, Unotag · Updated 1 August 2026 
 

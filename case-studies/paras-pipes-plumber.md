@@ -1,13 +1,13 @@
 Title: Paras Pipes Case Study — Influencer Loyalty Program | Unotag
 URL: https://unotags.com/case-studies/paras-pipes-plumber.html
-Updated: 2026-06-05
+Updated: 2026-12-16
 Summary: How Unotag designed and ran a influencer loyalty program for plumbers & hardware counters in pipes & fittings — the full program architecture and more.
 
 Pipes & Fittings · Influencer Loyalty 
 
 # Paras Pipes: influencer loyalty for plumbers & hardware counters 
 
-Pipes vanish into walls and slabs — the brand choice is the plumber's alone, contested by no one once made, and invisible to the customer forever. Category economics concentrate in fittings: the brand that wins complete-system installs (pipes plus fittings plus solvents) wins the margin, while mixed-brand installs leak it. 
+Paras Pipes used Unotag to reward plumbers for installing its complete system, not just its pipes. Pipes, fittings and solvents scanned at one verified site earn a completion bonus. The hardware counter that supplied the products earns too, so it has a reason to keep recommending Paras. 
 
 ## The challenge 
 

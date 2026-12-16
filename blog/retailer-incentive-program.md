@@ -1,6 +1,6 @@
 Title: Retailer Incentive Program: Mechanics, Payouts and Budget
 URL: https://unotags.com/blog/retailer-incentive-program.html
-Updated: 2026-10-04
+Updated: 2026-12-16
 Summary: A retailer incentive program pays a retailer or sub-dealer for a defined result in a defined period.
 
 Tax law update: since 1 April 2026, Section 194R is covered by Section 393(1), Table Sl. No. 8(iv) of the Income-tax Act, 2025. The 10% rate and ₹20,000 threshold are unchanged.
@@ -9,7 +9,7 @@ Fundamentals
 
 # Retailer incentive program: the working guide 
 
-A retailer stocks eight brands in your category and recommends whichever is easiest to sell and best to stock. A retailer incentive program is how a manufacturer earns a place in that decision without cutting the price list. This guide covers what it is, the mechanics, the proof problem when the retailer buys through a distributor, and what it costs. 
+A retailer incentive program pays a retailer or sub-dealer a defined benefit for a result you can verify in a fixed period, such as a purchase slab, focus-product sales or a maintained display. Proof usually comes from a QR scan, an invoice or distributor billing data. Payment is by credit note, UPI, gift or points. 
 
 By [Mohit Ambani](https://unotags.com/about.html), Director & Co-founder, Unotag · Updated 4 October 2026 
 

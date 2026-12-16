@@ -1,13 +1,13 @@
 Title: AC and Appliance Installer Incentive Programs in India
 URL: https://unotags.com/blog/ac-appliance-installer-incentive-programs.html
-Updated: 2026-08-01
+Updated: 2026-12-16
 Summary: Designing installer incentives for air conditioner, water heater, chimney and appliance brands in India — season peaks, quality gates and more.
 
 Influencer Loyalty 
 
 # AC and appliance installer incentive programs in India 
 
-Air conditioning is the category where installer quality most visibly becomes brand reputation. The unit is identical in the box; the difference between a customer who recommends you and one who posts a complaint is copper run length, drainage slope, vacuum time and whether the installer bothered with the stabiliser conversation. All of which happen in a forty-minute window, in March, when he has six more jobs queued. 
+An AC and appliance installer incentive program should pay for documented installation quality, not just install counts, especially in the March–June peak. A flat per-install reward encourages skipped vacuum and leak tests, which become complaints later. Reward genuine accessories, install registration and AMC conversion too. 
 
 By [Mehul Jain](https://unotags.com/about.html), Co-founder & COO, Unotag · Updated 1 August 2026 
 

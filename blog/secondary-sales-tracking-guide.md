@@ -1,6 +1,6 @@
 Title: Secondary Sales Tracking: See What Dealers Actually Sell
 URL: https://unotags.com/blog/secondary-sales-tracking-guide.html
-Updated: 2026-07-21
+Updated: 2026-12-16
 Summary: Secondary sales tracking methods compared — DMS, retailer ordering apps, invoice OCR, QR scan streams and field audits.
 
 Tax law update: since 1 April 2026, Section 194R is covered by Section 393(1), Table Sl. No. 8(iv) of the Income-tax Act, 2025. The 10% rate and ₹20,000 threshold are unchanged.
@@ -8,6 +8,8 @@ Tax law update: since 1 April 2026, Section 194R is covered by Section 393(1), T
 Analytics 
 
 # Secondary sales tracking: how brands see what dealers actually sell 
+
+You can track secondary sales in five ways: DMS, retailer ordering apps, invoice OCR, QR scan streams and field audits. QR scans cost roughly ₹0.10–0.30 per unit and are the closest live proxy for sell-through by SKU and pincode. Settling schemes on verified movement instead of claims cuts 15–30% leakage. 
 
 Every Indian brand knows its primary number to the rupee — it is on its own invoices. What distributors and dealers sell onward, to whom, and whether it moved off the shelf at all, is a different story: reconstructed from claims, phone calls and month-end gut feel. This guide compares the five real methods of secondary sales tracking — DMS, retailer ordering apps, invoice OCR, [QR scan streams](https://unotags.com/blog/qr-code-loyalty-programs-explained.html) and field audits — with their accuracy and cost trade-offs, and shows how the data pays for itself in planning, scheme settlement and fraud detection. 
 

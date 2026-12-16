@@ -1,13 +1,13 @@
 Title: Coupon Fraud in Trade Schemes: Patterns and Controls
 URL: https://unotags.com/blog/coupon-fraud-in-trade-schemes.html
-Updated: 2026-08-01
+Updated: 2026-12-16
 Summary: The recurring coupon fraud patterns in Indian trade schemes — pre-sale harvesting, code sharing, sequential guessing and more.
 
 Risk & Fraud 
 
 # Coupon fraud in trade schemes: patterns, controls, and what leakage to accept 
 
-Every trade coupon scheme leaks. The useful questions are how much, through which specific mechanism, and whether the control you are about to add costs more in blocked honest members than it saves. Brands that skip that third question end up with a program that is technically secure and commercially dead. 
+To control coupon fraud in trade schemes, put the code where nobody can reach it before the pack is opened, and use single-use, non-sequential codes. Set an acceptable leakage rate before launch, typically 3–8% of the pool. Hold suspicious rewards for review instead of blocking members, because wrongful blocks cost more than fraud. 
 
 By [Abhay Singh](https://unotags.com/about.html), CTO, Unotag · Updated 1 August 2026 
 

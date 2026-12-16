@@ -1,6 +1,6 @@
 Title: Build vs Buy a Channel Loyalty Platform
 URL: https://unotags.com/blog/build-vs-buy-channel-loyalty-platform.html
-Updated: 2026-09-05
+Updated: 2026-12-16
 Summary: What it really takes to build a channel loyalty platform in-house — QR serialisation, ledger, payouts, 194R and more.
 
 Tax law update: since 1 April 2026, Section 194R is covered by Section 393(1), Table Sl. No. 8(iv) of the Income-tax Act, 2025. The 10% rate and ₹20,000 threshold are unchanged.
@@ -9,7 +9,7 @@ Technology
 
 # Build or buy a channel loyalty platform? 
 
-The first quote from a development agency for a loyalty app usually looks cheaper than a year of platform subscription. Eighteen months later the comparison is different. This is the honest version of the build-versus-buy question for Indian channel programs, including the cases where building wins. 
+Buy a channel loyalty platform if you are like most Indian manufacturers, because it is cheaper and faster than building one. The app with points is less than a fifth of the system. Build only if loyalty is a core product, you have a permanent engineering team, or the program is small enough for spreadsheets. 
 
 By [Abhay Singh](https://unotags.com/about.html), CTO, Unotag · Updated 5 September 2026 
 

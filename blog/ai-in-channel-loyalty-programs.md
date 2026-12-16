@@ -1,13 +1,13 @@
 Title: AI in Channel Loyalty Programs: What It Actually Does Today
 URL: https://unotags.com/blog/ai-in-channel-loyalty-programs.html
-Updated: 2026-09-05
+Updated: 2026-12-16
 Summary: Where AI genuinely changes a channel loyalty program right now — multilingual voice and chat support for members, scheme drafting and what-if simulation.
 
 Technology 
 
 # AI in channel loyalty programs: what it does today 
 
-Every platform now has an AI slide. This page is the version without the slide: the five places where AI is doing real work in Indian channel programs this year, what each one needs to be true, and the places where it is still a demo. 
+AI does five jobs in Indian channel loyalty programs today: it answers members by voice and chat in their language, drafts and simulates schemes, detects fraud patterns, checks products from a photo, and decides whom to nudge and when. It does not yet reliably replace field visits or judge whether your objective was right. 
 
 By [Abhay Singh](https://unotags.com/about.html), CTO, Unotag · Updated 5 September 2026 
 

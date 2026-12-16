@@ -1,13 +1,13 @@
 Title: Adhesives Dealer Strategy: Distributors and Range Schemes
 URL: https://unotags.com/blog/adhesives-dealer-strategy.html
-Updated: 2026-10-14
+Updated: 2026-12-16
 Summary: A distributor and dealer strategy for tile adhesive, wood adhesive and waterproofing brands in India: channel structure across tile and more.
 
 Industry Playbooks 
 
 # Adhesives dealer strategy: range, season, collection 
 
-Adhesives and waterproofing reach the market through distributors who supply three very different counters: tile showrooms, paint shops and hardware stores. Each counter sells a different part of the range to a different applicator. A distributor strategy that only looks at total tonnage misses which counters are actually carrying the products that matter. 
+An adhesives dealer strategy segments distributors and dealers by the counters they serve, whether tile, paint or hardware, and by range depth. Run volume schemes with a range condition, add pre-monsoon waterproofing and tile-season pushes, and capture secondary sales so you can see which retailers carry which products. 
 
 By [Mehul Jain](https://unotags.com/about.html), Co-founder & COO, Unotag · Updated 14 October 2026 
 

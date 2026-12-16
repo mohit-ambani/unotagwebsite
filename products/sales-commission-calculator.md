@@ -1,13 +1,13 @@
 Title: Sales Team Commission Calculator Software
 URL: https://unotags.com/products/sales-commission-calculator.html
-Updated: 2026-11-10
+Updated: 2026-12-16
 Summary: Gates on target, premium mix and beat adherence; slabs on sales; product pushes and new business; manager roll-ups.
 
 [Home](https://unotags.com/index.html) / [Products](https://unotags.com/products/index.html) / Sales Team Commission Calculator Sales team · Field sales, area managers and state heads 
 
 # Sales Team Commission Calculator 
 
-Commissions and incentives every salesperson can check, invoice by invoice. 
+Unotag's sales team commission calculator gives every salesperson a live statement of commissions and incentives they can check invoice by invoice. It applies your gates, slabs and bonuses, credits each invoice to whoever owned the customer on the invoice date, and rolls results up to managers. 
 
 Gates on target, premium mix and beat adherence; slabs on sales; product pushes and new business; manager roll-ups. Every invoice is credited to the salesperson who owned the customer on the invoice date, and every salesperson gets a live statement and calculator. 
 

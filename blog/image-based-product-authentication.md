@@ -1,13 +1,13 @@
 Title: Image-Based Product Authentication: Spot Fakes From Photos
 URL: https://unotags.com/blog/image-based-product-authentication.html
-Updated: 2026-08-01
+Updated: 2026-12-16
 Summary: How brands authenticate products from photographs alone — learning a tolerance envelope from genuine samples, geometry and colour measurement, VLM comparison.
 
 Brand Protection 
 
 # Image-based product authentication 
 
-The premise sounds too good: photograph a suspect pack, get a verdict, change nothing about your packaging. It genuinely works — but only if the system is built on the right idea about what genuine means, and only if the photograph is good enough to measure. Both of those deserve explaining, because they are where implementations succeed or fail. 
+Image-based product authentication spots fakes by comparing a photo of a suspect pack with a model built from photos of genuine units. It needs no code, label or packaging change, and works on stock already in the market. Expect to supply 20–50 genuine units per SKU, and to need clear photos without blur or glare. 
 
 By [Abhay Singh](https://unotags.com/about.html), CTO, Unotag · Updated 1 August 2026 
 

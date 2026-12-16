@@ -1,13 +1,13 @@
 Title: Anti-Counterfeit QR Codes: How They Work
 URL: https://unotags.com/blog/anti-counterfeit-qr-code.html
-Updated: 2026-09-08
+Updated: 2026-12-16
 Summary: An anti-counterfeit QR code is serialised, one per unit, and checked against a database that remembers every scan.
 
 Brand Protection 
 
 # Anti-counterfeit QR codes: how they work and how to print them 
 
-A QR code on a pack is not, by itself, anti-counterfeit. The same square that opens your website can be photocopied a million times. What makes a QR anti-counterfeit is what sits behind it: one unique code per unit, a database that remembers every scan, and rules that notice when the same code turns up twice. This page is the practical version. 
+An anti-counterfeit QR code is unique to one product unit and linked to a record of every scan. When a buyer scans it, the system confirms the code was issued and flags copies that appear in different places or too often. In India, printing costs roughly ₹0.05 to ₹0.80 per unit. 
 
 By [Mehul Jain](https://unotags.com/about.html), Co-founder & COO, Unotag · Updated 8 September 2026 
 

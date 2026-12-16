@@ -1,13 +1,13 @@
 Title: How to Make a Hardware Fittings Incentive Program Successful
 URL: https://unotags.com/blog/how-to-make-hardware-fittings-incentive-program-successful.html
-Updated: 2026-10-14
+Updated: 2026-12-16
 Summary: The levers that make door, window and lock incentive programs work with carpenters and aluminium fabricators, the mistakes that waste budget in hardware.
 
 Growth 
 
 # Making a hardware fittings program work past launch 
 
-Hardware fittings programs have a particular shape. A carpenter fits one lock set and a few hinges per door; a fabricator installs window kits in batches when a building's windows go in. Scans are small and frequent for one audience and lumpy for the other, and the counter holds look-alike stock that costs the retailer less. What works in other categories needs adjusting here. 
+To make a hardware fittings incentive program successful, pay carpenters and fabricators instantly per pack, and use the same scan to prove the product is genuine. Give bonuses on higher-value families such as locks and window systems, and train fitters on new products, which matters more here than in most categories. 
 
 By [Mehul Jain](https://unotags.com/about.html), Co-founder & COO, Unotag · Updated 14 October 2026 
 

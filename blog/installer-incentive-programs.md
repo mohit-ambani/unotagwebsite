@@ -1,13 +1,13 @@
 Title: Installer Incentive Programs: Reward the People Who Fit
 URL: https://unotags.com/blog/installer-incentive-programs.html
-Updated: 2026-08-01
+Updated: 2026-12-16
 Summary: How installer incentive programs work in India across AC, water heaters, solar, modular kitchens, tiles and more.
 
 Influencer Loyalty 
 
 # Installer incentive programs: rewarding the people who fit your product 
 
-An installer sits at a strange point in the value chain: he rarely chooses the brand, but he almost entirely controls whether that brand works. A badly fitted air conditioner, a wrongly earthed geyser or a solar array on the wrong azimuth becomes your warranty claim, your service cost and your one-star review. Which is why installer incentive programs are usually justified on the service line rather than the marketing line — and why they are designed differently from electrician or plumber schemes. 
+An installer incentive program rewards a completed, verified installation, not a purchase. Typical rates are ₹150–600 per registered appliance install, ₹500–3,000 for solar and large systems, and ₹75–300 for fittings. The return comes from fewer warranty claims and lower service costs as much as brand preference, and each registration tells you who owns your product. 
 
 By [Mohit Ambani](https://unotags.com/about.html), Director & Co-founder, Unotag · Updated 1 August 2026 
 

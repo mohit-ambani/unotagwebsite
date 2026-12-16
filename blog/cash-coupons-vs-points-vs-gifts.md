@@ -1,6 +1,6 @@
 Title: Cash vs Coupons vs Points vs Gifts: Which Reward Works?
 URL: https://unotags.com/blog/cash-coupons-vs-points-vs-gifts.html
-Updated: 2026-08-01
+Updated: 2026-12-16
 Summary: How to choose between instant cash, coupons, points and gifts in Indian channel loyalty programs — behavioural effects, cost of breakage and more.
 
 Tax law update: since 1 April 2026, Section 194R is covered by Section 393(1), Table Sl. No. 8(iv) of the Income-tax Act, 2025. The 10% rate and ₹20,000 threshold are unchanged.
@@ -9,7 +9,7 @@ Program Design
 
 # Cash, coupons, points or gifts: choosing the reward currency 
 
-The reward currency decision looks like a finance question and is actually a behavioural one. Cash maximises participation and minimises attachment. Points create switching costs and administrative burden. Gifts are remembered and resented in roughly equal measure depending on execution. Most programs need three of the four, allocated by tier and by what each is genuinely good at. 
+Choose instant UPI cash for enrolment and first-year engagement, points for long-term retention, coupons for launches and festive pushes, and gifts for milestones and annual recognition. The deciding difference is switching cost: cash is spent and forgotten, while points give a member a reason to return. Most programs need three of the four. 
 
 By [Mehul Jain](https://unotags.com/about.html), Co-founder & COO, Unotag · Updated 1 August 2026 
 

@@ -1,13 +1,13 @@
 Title: Feet on Street (FOS) Incentive Program: Metrics and Plan
 URL: https://unotags.com/blog/feet-on-street-incentive-program.html
-Updated: 2026-10-04
+Updated: 2026-12-16
 Summary: How to design a feet on street incentive for field sales staff, promoters, merchandisers and agency staff.
 
 Program Design 
 
 # Feet on street incentive programs for field sales teams 
 
-The people who walk the market for your brand are often the least supervised and the most frequently replaced part of the sales force. An incentive plan for them has to do two jobs: reward the right work, and be sure the work happened. This guide covers both. 
+A feet on street (FOS) incentive program pays field sales staff, promoters, merchandisers and agency staff for verified field work and its results. Combine inputs, such as geo-tagged visits, with outputs, such as delivered orders and new outlets. Keep the rule to one sentence and pay daily or weekly, usually by UPI. 
 
 By [Abhay Singh](https://unotags.com/about.html), CTO, Unotag · Updated 4 October 2026 
 

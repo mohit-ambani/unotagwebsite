@@ -1,6 +1,6 @@
 Title: Diwali Gifts for Dealers and Channel Partners: Ideas
 URL: https://unotags.com/blog/diwali-corporate-gifting-channel-partners.html
-Updated: 2026-07-21
+Updated: 2026-12-16
 Summary: The Diwali gifting playbook for Indian channel partners — who expects what by tier, budget norms in ₹, 10,000-counter logistics and more.
 
 Tax law update: since 1 April 2026, Section 194R is covered by Section 393(1), Table Sl. No. 8(iv) of the Income-tax Act, 2025. The 10% rate and ₹20,000 threshold are unchanged.
@@ -8,6 +8,8 @@ Tax law update: since 1 April 2026, Section 194R is covered by Section 393(1), T
 Festive Programs 
 
 # Diwali gifting for channel partners: from dry fruits to digital gold 
+
+Choose Diwali gifts for dealers and channel partners by tier. Distributors and super-stockists typically expect gifts worth ₹5,000–25,000, with silver articles such as coins, pooja thalis and dinnerware as the standard. Digital gold and other digital gifts can ease delivery at 10,000-counter scale. Never downgrade quietly, because the market discusses a cheaper gift for months. 
 
 In Indian trade, the Diwali gift is not marketing — it is protocol. The hamper that arrives at the dealer's counter in the last week before Lakshmi Puja is read, compared with three other brands' hampers the same afternoon, and remembered for a year. Done well, gifting compounds the goodwill your [festive trade schemes](https://unotags.com/blog/festive-trade-schemes-india.html) build; done thoughtlessly, it quietly tells your best partners what you really think of them. Here is the full institution — who expects what by tier, what it costs, how to deliver at 10,000-counter scale, where digital beats physical, and what the taxman says. 
 

@@ -1,6 +1,6 @@
 Title: Loyalty Program Fraud: How Brands Get Gamed and How to Stop It
 URL: https://unotags.com/blog/loyalty-program-fraud-prevention.html
-Updated: 2026-07-21
+Updated: 2026-12-16
 Summary: The complete taxonomy of trade loyalty fraud in India — dealer bulk scanning, code harvesting, mule UPI handles and more.
 
 Tax law update: since 1 April 2026, Section 194R is covered by Section 393(1), Table Sl. No. 8(iv) of the Income-tax Act, 2025. The 10% rate and ₹20,000 threshold are unchanged.
@@ -8,6 +8,8 @@ Tax law update: since 1 April 2026, Section 194R is covered by Section 393(1), T
 Fraud & Controls 
 
 # Loyalty program fraud: how brands get gamed and how to stop it 
+
+Loyalty program fraud usually comes from a channel partner using a control gap you left open, such as a dealer bulk-scanning coils. You stop it with layered controls on reward values, code placement and payout identity. Programs without them see 10% or more leakage, while the same budget with layered controls sees 1–4% flagged volume. 
 
 Every rupee a trade scheme puts on the table attracts two audiences: the retailers and influencers you built it for, and a smaller crowd working out how to take the money without moving the product. Fraud is not a reason to avoid [trade schemes](https://unotags.com/solutions/retailer-schemes.html) — brands that run them well hold leakage to low single digits — but it is a design discipline, not an afterthought. This is the full taxonomy of how Indian channel programs get gamed, the signals that expose each attack, and the layered controls that keep budgets honest without punishing genuine users. 
 

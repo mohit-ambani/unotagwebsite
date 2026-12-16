@@ -1,13 +1,13 @@
 Title: Consumer Reward Programs & Promotions — Scratch, Win, Cashback
 URL: https://unotags.com/solutions/consumer-promotions.html
-Updated: 2026-11-10
+Updated: 2026-12-16
 Summary: Consumer reward programs and promotions — QR scratch-and-win, instant cashback, scan-to-win contests and UGC campaigns.
 
 Consumer Promotions 
 
 # On-pack promotions that capture the customer. 
 
-Scratch cards, scan-to-win, instant cashback — consumer promotions that don't just spike sales but capture verified customer data brands selling through distribution never had. 
+Unotag runs consumer reward programs through QR codes on the pack, with scratch cards, scan-to-win contests and instant UPI cashback. Buyers get their reward in seconds without a claim form. Each OTP-verified scan gives your brand a consented customer record that you can use for warranty, CRM and repeat-purchase campaigns. 
 
 15–40%
 

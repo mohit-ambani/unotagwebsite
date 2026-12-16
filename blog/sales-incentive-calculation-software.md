@@ -1,13 +1,13 @@
 Title: Sales Incentive Calculation Software: Gates and Slabs
 URL: https://unotags.com/blog/sales-incentive-calculation-software.html
-Updated: 2026-10-14
+Updated: 2026-12-16
 Summary: How to calculate incentives for a field sales team selling to dealers and retailers: attributing invoices to the right salesperson, qualifying gates and more.
 
 Operations 
 
 # Sales incentive calculation, without the spreadsheet 
 
-A field sales incentive plan in a channel business is rarely a simple commission. It has a gate (no payout below 85 percent of target), a premium-mix condition, a product the company is pushing this quarter, a beat-adherence rule and a different plan for area managers. Calculated in Excel after the quarter, it produces disputes about which invoices belonged to whom and leaves the salesperson guessing all quarter about what he will earn. 
+Sales incentive calculation software credits each invoice to the salesperson responsible on the invoice date, checks the plan's gates, applies slabs and bonuses, and rolls results up to managers. Each salesperson gets a statement showing the invoices behind every rupee, so there is less to dispute. 
 
 By [Abhay Singh](https://unotags.com/about.html), CTO, Unotag · Updated 14 October 2026 
 

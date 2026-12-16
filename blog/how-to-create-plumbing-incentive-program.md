@@ -1,6 +1,6 @@
 Title: How to Create a Plumbing Incentive Program for Plumbers
 URL: https://unotags.com/blog/how-to-create-plumbing-incentive-program.html
-Updated: 2026-10-14
+Updated: 2026-12-16
 Summary: A step-by-step guide for pipe, fitting, CPVC, UPVC, tank and tap brands in India to create a plumbing incentive program: who to reward and more.
 
 Tax law update: since 1 April 2026, Section 194R is covered by Section 393(1), Table Sl. No. 8(iv) of the Income-tax Act, 2025. The 10% rate and ₹20,000 threshold are unchanged.
@@ -9,7 +9,7 @@ Program Design
 
 # How to create a plumbing incentive program 
 
-In plumbing, the plumber decides the brand of pipe and fitting on most residential jobs, the retailer decides what is on the shelf when he walks in, and the dealer decides how deep the range runs in a town. An incentive program has to reach all three without paying twice for the same sale. 
+To create a plumbing incentive program, put a unique QR code on each pipe length, fitting pack, tank or tap and pay plumbers by UPI when they scan it. Set higher rewards for fittings and push products. Run retailer and dealer schemes alongside, based on invoices and bill photos. 
 
 By [Abhay Singh](https://unotags.com/about.html), CTO, Unotag · Updated 14 October 2026 
 

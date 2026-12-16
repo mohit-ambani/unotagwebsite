@@ -1,6 +1,6 @@
 Title: Electrician and Plumber Loyalty Apps in India
 URL: https://unotags.com/blog/electrician-plumber-loyalty-app-india.html
-Updated: 2026-08-01
+Updated: 2026-12-16
 Summary: What an electrician or plumber loyalty app must actually deliver in India — WhatsApp-first onboarding, offline scanning, instant UPI and more.
 
 Tax law update: since 1 April 2026, Section 194R is covered by Section 393(1), Table Sl. No. 8(iv) of the Income-tax Act, 2025. The 10% rate and ₹20,000 threshold are unchanged.
@@ -9,7 +9,7 @@ Technology
 
 # Electrician and plumber loyalty apps: what they actually need to do 
 
-Brands keep commissioning beautiful apps for tradesmen and then discovering that a third of members never install one, and half of those who do uninstall it inside two months to free up storage. The apps that work in this trade are not the feature-rich ones. They are the ones that assume a ₹7,000 phone, an unstable 4G connection, a user who reads slowly in his second language, and a man standing on a ladder with one free hand. 
+An electrician or plumber loyalty app needs to work on a ₹7,000 phone, scan offline and sync later, use the member's own language, and show every scan, rupee and deduction. Make WhatsApp the main way in, and offer the native app as an upgrade for engaged users, because a third of members never install one. 
 
 By [Abhay Singh](https://unotags.com/about.html), CTO, Unotag · Updated 1 August 2026 
 

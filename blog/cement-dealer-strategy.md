@@ -1,13 +1,13 @@
 Title: Cement Dealer Strategy: Segmentation, Scheme Mix and Focus Lists
 URL: https://unotags.com/blog/cement-dealer-strategy.html
-Updated: 2026-10-14
+Updated: 2026-12-16
 Summary: A practical cement dealer strategy for sales heads: how the cement channel is structured, how to segment dealers by volume, growth and payment behaviour.
 
 Industry Playbooks 
 
 # A cement dealer strategy built on segments, schemes and collections 
 
-Every cement brand has a few large dealers who carry a district, a long list of mid-sized dealers who swing between brands, and a tail of small dealers who buy irregularly and pay late. One circular for all of them pays the large dealers for volume they would have lifted anyway and does little for the rest. A dealer strategy starts by treating these groups differently. 
+A cement dealer strategy segments dealers by volume, growth and payment behaviour. Use growth and share schemes for large dealers, slab and milestone schemes for mid-sized dealers, and new-dealer or short-window schemes for small ones. Tie every volume scheme to a collection or cash discount condition. 
 
 By [Abhay Singh](https://unotags.com/about.html), CTO, Unotag · Updated 14 October 2026 
 

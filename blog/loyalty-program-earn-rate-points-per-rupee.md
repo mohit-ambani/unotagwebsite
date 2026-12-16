@@ -1,13 +1,13 @@
 Title: Loyalty Program Earn Rate: How Many Points Per Rupee?
 URL: https://unotags.com/blog/loyalty-program-earn-rate-points-per-rupee.html
-Updated: 2026-09-05
+Updated: 2026-12-16
 Summary: The earn rate is the single number members remember. How to set reward value as a percentage of purchase.
 
 Program Design 
 
 # How many points per rupee? 
 
-A member will not read your scheme document. They will remember one number: what a bag, a coil or a box is worth to them. Set that number well and the program runs itself; set it carelessly and the finance team discovers the problem when the redemption bill arrives. 
+Set your loyalty program earn rate so rewards are worth 1 to 3 percent of purchase value for retailers and dealers, or ₹5 to ₹100 per unit for trade influencers. Keep the conversion simple, usually 1 point = ₹1. At ₹1 a point, a 2 percent reward is 2 points per ₹100. 
 
 By [Mohit Ambani](https://unotags.com/about.html), Director & Co-founder, Unotag · Updated 5 September 2026 
 

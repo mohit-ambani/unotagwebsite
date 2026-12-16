@@ -1,6 +1,6 @@
 Title: How to Communicate Trade Schemes to Retailers
 URL: https://unotags.com/blog/trade-scheme-communication-plan.html
-Updated: 2026-07-21
+Updated: 2026-12-16
 Summary: Why 40–60% of the trade never hears your scheme correctly — and the communication plan that fixes it: WhatsApp cadence, vernacular scripts and more.
 
 Tax law update: since 1 April 2026, Section 194R is covered by Section 393(1), Table Sl. No. 8(iv) of the Income-tax Act, 2025. The 10% rate and ₹20,000 threshold are unchanged.
@@ -8,6 +8,8 @@ Tax law update: since 1 April 2026, Section 194R is covered by Section 393(1), T
 Engagement 
 
 # How to communicate trade schemes so retailers actually participate 
+
+Communicate a trade scheme through four channels together: WhatsApp, field force, point-of-sale and dealer word-of-mouth. Write it in the retailer's language, state the money rather than the mechanism, and repeat it at launch, mid-scheme and in the closing week. In most Indian channels, 40–60% of eligible counters cannot correctly state a live scheme's headline benefit. 
 
 The most common cause of a failed scheme is not the design — it is that the trade never heard about it, or heard a garbled version. In most Indian channel structures, 40–60% of eligible counters cannot correctly state the headline benefit of a live scheme. Before you redesign slabs or raise payouts, fix the pipe: a deliberate communication plan across WhatsApp, field force, point-of-sale and dealer word-of-mouth turns the same [retailer scheme](https://unotags.com/solutions/retailer-schemes.html) budget into two to three times the participation. 
 

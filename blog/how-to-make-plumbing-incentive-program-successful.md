@@ -1,13 +1,13 @@
 Title: How to Make a Plumbing Incentive Program Successful
 URL: https://unotags.com/blog/how-to-make-plumbing-incentive-program-successful.html
-Updated: 2026-10-14
+Updated: 2026-12-16
 Summary: What keeps plumbers scanning and plumbing dealers buying after launch: instant payouts, fittings-mix bonuses, plumber meets, seasonal focus and more.
 
 Growth 
 
 # How to make a plumbing incentive program keep working 
 
-Plumber programs often start strong. Meets are full, codes are scanned, the first payouts go out. Six months later a few hundred regulars are scanning, fittings mix has barely moved, and finance is asking about duplicate claims. The difference between that and a program that grows is mostly in how it is run, not how it was launched. 
+To make a plumbing incentive program successful, pay plumbers instantly on every valid scan, reward fittings and focus products more than pipe volume, and block duplicate and fake claims at the code level. Show retailers and dealers their progress, and review active plumbers and fitting scans every month. 
 
 By [Mohit Ambani](https://unotags.com/about.html), Director & Co-founder, Unotag · Updated 14 October 2026 
 

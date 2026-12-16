@@ -1,13 +1,13 @@
 Title: Hardware Fittings Dealer Strategy: Counter and Projects
 URL: https://unotags.com/blog/hardware-fittings-dealer-strategy.html
-Updated: 2026-10-14
+Updated: 2026-12-16
 Summary: A dealer strategy for door, window and architectural hardware brands in India: channel structure, segmenting hardware dealers and more.
 
 Industry Playbooks 
 
 # Hardware fittings dealer strategy, family by family 
 
-A door and window hardware brand sells through at least three kinds of dealers: hardware dealers who supply retail counters, architectural hardware dealers who serve projects and architects, and aluminium section dealers who sell window fittings alongside sections. Each buys a different mix of your families and earns money in a different way. One circular for all of them fits none. 
+A hardware fittings dealer strategy gives each dealer type its own scheme mix. Use range and volume schemes for counter dealers, targets with a collection condition for project dealers, and window-system schemes for aluminium section dealers. Tie every scheme to on-time payment. 
 
 By [Mohit Ambani](https://unotags.com/about.html), Director & Co-founder, Unotag · Updated 14 October 2026 
 

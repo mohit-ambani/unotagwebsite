@@ -1,13 +1,13 @@
 Title: Channel Partner Loyalty Software for Indian Brands
 URL: https://unotags.com/products/channel-partner-loyalty.html
-Updated: 2026-11-10
+Updated: 2026-12-16
 Summary: Channel loyalty is the always-on layer under your schemes: points on every purchase, tiers and status that partners work to keep.
 
 [Home](https://unotags.com/index.html) / [Products](https://unotags.com/products/index.html) / Channel Partner Loyalty Loyalty · Dealers, distributors and retailers, year round 
 
 # Channel Partner Loyalty 
 
-The permanent rail that keeps partners choosing you, every month. 
+Unotag's channel partner loyalty software gives dealers, distributors and retailers a reason to choose you all year. They earn points on every purchase, work towards tiers and annual status, and redeem from a catalogue of 10,000+ products, vouchers or UPI cash-out. Your finance team sees the outstanding points liability. 
 
 Channel loyalty is the always-on layer under your schemes: points on every purchase, tiers and status that partners work to keep, a rewards catalogue worth redeeming from and recognition at meets and tours. 
 

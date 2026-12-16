@@ -1,6 +1,6 @@
 Title: How to Create a Furniture Fittings Incentive Program
 URL: https://unotags.com/blog/how-to-create-furniture-fittings-incentive-program.html
-Updated: 2026-10-14
+Updated: 2026-12-16
 Summary: How hinge, drawer channel, handle and modular kitchen hardware brands can set up an incentive program in India.
 
 Tax law update: since 1 April 2026, Section 194R is covered by Section 393(1), Table Sl. No. 8(iv) of the Income-tax Act, 2025. The 10% rate and ₹20,000 threshold are unchanged.
@@ -9,7 +9,7 @@ Program Design
 
 # How to create a furniture fittings incentive program 
 
-Hinges, drawer channels, handles, lift-up systems and kitchen baskets go inside cabinets that someone else has designed and built. The modular kitchen maker or carpenter who builds the cabinet chooses the fittings, the interior designer may name the brand, and the hardware retailer stocks what both ask for. A furniture fittings program is designed around that chain. 
+To create a furniture fittings incentive program, reward modular kitchen makers and carpenters for every genuine pack of hinges, channels, handles and kitchen systems they fit. Code packs and kits, set rewards by product family, add range schemes for retailers and recognition for designers, and test the cost on past purchases. 
 
 By [Mehul Jain](https://unotags.com/about.html), Co-founder & COO, Unotag · Updated 14 October 2026 
 

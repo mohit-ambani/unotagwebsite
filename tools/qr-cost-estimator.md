@@ -1,13 +1,13 @@
 Title: QR Serialisation Cost Estimator — Loyalty & Anti-Counterfeit
 URL: https://unotags.com/tools/qr-cost-estimator.html
-Updated: 2026-11-10
+Updated: 2026-12-16
 Summary: Free QR cost estimator: compute per-unit and monthly costs of QR serialisation plus loyalty reward outflow, by print method and more.
 
 Free tool 
 
 # QR Serialisation Cost Estimator 
 
-What does per-pack QR really cost? Pick your print method, volumes, scan rate and reward value — get serialisation cost, reward outflow and all-in cost as a % of MRP. 
+QR serialisation in India costs about ₹0.02 to ₹0.10 per unit for inline printing, ₹0.10 to ₹0.25 for laser or TIJ marking, and ₹0.30 to ₹1.00 for secure labels. Enter your volume, print method, scan rate and reward value to estimate the total cost, including rewards. 
 
 Units per month (lakh) 
 

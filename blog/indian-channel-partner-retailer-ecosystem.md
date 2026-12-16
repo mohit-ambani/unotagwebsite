@@ -1,6 +1,6 @@
 Title: Indian Channel Partner and Retailer Ecosystem: Guide (2026)
 URL: https://unotags.com/blog/indian-channel-partner-retailer-ecosystem.html
-Updated: 2026-07-10
+Updated: 2026-12-16
 Summary: How Indian distribution really works: C&F agents, super-stockists, distributors, dealers, retailers/sub-dealers and trade influencers.
 
 Tax law update: since 1 April 2026, Section 194R is covered by Section 393(1), Table Sl. No. 8(iv) of the Income-tax Act, 2025. The 10% rate and ₹20,000 threshold are unchanged.
@@ -9,7 +9,7 @@ Pillar Guide · Channel Ecosystem
 
 # The Indian channel partner & retailer ecosystem — the complete guide 
 
-Before a pack of biscuits, a coil of wire or a bag of cement reaches an Indian consumer, it passes through one of the most layered, relationship-driven distribution systems in the world — C&F agents, super-stockists, distributors, wholesalers, dealers, sub-dealers and the tradespeople who quietly decide which brand wins. This guide maps every tier: who they are, what they earn, how credit flows, how brands court them, and how the whole system is going digital. 
+India's channel partner ecosystem is the chain that moves products from brand to consumer: C&F agents, super-stockists, distributors, wholesalers, dealers, sub-dealers and retailers. It includes roughly 13 million small retail counters, plus masons, electricians, plumbers and painters who often decide which brand is bought. 
 
 ## Why the channel decides who wins in India 
 

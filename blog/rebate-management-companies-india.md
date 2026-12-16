@@ -1,6 +1,6 @@
 Title: Rebate Management Companies and Software in India: How to Choose
 URL: https://unotags.com/blog/rebate-management-companies-india.html
-Updated: 2026-09-08
+Updated: 2026-12-16
 Summary: The four categories of rebate management provider in India, ERP add-ons, trade promotion management suites and more.
 
 Tax law update: since 1 April 2026, Section 194R is covered by Section 393(1), Table Sl. No. 8(iv) of the Income-tax Act, 2025. The 10% rate and ₹20,000 threshold are unchanged.
@@ -9,7 +9,7 @@ Buyer's Guide
 
 # Rebate management companies and software in India 
 
-Searching for rebate management software returns global suites priced in dollars, ERP modules that need a consultant, and platforms like ours that come at the problem from the channel side. This guide sorts the market into categories so you can decide which category you need before you talk to anyone in it. Unotag is a vendor in one of these categories, and this page says where. 
+Rebate management companies in India fall into four groups: ERP add-ons, trade promotion suites, channel loyalty platforms such as Unotag, and outsourced settlement providers. An ERP add-on may be enough if your rebates use data already in your ERP. If they depend on retailer invoices or scans, a channel platform is usually the better fit. 
 
 By [Mehul Jain](https://unotags.com/about.html), Co-founder & COO, Unotag · Updated 8 September 2026 
 

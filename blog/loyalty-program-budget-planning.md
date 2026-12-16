@@ -1,6 +1,6 @@
 Title: Loyalty Program Budgeting: How Much Should a Brand Spend?
 URL: https://unotags.com/blog/loyalty-program-budget-planning.html
-Updated: 2026-07-21
+Updated: 2026-12-16
 Summary: Loyalty program budget planning for Indian brands — benchmarks by industry (1–2% wires/cement, 2.5–4% high-margin) and more.
 
 Tax law update: since 1 April 2026, Section 194R is covered by Section 393(1), Table Sl. No. 8(iv) of the Income-tax Act, 2025. The 10% rate and ₹20,000 threshold are unchanged.
@@ -8,6 +8,8 @@ Tax law update: since 1 April 2026, Section 194R is covered by Section 393(1), T
 Program Design 
 
 # Loyalty program budgeting: how much should a brand actually spend? 
+
+Budget 1% to 2% of secondary revenue for a loyalty program in thin-margin categories such as wires, cement and pipes, and 2.5% to 4% in paints, lighting, lubricants and sanitaryware. FMCG and financial services usually need 0.5% to 1.5%. Start at the low end, and allow for TDS gross-up, printing and platform fees. 
 
 Every loyalty conversation eventually arrives at the same question from the CFO: what will this cost, and what do we get back? The honest answer is a percentage of secondary revenue that varies by margin structure, plus a set of hidden lines — TDS gross-up, breakage accounting, printing, platform fees — that spreadsheet plans routinely miss. This guide gives the benchmarks, the split, the traps, and a fully worked ₹ budget for a ₹200 Cr brand. Pressure-test your own numbers in the [loyalty program cost calculator](https://unotags.com/tools/loyalty-program-cost-calculator.html) as you read. 
 

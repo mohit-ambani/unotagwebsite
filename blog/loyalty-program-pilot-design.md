@@ -1,6 +1,6 @@
 Title: How to Pilot a Loyalty Program Before National Rollout
 URL: https://unotags.com/blog/loyalty-program-pilot-design.html
-Updated: 2026-07-21
+Updated: 2026-12-16
 Summary: Loyalty program pilot design for Indian brands — choosing representative districts, sample sizes and more.
 
 Tax law update: since 1 April 2026, Section 194R is covered by Section 393(1), Table Sl. No. 8(iv) of the Income-tax Act, 2025. The 10% rate and ₹20,000 threshold are unchanged.
@@ -8,6 +8,8 @@ Tax law update: since 1 April 2026, Section 194R is covered by Section 393(1), T
 Program Design 
 
 # How to pilot a loyalty program before national rollout 
+
+Pilot a loyalty program for 8–12 weeks in two or three districts, ideally one strong, one average and one difficult. Use control groups, pick districts served by different distributors, and agree the decision thresholds before you start. A pilot run only in your best district makes the national forecast over-promise by 30–50%. 
 
 A pilot exists to answer one question honestly: if we scale this to 400 districts, what will actually happen? Most pilots are designed — usually by accident — to answer a different question: can we make this look good in our best territory with our best people? This guide covers district selection, sample sizes, control groups, the 8–12 week measurement plan and the pre-agreed decision gates that turn a pilot into a scale decision rather than a debate. It assumes the design work from the [90-day launch playbook](https://unotags.com/blog/how-to-launch-a-loyalty-program.html) is done and the scheme is ready to meet real counters. 
 

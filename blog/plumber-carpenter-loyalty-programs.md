@@ -1,13 +1,13 @@
 Title: Plumber and Carpenter Loyalty Programs for Brands
 URL: https://unotags.com/blog/plumber-carpenter-loyalty-programs.html
-Updated: 2026-06-04
+Updated: 2026-12-16
 Summary: Loyalty program design for plumbers (pipes, fittings, sanitaryware) and carpenters (plywood, laminates, hardware) — QR rewards and more.
 
 Influencer Loyalty 
 
 # Plumber and carpenter loyalty: the hidden hands behind every build 
 
-Pipes are buried, plywood is laminated over — the customer never inspects either. The plumber and carpenter are the real buyers in these categories, and brands that systematically reward them take share with almost no consumer advertising. 
+Plumber and carpenter loyalty programs pay the tradesperson who chooses the brand, through QR codes on pipes, fittings and plywood sheets. Pay instantly by UPI, give bonuses when several products are scanned at one job site, and pay more for higher grades. Link the hardware counter so purchases can be verified. 
 
 ## The plumber program (pipes, fittings, sanitaryware) 
 

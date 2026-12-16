@@ -1,6 +1,6 @@
 Title: App Adoption for Low-Literacy Trade Users in India
 URL: https://unotags.com/blog/app-adoption-low-literacy-users.html
-Updated: 2026-07-21
+Updated: 2026-12-16
 Summary: Why 60-70% of trade influencer app installs go dormant — and the fixes: 12-language vernacular UI and more.
 
 Tax law update: since 1 April 2026, Section 194R is covered by Section 393(1), Table Sl. No. 8(iv) of the Income-tax Act, 2025. The 10% rate and ₹20,000 threshold are unchanged.
@@ -8,6 +8,8 @@ Tax law update: since 1 April 2026, Section 194R is covered by Section 393(1), T
 Product & UX 
 
 # Getting low-literacy trade users to adopt your app: voice, vernacular & WhatsApp 
+
+Low-literacy trade users adopt your app when it works in their own language, uses voice and WhatsApp, asks for few forms and makes the first payout quickly. Today 60–70% of influencer app installs never produce a second scan. Fixing onboarding, first scan, first payout and week two brings dormancy down toward 30–40%. 
 
 The dirty secret of trade loyalty is the dormancy number: across categories, 60–70% of influencer app installs never produce a second scan. The electrician downloaded it because the field officer stood over him; then the English screens, the PAN demand and the payout that never seemed to arrive did the rest. The fix is not a better tutorial — it is designing the entire [influencer loyalty program](https://unotags.com/solutions/influencer-loyalty-program.html) for the phone, network, language and trust level of the person actually holding the device. 
 

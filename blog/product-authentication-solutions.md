@@ -1,13 +1,13 @@
 Title: Product Authentication Solutions: 8 Technologies Compared
 URL: https://unotags.com/blog/product-authentication-solutions.html
-Updated: 2026-09-08
+Updated: 2026-12-16
 Summary: Serialised QR, scratch codes, holograms, RFID and NFC, taggant and DNA inks, copy-detection patterns and more.
 
 Buyer's Guide 
 
 # Product authentication solutions compared: 8 technologies 
 
-Every product authentication vendor has a diagram in which their technology sits at the centre. This page has no centre. It lays out the eight technologies Indian brands actually consider, what each costs per unit, how much it asks of the buyer, and a plain framework for choosing by product value and channel. 
+For most Indian manufacturers selling through dealers and retailers, a serialised QR code checked on WhatsApp is the right product authentication base. It costs ₹0.05 to ₹0.80 per unit and needs no app. Add scratch panels where codes are copied off shelf stock, NFC for high-value units, and image checks for uncoded stock. 
 
 By [Mohit Ambani](https://unotags.com/about.html), Director & Co-founder, Unotag · Updated 8 September 2026 
 

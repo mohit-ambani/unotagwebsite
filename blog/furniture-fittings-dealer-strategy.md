@@ -1,13 +1,13 @@
 Title: Furniture Fittings Dealer Strategy: Segments and System Mix
 URL: https://unotags.com/blog/furniture-fittings-dealer-strategy.html
-Updated: 2026-10-14
+Updated: 2026-12-16
 Summary: A dealer strategy for hinge, channel, handle and modular kitchen hardware brands in India: how the channel works, segmenting distributors and more.
 
 Industry Playbooks 
 
 # Furniture fittings dealer strategy: beyond the hinge 
 
-Furniture fittings dealers carry thousands of SKUs across hinges, channels, handles and kitchen systems, usually from several brands. Some supply kitchen workshops in bulk, some run showrooms where designers bring clients, and some feed a network of small hardware retailers. A brand that treats them as one list ends up paying all of them for hinge volume. 
+A furniture fittings dealer strategy sets a different scheme mix for each dealer role. Give workshop suppliers volume slabs with a kitchen-system condition, showrooms collection and display schemes, and distributors secondary-sales and retailer-reach schemes. Count only invoices paid within terms, so you do not simply pay everyone for hinge volume. 
 
 By [Mohit Ambani](https://unotags.com/about.html), Director & Co-founder, Unotag · Updated 14 October 2026 
 

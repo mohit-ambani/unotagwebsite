@@ -1,13 +1,13 @@
 Title: Loyalty Programs for Automotive Parts & Auto Ancillaries
 URL: https://unotags.com/industries/automotive.html
-Updated: 2026-11-10
+Updated: 2026-12-16
 Summary: Channel loyalty for auto and ancillaries — mechanic loyalty programs, retailer incentives and anti-counterfeit QR for lubricants, batteries, tyres and more.
 
 Mechanic-led aftermarket 
 
 # The mechanic decides. Unotag makes sure they choose you. 
 
-70% of aftermarket purchase decisions for lubricants, batteries, filters and tyres happen at the garage, not the showroom. Unotag is the mechanic loyalty platform with anti-counterfeit, instant UPI, and zero-touch voice UX. 
+Unotag helps automotive parts brands become the mechanic's default choice. Mechanics scan each part to check it is genuine and earn instant UPI, with voice support for those who prefer speaking. Retailers see live progress on their slabs, and claims are calculated from scans and invoices. 
 
 2.8L
 

@@ -1,6 +1,6 @@
 Title: How to Create a Pharma Trade Incentive Program for Stockists
 URL: https://unotags.com/blog/how-to-create-pharma-trade-incentive-program.html
-Updated: 2026-10-14
+Updated: 2026-12-16
 Summary: A compliance-first setup guide for pharma trade incentive programs covering stockists, C&F agents and more.
 
 Tax law update: since 1 April 2026, Section 194R is covered by Section 393(1), Table Sl. No. 8(iv) of the Income-tax Act, 2025. The 10% rate and ₹20,000 threshold are unchanged.
@@ -9,7 +9,7 @@ Program Design
 
 # How to create a pharma trade incentive program 
 
-Pharma trade schemes are usually run on spreadsheets passed between the company, its C&F agents and its stockists, with expiry and breakage returns arriving months after the scheme period and chemists hearing about schemes, if at all, from the stockist's salesman. A trade program puts those schemes on rules, data and an audit trail. In pharma, it also has to be designed inside a compliance framework from the first day. 
+To create a pharma trade incentive program, agree the scope with your compliance team first, covering trade partners only. Map the channel from C&F to stockist to chemist, prove purchases through stockist invoices or bill photos, net expiry and breakage returns automatically, and settle with approvals and a full audit trail. 
 
 By [Mehul Jain](https://unotags.com/about.html), Co-founder & COO, Unotag · Updated 14 October 2026 
 

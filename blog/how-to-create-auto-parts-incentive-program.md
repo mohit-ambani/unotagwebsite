@@ -1,6 +1,6 @@
 Title: How to Create an Auto Parts Incentive Program
 URL: https://unotags.com/blog/how-to-create-auto-parts-incentive-program.html
-Updated: 2026-10-14
+Updated: 2026-12-16
 Summary: A step-by-step guide to setting up an auto parts incentive program for lubricants, batteries, tyres and more.
 
 Tax law update: since 1 April 2026, Section 194R is covered by Section 393(1), Table Sl. No. 8(iv) of the Income-tax Act, 2025. The 10% rate and ₹20,000 threshold are unchanged.
@@ -9,7 +9,7 @@ Program Design
 
 # How to create an auto parts incentive program 
 
-An auto parts brand sells through three sets of people who each need a different reason to choose it: the distributor who stocks the line, the spare-part retailer who sells it across the counter, and the mechanic who actually fits it. A program that rewards only one of them leaves the other two choosing on margin or habit. This guide sets out the order in which to build a program that covers all three. 
+To create an auto parts incentive program, decide what you want from distributors, retailers and mechanics for each product line, and pick a proof of sale for each tier. Design rewards on that proof, test the cost on past purchases, and pilot in one territory. Pay mechanics fast, and make every scan a genuine-part check. 
 
 By [Mohit Ambani](https://unotags.com/about.html), Director & Co-founder, Unotag · Updated 14 October 2026 
 

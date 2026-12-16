@@ -1,13 +1,13 @@
 Title: Case Studies — Retailer & Influencer Loyalty Programs in Depth
 URL: https://unotags.com/case-studies/
-Updated: 2026-11-10
+Updated: 2026-12-16
 Summary: In-depth case studies of retailer and influencer loyalty programs across paints, cement, wires, FMCG, footwear, pharma, tyres and more.
 
 Proof of work 
 
 # How the programs were actually built. 
 
-Not before-after numbers — the full story: category dynamics, program architecture, serialisation engineering, anti-gaming design, rollout and the value each design decision delivered. 
+These case studies show how Unotag built loyalty programs for RR Global, GM Modular, Nuvoco Cement, PepsiCo India, Reckitt, ITC, HyFun Foods and others. Each one covers the problem, the program design, the QR serialisation, the controls against gaming, the rollout and the value each decision delivered. 
 
 [Wires & Cables · Influencer Loyalty
 

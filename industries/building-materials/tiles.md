@@ -1,13 +1,13 @@
 Title: Tiles Loyalty & Dealer Incentive Programs | Unotag
 URL: https://unotags.com/industries/building-materials/tiles.html
-Updated: 2026-11-10
+Updated: 2026-12-16
 Summary: Channel loyalty programs for tiles brands — QR code loyalty, dealer incentives and trade schemes engaging masons, contractors, painters and more.
 
 Building Materials → Tiles & Sanitaryware 
 
 # Plumber, tiler & architect engagement at premium tier. 
 
-Sq-ft based loyalty for tilers, plumber programs for sanitaryware, architect referral with serial-number tracking. 
+Unotag helps tile brands reward the masons who lay their tiles and the showrooms that display them. Masons and tilers earn by the area they lay, and dealers earn for photo-verified displays. Project discounts follow set rules and approvals, and bill photos show you sales beyond the main dealer. 
 
 What we solve
 

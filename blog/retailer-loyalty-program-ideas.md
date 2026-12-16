@@ -1,13 +1,13 @@
 Title: Retailer Loyalty Program Ideas: 20 Beyond the Slab
 URL: https://unotags.com/blog/retailer-loyalty-program-ideas.html
-Updated: 2026-08-01
+Updated: 2026-12-16
 Summary: Twenty retailer loyalty ideas for Indian brands — range-width bonuses, scan-based secondary sales, credit-linked rewards, display incentives and more.
 
 Retailer Loyalty 
 
 # 20 retailer loyalty ideas beyond the slab scheme 
 
-The default Indian retailer scheme is a purchase slab: buy more, get a percentage. It is easy to explain, easy to administer and almost entirely undifferentiated — every competitor offers the same thing, so it functions as a permanent discount rather than a loyalty mechanism. These are twenty mechanics that do something a slab cannot. 
+The most useful retailer loyalty idea beyond the slab is a range-width bonus, which rewards a counter for carrying eight of ten focus SKUs. Others include display rewards, first-shelf launch bonuses, early-payment rewards and reactivation offers for dormant counters. They work because a slab only rewards what the retailer already intended to buy. 
 
 By [Mehul Jain](https://unotags.com/about.html), Co-founder & COO, Unotag · Updated 1 August 2026 
 

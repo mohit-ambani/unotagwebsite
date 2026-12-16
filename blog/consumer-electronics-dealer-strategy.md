@@ -1,13 +1,13 @@
 Title: Consumer Electronics Dealer Strategy: Segments and Schemes
 URL: https://unotags.com/blog/consumer-electronics-dealer-strategy.html
-Updated: 2026-10-14
+Updated: 2026-12-16
 Summary: A dealer and retailer strategy for appliance and consumer electronics brands in India: channel structure from distributor to multi-brand store.
 
 Industry Playbooks 
 
 # A consumer electronics dealer strategy for multi-brand counters 
 
-An appliance brand rarely owns the counter. Its products sit beside three or four competitors in a multi-brand store, and the owner decides each week which brand gets the display, the demo and the push. Dealer strategy in this segment is about earning that choice without paying for volume that would have come anyway. 
+A strong consumer electronics dealer strategy segments retailers by format, category strength and sell-out, not only by purchases. Build a small scheme mix around festive and summer windows and focus models, settle price protection and claims quickly, and send sales officers to retailers who are near a slab. 
 
 By [Abhay Singh](https://unotags.com/about.html), CTO, Unotag · Updated 14 October 2026 
 

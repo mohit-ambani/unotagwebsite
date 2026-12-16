@@ -1,6 +1,6 @@
 Title: How to Make Plumbers Happy: A Brand's Guide
 URL: https://unotags.com/blog/how-to-make-plumbers-happy.html
-Updated: 2026-07-21
+Updated: 2026-12-16
 Summary: What Indian plumbers actually want from CPVC, UPVC and sanitaryware brands — leak-blame protection, genuine-product assurance, instant UPI and more.
 
 Tax law update: since 1 April 2026, Section 194R is covered by Section 393(1), Table Sl. No. 8(iv) of the Income-tax Act, 2025. The 10% rate and ₹20,000 threshold are unchanged.
@@ -8,6 +8,8 @@ Tax law update: since 1 April 2026, Section 194R is covered by Section 393(1), T
 Influencer Engagement 
 
 # How to make plumbers happy: winning the trust of India's pipe and fitting specifiers 
+
+To make plumbers happy, help them avoid the leak that shows up after the tiles go on, because that fear shapes which brand they defend on site. Points alone do not do this. Focus on the independent plumber, who holds the material list in his head and specifies pipes, fittings and solvent cement. 
 
 A plumber's entire professional life is governed by one fear: the leak that shows up after the tiles go on. Understand that, and everything about engaging him falls into place. CPVC, UPVC and sanitaryware brands that already run a [plumber loyalty program](https://unotags.com/blog/plumber-carpenter-loyalty-programs.html) will find this guide covers the other half of the job — who the plumber is, how he earns, what he is really protecting when he names a brand, and what a brand can do beyond points to become the one he defends on site. 
 

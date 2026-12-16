@@ -1,6 +1,6 @@
 Title: 23 Plumber Incentive Ideas That Actually Work in India
 URL: https://unotags.com/blog/plumber-incentive-program-ideas.html
-Updated: 2026-08-01
+Updated: 2026-12-16
 Summary: Practical plumber incentive ideas for pipe, fitting and sanitaryware brands — scan-to-earn rates, monsoon repair multipliers, tool milestones and more.
 
 Tax law update: since 1 April 2026, Section 194R is covered by Section 393(1), Table Sl. No. 8(iv) of the Income-tax Act, 2025. The 10% rate and ₹20,000 threshold are unchanged.
@@ -9,7 +9,7 @@ Influencer Loyalty
 
 # 23 plumber incentive ideas that actually work in India 
 
-Most plumber incentive schemes are the same scheme with a different number on it: scan, earn, repeat. That works for about two quarters, then attention decays and the brand raises the rate to buy it back. The ideas below are the ones we see move behaviour without permanently inflating the reward rate — grouped by what they cost you and what they actually change. 
+The plumber incentives that last are tools, insurance, certification and routed job leads, because a competitor cannot outbid them by a rupee. Start with reliable scan-to-earn at ₹2–10 a fitting, then add a full-bathroom bonus and monsoon-season rewards. Raise the per-scan rate last, since it is the most expensive and least durable option. 
 
 By [Mohit Ambani](https://unotags.com/about.html), Director & Co-founder, Unotag · Updated 1 August 2026 
 

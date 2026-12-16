@@ -1,13 +1,13 @@
 Title: QR Code Program Fraud: Every Attack and How to Stop It
 URL: https://unotags.com/blog/qr-code-program-fraud-prevention.html
-Updated: 2026-08-01
+Updated: 2026-12-16
 Summary: The nine ways QR code programs are gamed in India — bulk scanning, code photography, sequential guessing, GPS spoofing, device farms and more.
 
 Risk & Fraud 
 
 # QR code program fraud: every attack, and the control that stops it 
 
-Every QR program leaks. The question is how much, through which mechanism, and whether the control you are about to add costs more in blocked honest members than it saves. Zero leakage is achievable and always too expensive, because the controls required suppress genuine participation harder than they suppress fraud. 
+To stop most QR code program fraud, move the code inside the pack, because scanning by counter staff before sale is the largest single loss. Use single-use, non-sequential codes against code sharing and guessing. For GPS spoofing, device farms, collusion and cloned codes, use tunable detection with review rather than hard blocking. 
 
 By [Abhay Singh](https://unotags.com/about.html), CTO, Unotag · Updated 1 August 2026 
 

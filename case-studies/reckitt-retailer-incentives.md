@@ -1,13 +1,13 @@
 Title: Reckitt Case Study — Retailer Loyalty Program | Unotag
 URL: https://unotags.com/case-studies/reckitt-retailer-incentives.html
-Updated: 2026-06-05
+Updated: 2026-12-16
 Summary: How Unotag designed and ran a retailer loyalty program for retailers & chemists in fmcg home & hygiene — the full program architecture and more.
 
 FMCG Home & Hygiene · Retailer Loyalty 
 
 # Reckitt: retailer loyalty for retailers & chemists 
 
-Hygiene brands sell through two trades with different metabolisms: kiranas, where range and visibility drive sales, and chemists, where adjacency to OTC purchases shapes the basket. A single scheme structure misfits both — and claims-based settlement, the category norm, generates dispute backlogs that quietly poison trade relationships. 
+Reckitt used Unotag to replace a 90-day claims and disputes cycle with automatic settlement based on retailer invoices. Chemists and kiranas run on separate scheme tracks within one platform and one wallet. Monthly streak bonuses keep outlets active between schemes, and statements and redemption run on WhatsApp in 11 languages. 
 
 ## The challenge 
 

@@ -1,6 +1,6 @@
 Title: What Retailers Actually Want From Brands (It's Not Just Margin)
 URL: https://unotags.com/blog/what-retailers-want-from-brands.html
-Updated: 2026-07-21
+Updated: 2026-12-16
 Summary: What Indian retailers really want from brands — assured margin, no e-commerce undercutting, fast claim settlement, credit and more.
 
 Tax law update: since 1 April 2026, Section 194R is covered by Section 393(1), Table Sl. No. 8(iv) of the Income-tax Act, 2025. The 10% rate and ₹20,000 threshold are unchanged.
@@ -8,6 +8,8 @@ Tax law update: since 1 April 2026, Section 194R is covered by Section 393(1), T
 Engagement 
 
 # What retailers actually want from brands (it's not just margin) 
+
+Retailers want margin certainty, on-time claim settlement and protection from e-commerce undercutting more than a higher headline margin. Net margin at the counter is often 2–4% of turnover, so timing matters as much as amount. A claim that settles in a week is worth more than a slightly larger one that settles in a quarter. 
 
 Ask a brand manager what retailers want and the answer is always "more margin". Ask the retailer and you get a longer, more interesting list — one where margin certainty, on-time claim settlement and protection from e-commerce undercutting rank above the headline percentage. Understanding the counter's P&L is the starting point for every [retailer loyalty program](https://unotags.com/solutions/retailer-loyalty-program.html) that actually works; here is the ranked list, with the economics behind each item. 
 

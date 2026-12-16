@@ -1,13 +1,13 @@
 Title: Dealer Education Programs & Interactive Product Learning
 URL: https://unotags.com/solutions/dealer-education.html
-Updated: 2026-11-10
+Updated: 2026-12-16
 Summary: Interactive product learning for channel partners — bite-size video training, vernacular quizzes and more.
 
 Partner Learning 
 
 # Partners who know the product sell the product. 
 
-New SKU? Spec change? Festive scheme? Push bite-size vernacular training to your entire channel on WhatsApp — and reward completed learning with points they actually want. 
+Unotag's dealer education programs train your whole channel on new products, selling skills and schemes through 60-second videos on WhatsApp. Lessons come in 11 languages. Dealers, retailers and counter staff earn points and certificates for passing quizzes, and you can compare training results with sales. 
 
 83%
 

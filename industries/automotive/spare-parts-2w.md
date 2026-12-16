@@ -1,13 +1,13 @@
 Title: Spare Parts 2W Loyalty & Dealer Incentive Programs | Unotag
 URL: https://unotags.com/industries/automotive/spare-parts-2w.html
-Updated: 2026-11-10
+Updated: 2026-12-16
 Summary: Channel loyalty programs for spare parts 2w brands — QR code loyalty, dealer incentives and trade schemes engaging mechanics.
 
 Automotive Parts → Spare Parts (2W) 
 
 # 2W aftermarket — Tier 3/4 dominant. 
 
-Repair-mechanic programs with multi-language voice UI for low-literacy users in mofussil markets. 
+Unotag helps two-wheeler parts brands reward mechanics in smaller towns through WhatsApp, with voice support in 11 languages. Mechanics scan a part, earn a reward and build monthly tier status without much typing. You can also run festival offers and slabs for parts shops. 
 
 1.4L
 

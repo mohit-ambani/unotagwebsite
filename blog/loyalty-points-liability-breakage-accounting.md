@@ -1,6 +1,6 @@
 Title: Loyalty Points Liability and Breakage Accounting in India
 URL: https://unotags.com/blog/loyalty-points-liability-breakage-accounting.html
-Updated: 2026-09-05
+Updated: 2026-12-16
 Summary: Unredeemed points are a liability on your books. How to estimate it, how breakage is recognised under Ind.
 
 Tax law update: since 1 April 2026, Section 194R is covered by Section 393(1), Table Sl. No. 8(iv) of the Income-tax Act, 2025. The 10% rate and ₹20,000 threshold are unchanged.
@@ -9,7 +9,7 @@ Compliance
 
 # Points liability and breakage accounting 
 
-Marketing sees points as a cost when they are redeemed. The auditor sees them as a liability when they are issued. The difference shows up at year end, and it is easier to design the program so the two views agree than to reconcile them in March. This is the finance view of a channel loyalty program. It is not accounting advice; agree the treatment with your auditor. 
+Unredeemed loyalty points are a liability for your brand from the day you issue them, measured at the expected cost of settling them. Expected breakage is recognised in proportion to the pattern of redemption, not all at expiry. This is not accounting advice, so agree the treatment with your auditor. 
 
 By [Mehul Jain](https://unotags.com/about.html), Co-founder & COO, Unotag · Updated 5 September 2026 
 

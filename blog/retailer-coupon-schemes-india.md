@@ -1,6 +1,6 @@
 Title: Retailer Coupon Schemes in India: Design, Redemption and Leakage
 URL: https://unotags.com/blog/retailer-coupon-schemes-india.html
-Updated: 2026-08-01
+Updated: 2026-12-16
 Summary: How retailer coupon schemes work in India — carton coupons, invoice-linked codes, digital scratch cards and festive coupon mechanics.
 
 Tax law update: since 1 April 2026, Section 194R is covered by Section 393(1), Table Sl. No. 8(iv) of the Income-tax Act, 2025. The 10% rate and ₹20,000 threshold are unchanged.
@@ -9,7 +9,7 @@ Coupon Mechanics
 
 # Retailer coupon schemes: design, redemption and leakage 
 
-Retailer coupons are the fastest way to move a specific SKU in a specific month, and the slowest way to build anything durable. Used deliberately — as a tactical instrument on top of an enrolled retailer base — they are excellent. Used as the whole program, they produce a spike, a reconciliation headache, and a channel that has learned to wait for the next coupon before buying. 
+Retailer coupon schemes work best as a short-term push for a specific SKU, run on top of an enrolled retailer base. Choose invoice-linked digital coupons over carton coupons, since they need no printing and leak less. Expect 50–75% redemption on digital and 30–50% on physical. Repeating them too often teaches counters to delay buying. 
 
 By [Mohit Ambani](https://unotags.com/about.html), Director & Co-founder, Unotag · Updated 1 August 2026 
 

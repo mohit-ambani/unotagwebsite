@@ -1,13 +1,13 @@
 Title: How to Calculate a Dealer Scheme Payout (With Examples)
 URL: https://unotags.com/blog/how-to-calculate-dealer-scheme-payout.html
-Updated: 2026-10-04
+Updated: 2026-12-16
 Summary: Step-by-step dealer scheme calculation with worked rupee examples: per-unit, percentage, slab incentive on a retroactive and an incremental basis.
 
 How-To Guide 
 
 # How to calculate a dealer scheme payout, with worked examples 
 
-Scheme disputes are rarely about the rate. They are about the base: which invoices counted, whether returns were netted, and whether the slab rate applied to every bag or only the bags above the threshold. This guide takes one dealer and one month through six common scheme types, with the arithmetic shown in full. 
+To calculate a dealer scheme payout, take eligible invoices in the scheme period, net of returns and before GST. Apply the scheme formula, such as units x rate, value x percentage, or the rate for the slab reached. Add any combo bonus the dealer has qualified for, then apply the cap. 
 
 By [Mohit Ambani](https://unotags.com/about.html), Director & Co-founder, Unotag · Updated 4 October 2026 
 

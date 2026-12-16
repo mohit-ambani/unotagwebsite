@@ -1,6 +1,6 @@
 Title: Channel Rewards Programs: How to Design One
 URL: https://unotags.com/blog/channel-rewards-program.html
-Updated: 2026-09-08
+Updated: 2026-12-16
 Summary: How to design a channel rewards program that covers all four tiers on one rail: earn rules per tier, reward mix, budget split, payout rails and more.
 
 Tax law update: since 1 April 2026, Section 194R is covered by Section 393(1), Table Sl. No. 8(iv) of the Income-tax Act, 2025. The 10% rate and ₹20,000 threshold are unchanged.
@@ -9,7 +9,7 @@ Program Design
 
 # Channel rewards programs: one design for four tiers 
 
-Most brands run three or four disconnected schemes: a distributor circular from sales, a retailer scheme from trade marketing, an electrician program from a vendor, and a dealer trip from the regional office. Each has its own budget, its own data and its own leakage. A channel rewards program puts them on one rail. 
+A channel rewards program rewards distributors, dealers, retailers and trade influencers on one ledger, with separate earn rules for each tier. Pay distributors on verified secondary sales, dealers on invoice value and growth, retailers on scans or bill uploads, and influencers on each unit scanned. 
 
 By [Mohit Ambani](https://unotags.com/about.html), Director & Co-founder, Unotag · Updated 8 September 2026 
 

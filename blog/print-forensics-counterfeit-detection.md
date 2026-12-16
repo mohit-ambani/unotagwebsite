@@ -1,13 +1,13 @@
 Title: Print Forensics: Catching Counterfeits by How They Were Printed
 URL: https://unotags.com/blog/print-forensics-counterfeit-detection.html
-Updated: 2026-08-01
+Updated: 2026-12-16
 Summary: Halftone screening, screen angles, registration and substrate — the printing properties that betray a counterfeit, why they are hard to fake.
 
 Brand Protection 
 
 # Print forensics: catching fakes by how they were printed 
 
-Artwork can be copied perfectly. Printing cannot. A counterfeiter with your exact design file still has to put it on a different press, with different plates, different screening and different ink, and every one of those leaves a signature. This is the deepest layer of packaging authentication — and, honestly, the most difficult to actually capture in the field. 
+Print forensics catches counterfeits by checking how a pack was printed, not what the design looks like. It examines halftone screens, colour registration, dot shape and paper texture, which come from the press and plates. Even an exact copy of your artwork prints measurably differently. It is also hard to capture in the field. 
 
 By [Abhay Singh](https://unotags.com/about.html), CTO, Unotag · Updated 1 August 2026 
 

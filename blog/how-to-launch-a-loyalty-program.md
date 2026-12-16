@@ -1,6 +1,6 @@
 Title: How to Launch a Loyalty Program in India: The 90-Day Playbook
 URL: https://unotags.com/blog/how-to-launch-a-loyalty-program.html
-Updated: 2026-07-21
+Updated: 2026-12-16
 Summary: How to launch a loyalty program in India — a 90-day playbook for channel and trade loyalty: design, reward economics, serialisation, pilot districts and more.
 
 Tax law update: since 1 April 2026, Section 194R is covered by Section 393(1), Table Sl. No. 8(iv) of the Income-tax Act, 2025. The 10% rate and ₹20,000 threshold are unchanged.
@@ -8,6 +8,8 @@ Tax law update: since 1 April 2026, Section 194R is covered by Section 393(1), T
 How-To Guide 
 
 # How to launch a loyalty program in India: the 90-day playbook 
+
+You can launch a channel loyalty program in India in about 90 days on a configurable platform. Use the first 30 days for design and economics, the next 30 to build and prepare the trade, and the last 30 for pilot districts. Test paid scans before the first dealer meet. 
 
 A channel loyalty launch is not an app release — it is a public promise to thousands of retailers, dealers and influencers who will judge you on the very first payout. This playbook covers the full 90 days from board approval to live scans: reward economics, serialisation, stakeholder alignment, pilot districts and the launch-week war room. It applies to [retailer loyalty programs](https://unotags.com/solutions/retailer-loyalty-program.html) and [influencer programs](https://unotags.com/solutions/influencer-loyalty-program.html) alike — paints, cement, electrical, FMCG, lubricants or financial services. 
 

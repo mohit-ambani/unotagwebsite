@@ -1,13 +1,13 @@
 Title: Health Wellness Loyalty & Dealer Incentive Programs | Unotag
 URL: https://unotags.com/industries/fmcg/health-wellness.html
-Updated: 2026-11-10
+Updated: 2026-12-16
 Summary: Channel loyalty programs for health wellness brands — QR code loyalty, dealer incentives and trade schemes engaging kirana stores.
 
 FMCG → Health & Wellness 
 
 # OTC, ayurvedic, nutraceuticals — pharmacy-grade. 
 
-Pharmacy retailer programs with batch traceability, doctor-detailing rewards and patient retention. 
+Unotag helps OTC, ayurvedic and nutrition brands reward chemists for purchases and counter staff for completing product training. Chemist slabs are calculated from stockist invoices, and batch-level codes support traceability. Customers who opt in can get refill reminders on WhatsApp. 
 
 1.4L
 

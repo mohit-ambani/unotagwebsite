@@ -1,13 +1,13 @@
 Title: How to Onboard Electricians to Your App
 URL: https://unotags.com/blog/how-to-onboard-electricians-to-your-app.html
-Updated: 2026-10-14
+Updated: 2026-12-16
 Summary: How electrical brands can get electricians onto a loyalty app or WhatsApp program and keep them scanning: where to find electricians and more.
 
 Operations 
 
 # How to onboard electricians and keep them scanning 
 
-Electricians are busy, mobile and wary of anything that asks for documents. Many will not download an app because a sales officer asked. They will join when the first reward reaches their bank account in seconds and the steps are explained in their own language. 
+To onboard electricians, meet them at retail counters, sites and electrician meets, and get them to a paid first scan the same day. Let them join with only a mobile number, on WhatsApp or the app. Collect UPI and KYC details when the first payout is due, and explain everything in their language by voice. 
 
 By [Mehul Jain](https://unotags.com/about.html), Co-founder & COO, Unotag · Updated 14 October 2026 
 

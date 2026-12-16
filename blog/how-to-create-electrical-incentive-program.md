@@ -1,6 +1,6 @@
 Title: How to Create an Electrical Incentive Program for Electricians
 URL: https://unotags.com/blog/how-to-create-electrical-incentive-program.html
-Updated: 2026-10-14
+Updated: 2026-12-16
 Summary: A step-by-step guide to creating an electrical incentive program in India: choosing who to reward across electricians, retailers and dealers, coding wires.
 
 Tax law update: since 1 April 2026, Section 194R is covered by Section 393(1), Table Sl. No. 8(iv) of the Income-tax Act, 2025. The 10% rate and ₹20,000 threshold are unchanged.
@@ -9,7 +9,7 @@ Program Design
 
 # How to create an electrical incentive program 
 
-An electrical brand sells through dealers and retailers, but the product in the wall is usually chosen by the electrician. A good incentive program rewards each of these people for the thing they actually control. This guide walks through the setup, in the order the decisions have to be made. 
+To create an electrical incentive program, decide the behaviour you want from electricians, retailers and dealers, then put a unique QR code on each coil, switch box and MCB. Set a reward per unit that fits your margin, pay electricians instantly by UPI, and run dealer and retailer schemes on invoices. 
 
 By [Mohit Ambani](https://unotags.com/about.html), Director & Co-founder, Unotag · Updated 14 October 2026 
 

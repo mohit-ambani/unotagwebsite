@@ -1,13 +1,13 @@
 Title: Home Care Loyalty & Dealer Incentive Programs | Unotag
 URL: https://unotags.com/industries/fmcg/home-care.html
-Updated: 2026-11-10
+Updated: 2026-12-16
 Summary: Channel loyalty programs for home care brands — QR code loyalty, dealer incentives and trade schemes engaging kirana stores.
 
 FMCG → Home Care 
 
 # Detergents, dishwash, cleaners — repeat-purchase tuned. 
 
-High-frequency repeat tracking, bundle deals, kirana SKU visibility and route-rep nudges. 
+Unotag helps detergent, dishwash and cleaner brands reward retailers who buy regularly and stock more of the range. Purchases are tracked month by month from distributor invoices, so repeat and bundle schemes are calculated automatically. Scored photographs check shelf presence, and salespeople get targets for each beat. 
 
 3.4L
 

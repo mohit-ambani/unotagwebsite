@@ -1,13 +1,13 @@
 Title: How to Choose Anti-Counterfeit Software: A Buyer's Checklist
 URL: https://unotags.com/blog/anti-counterfeit-software-selection-guide.html
-Updated: 2026-08-01
+Updated: 2026-12-16
 Summary: What to test before buying anti-counterfeit software — reference requirements, verdict design, evidence quality, failure-mode honesty and more.
 
 Buyer's Guide 
 
 # How to choose anti-counterfeit software 
 
-This category is unusually easy to sell badly, because the demo is always a genuine pack and an obvious fake, and every system on the market gets that right. The differences appear on marginal cases, poor photographs and categories the vendor has not seen before — none of which show up in a scripted demonstration. 
+Choose anti-counterfeit software by running a blind pilot on your own packs, not by the demo. Ask how many genuine samples it needs, whether it can return an inconclusive verdict, whether it itemises evidence, where it fails, what capture tools it provides and what you get back if you leave. 
 
 By [Mohit Ambani](https://unotags.com/about.html), Director & Co-founder, Unotag · Updated 1 August 2026 
 

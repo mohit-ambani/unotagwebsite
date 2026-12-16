@@ -1,13 +1,13 @@
 Title: Dealer Scheme Calculation Software vs Excel and ERP
 URL: https://unotags.com/blog/dealer-scheme-calculation-software.html
-Updated: 2026-10-04
+Updated: 2026-12-16
 Summary: How to choose dealer scheme calculation software. Excel, ERP custom code and a dedicated scheme engine compared in one table.
 
 Buyer's Guide 
 
 # Dealer scheme calculation software: Excel, ERP code or an engine 
 
-Every manufacturer already has scheme calculation software. In most companies it is a workbook with a dealer sheet, an invoice dump and a column of nested IF formulas, maintained by one person in commercial who cannot take leave in the first week of the month. This page compares that with the two alternatives and shows how to test whichever you choose. 
+Dealer scheme calculation software works out what each dealer has earned from invoices and scheme rules. Excel is flexible but breaks on retroactive slabs, growth, backdated schemes and returns. ERP code is accurate but slow to change. A dedicated engine is configured by your commercial team and shows dealers the working. 
 
 By [Mehul Jain](https://unotags.com/about.html), Co-founder & COO, Unotag · Updated 4 October 2026 
 

@@ -1,6 +1,6 @@
 Title: Sales Incentive Scheme Design: Slabs, Contests and Payouts
 URL: https://unotags.com/blog/sales-incentive-scheme-design.html
-Updated: 2026-06-04
+Updated: 2026-12-16
 Summary: A practical guide to designing sales incentive schemes for channel and field teams — slab math, contest mechanics, anti-gaming and more.
 
 Tax law update: since 1 April 2026, Section 194R is covered by Section 393(1), Table Sl. No. 8(iv) of the Income-tax Act, 2025. The 10% rate and ₹20,000 threshold are unchanged.
@@ -9,7 +9,7 @@ Sales Incentives
 
 # Sales incentive scheme design: a practical playbook 
 
-Most incentive schemes fail in design, not intent: targets nobody believes, progress nobody can see, payouts nobody trusts. This playbook covers the design math and mechanics that separate schemes that move numbers from schemes that move budgets. 
+Design a sales incentive scheme with no more than 4 slabs. Set the entry slab where about 70% of people can reach it and the top slab where 25% to 30% will. Raise the rate at each slab, show progress daily on WhatsApp, and settle within 7 days of the period closing. 
 
 ## Slab math that motivates 
 

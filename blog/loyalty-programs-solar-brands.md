@@ -1,6 +1,6 @@
 Title: Loyalty Programs for Solar Brands: Installers and Integrators
 URL: https://unotags.com/blog/loyalty-programs-solar-brands.html
-Updated: 2026-07-21
+Updated: 2026-12-16
 Summary: Solar loyalty program design for India — rooftop installer and EPC integrator rewards, panel and inverter serial registration, certification tiers and more.
 
 Tax law update: since 1 April 2026, Section 194R is covered by Section 393(1), Table Sl. No. 8(iv) of the Income-tax Act, 2025. The 10% rate and ₹20,000 threshold are unchanged.
@@ -8,6 +8,8 @@ Tax law update: since 1 April 2026, Section 194R is covered by Section 393(1), T
 Industry Playbook 
 
 # Loyalty programs for solar brands: installers, integrators and electricians 
+
+A solar loyalty program should reward the rooftop installer or EPC integrator, who chooses every brand in the system. The price gap between panel brands in a quote is often under ₹4,000, so a few hundred rupees per panel in verified rewards, certification tiers and priority service can tilt the quote without touching list price. 
 
 A homeowner buys "solar", not a panel brand — the rooftop installer or EPC integrator decides whose modules and inverters go on the roof. In a subsidy-charged residential market crowded with new installers, the brand that owns installer loyalty owns the quote. This playbook covers the solar channel in India, serial-registration mechanics, per-installation ₹ economics, certification tiers, the long-sales-cycle problem and a full [influencer loyalty](https://unotags.com/solutions/influencer-loyalty-program.html) blueprint for panel and inverter brands. 
 

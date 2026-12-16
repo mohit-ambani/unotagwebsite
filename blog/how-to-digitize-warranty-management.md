@@ -1,13 +1,13 @@
 Title: How to Digitize Warranty Management in 7 Steps
 URL: https://unotags.com/blog/how-to-digitize-warranty-management.html
-Updated: 2026-09-08
+Updated: 2026-12-16
 Summary: Digital warranty management replaces cards and paper with a serialised code per unit, registration on WhatsApp at the moment of sale or installation.
 
 How-To Guide 
 
 # How to digitize warranty management 
 
-Most Indian brands still run warranty on a card in the box and a register at the service centre. The result is that a few percent of units are ever registered, claims are argued over dates, and the brand learns about a bad batch a year late. Digitising is not an IT project. It is seven decisions, made in order. 
+To digitize warranty management, put a unique code on each unit, register it by WhatsApp scan, capture the invoice, installer and customer, and take claims on the same code. Then route claims to service partners by PIN code, track failures, and pay dealers and installers a small reward for each registration. 
 
 By [Abhay Singh](https://unotags.com/about.html), CTO, Unotag · Updated 8 September 2026 
 

@@ -1,6 +1,6 @@
 Title: Sales Incentive Programs & Partner Payout Automation | Unotag
 URL: https://unotags.com/solutions/sales-incentive-programs.html
-Updated: 2026-11-10
+Updated: 2026-12-16
 Summary: Design and automate sales incentive programs — slabs, schemes, contests and partner payout programs with real-time leaderboards.
 
 Tax law update: since 1 April 2026, Section 194R is covered by Section 393(1), Table Sl. No. 8(iv) of the Income-tax Act, 2025. The 10% rate and ₹20,000 threshold are unchanged.
@@ -9,7 +9,7 @@ Sales Incentives
 
 # Schemes your channel can see and chase. 
 
-Most incentive schemes die in Excel — opaque targets, late payouts, zero trust. Unotag makes every slab, contest and payout visible in real time and paid in seconds. 
+Unotag runs sales incentive programs where partners can see every slab, contest and payout in real time. Scans, invoices or ERP data verify each achievement, and approved payouts go out automatically by UPI, voucher or credit note. You see the lift and cost of each scheme. 
 
 +44%
 

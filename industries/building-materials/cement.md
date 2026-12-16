@@ -1,13 +1,13 @@
 Title: Cement Loyalty & Dealer Incentive Programs | Unotag
 URL: https://unotags.com/industries/building-materials/cement.html
-Updated: 2026-11-10
+Updated: 2026-12-16
 Summary: Channel loyalty programs for cement brands — QR code loyalty, dealer incentives and trade schemes engaging masons, contractors, painters and more.
 
 Building Materials → Cement 
 
 # Mason loyalty + dealer slabs for cement's 500-million-bag market. 
 
-Bag-level QR with mason rewards, IHB engagement, retailer secondary-sales tracking and project-based bulk slabs. 
+Unotag helps cement brands reward masons on every bag and calculate every dealer scheme daily instead of in Excel. Dealers see their next slab in time to act, and milestone schemes smooth lifting through the month. Cash discount and collection schemes reward dealers who pay on time. 
 
 What we solve
 

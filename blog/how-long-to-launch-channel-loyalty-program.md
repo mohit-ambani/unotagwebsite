@@ -1,6 +1,6 @@
 Title: How Long Does It Take to Launch a Channel Loyalty Program?
 URL: https://unotags.com/blog/how-long-to-launch-channel-loyalty-program.html
-Updated: 2026-09-05
+Updated: 2026-12-16
 Summary: A realistic timeline from decision to first payout: two to six weeks for an invoice-based program, six to twelve weeks when QR codes must be printed.
 
 Tax law update: since 1 April 2026, Section 194R is covered by Section 393(1), Table Sl. No. 8(iv) of the Income-tax Act, 2025. The 10% rate and ₹20,000 threshold are unchanged.
@@ -9,7 +9,7 @@ How-To Guide
 
 # How long to launch a channel loyalty program? 
 
-The sales deck says four weeks. The packaging vendor says twelve. Both are right about different programs. This is the timeline as it actually runs, with the items that most often add a month and how to keep them off the critical path. 
+A channel loyalty program typically takes two to six weeks to launch if it is invoice-based, and six to twelve weeks if it uses QR scans, because codes must be printed into packaging. Start packaging artwork, WhatsApp template approval, tax sign-off and ERP integration in week one, since these most often add a month. 
 
 By [Mehul Jain](https://unotags.com/about.html), Co-founder & COO, Unotag · Updated 5 September 2026 
 

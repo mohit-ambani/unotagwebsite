@@ -1,13 +1,13 @@
 Title: Electrical Dealer Strategy: Segmentation and Scheme Mix
 URL: https://unotags.com/blog/electrical-dealer-strategy.html
-Updated: 2026-10-14
+Updated: 2026-12-16
 Summary: A practical electrical dealer strategy for wire, switchgear, fan and lighting brands in India: how to structure the channel, segment dealers and more.
 
 Industry Playbooks 
 
 # An electrical dealer strategy that holds up 
 
-Electrical brands sell several different businesses through the same dealer. Wire moves on price and copper rates, switchgear and modular switches on brand and design, fans and lighting on seasons and the end customer. A dealer strategy has to respect those differences while still giving each dealer one clear picture of where he stands. 
+A good electrical dealer strategy segments dealers by category strength and potential, not only by size. Run wire, switchgear, fan and lighting schemes on one engine so each dealer sees one next target, tie part of the reward to timely payment, and send sales officers to dealers who can cross a slab. 
 
 By [Abhay Singh](https://unotags.com/about.html), CTO, Unotag · Updated 14 October 2026 
 

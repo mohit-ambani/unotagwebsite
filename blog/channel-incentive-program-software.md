@@ -1,6 +1,6 @@
 Title: Channel Incentive Program Software: What It Must Do
 URL: https://unotags.com/blog/channel-incentive-program-software.html
-Updated: 2026-08-01
+Updated: 2026-12-16
 Summary: What to demand from channel incentive management software — scheme configuration without engineering, claim validation, accrual and settlement, 194R and more.
 
 Tax law update: since 1 April 2026, Section 194R is covered by Section 393(1), Table Sl. No. 8(iv) of the Income-tax Act, 2025. The 10% rate and ₹20,000 threshold are unchanged.
@@ -9,7 +9,7 @@ Technology
 
 # Channel incentive software: what it must do 
 
-Most Indian manufacturers run channel incentives on a combination of ERP extracts, distributor claim emails and a spreadsheet owned by one person in trade marketing who cannot take leave in the last week of a quarter. That works until it does not, and the failure is usually a settlement dispute nobody can reconstruct. 
+Channel incentive program software must let your team set up a scheme without a developer, check claims against invoice or scan data, and settle without manual reconciliation. It should also keep every scheme in one member ledger, total Section 393 (formerly 194R) benefits per PAN and leave an audit trail you can use in a dispute. 
 
 By [Abhay Singh](https://unotags.com/about.html), CTO, Unotag · Updated 1 August 2026 
 

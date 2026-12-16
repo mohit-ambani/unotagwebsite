@@ -1,13 +1,13 @@
 Title: Running a Counterfeit Detection Programme in the Field
 URL: https://unotags.com/blog/counterfeit-detection-field-programme.html
-Updated: 2026-08-01
+Updated: 2026-12-16
 Summary: Turning verification technology into a working brand-protection programme — market surveys, field officer training, evidence handling and more.
 
 Brand Protection 
 
 # Running a counterfeit detection programme 
 
-Buying verification software is the easy part. What determines whether counterfeits actually reduce is everything around it: who photographs what, how often, how evidence is handled, and what happens when a distributor is implicated. Most programmes fail operationally rather than technically. 
+Run a counterfeit detection programme with five parts: systematic market surveys, field officers trained in a set photo routine, disciplined evidence handling, mapping of verdicts by area, and a clear escalation path to distributors and legal. Software tells you whether a pack is genuine, but these steps decide whether fakes reduce. 
 
 By [Mehul Jain](https://unotags.com/about.html), Co-founder & COO, Unotag · Updated 1 August 2026 
 

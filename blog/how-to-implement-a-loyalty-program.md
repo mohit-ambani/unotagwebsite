@@ -1,6 +1,6 @@
 Title: How to Implement a Loyalty Program
 URL: https://unotags.com/blog/how-to-implement-a-loyalty-program.html
-Updated: 2026-07-21
+Updated: 2026-12-16
 Summary: Loyalty program implementation for Indian brands — QR serialisation at the print line, SKU-to-points mapping, PAN KYC, field training and more.
 
 Tax law update: since 1 April 2026, Section 194R is covered by Section 393(1), Table Sl. No. 8(iv) of the Income-tax Act, 2025. The 10% rate and ₹20,000 threshold are unchanged.
@@ -8,6 +8,8 @@ Tax law update: since 1 April 2026, Section 194R is covered by Section 393(1), T
 How-To Guide 
 
 # How to implement a loyalty program: from approved design to live scans 
+
+To implement a loyalty program, put a unique QR code on every unit, map each SKU to points, set up mobile, PAN and bank KYC, then train your team and enrol members. Run 200 to 500 paid test scans before you go live, followed by four to six weeks of close support. 
 
 The board has approved the scheme; now someone has to put a serialised QR on ten million packs, capture PAN from forty thousand retailers, and make sure the first UPI payout lands in seconds. This is the execution half of the story that most guides skip — serialisation at the print line, SKU-to-points mapping, KYC, enrolment drives, helpdesk and hypercare. For the strategy half — objectives, budgets, pilot selection — start with the [90-day launch playbook](https://unotags.com/blog/how-to-launch-a-loyalty-program.html); this article assumes those decisions are made. 
 

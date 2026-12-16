@@ -1,6 +1,6 @@
 Title: Loyalty Programs for Lubricant Brands: Win Mechanics
 URL: https://unotags.com/blog/loyalty-programs-lubricant-brands.html
-Updated: 2026-07-21
+Updated: 2026-12-16
 Summary: Lubricant loyalty program design for India — mechanic lid-code rewards, spare-parts counter schemes, ₹ per-pack economics, counterfeit-oil control and more.
 
 Tax law update: since 1 April 2026, Section 194R is covered by Section 393(1), Table Sl. No. 8(iv) of the Income-tax Act, 2025. The 10% rate and ₹20,000 threshold are unchanged.
@@ -8,6 +8,8 @@ Tax law update: since 1 April 2026, Section 194R is covered by Section 393(1), T
 Industry Playbook 
 
 # Loyalty programs for lubricant brands: winning mechanics and spare-parts counters 
+
+A lubricant loyalty program should reward two people: the mechanic who pours the oil and the spare-parts counter that stocks it. A mechanic who does not own the garage earns nothing from the margin stack, so a ₹25 lid-code reward can change what he recommends. The same QR also works against counterfeit oil. 
 
 Nobody asks the vehicle owner which engine oil goes in — the mechanic pours what he trusts, and the spare-parts counter stocks what moves. Lubricants are therefore a two-front loyalty war: the bazaar counter that shelves your can, and the mechanic who opens it. This playbook covers the Indian engine-oil channel, per-pack reward economics in ₹, lid-code mechanics, the counterfeit-oil problem, seasonality and a full [influencer loyalty](https://unotags.com/solutions/influencer-loyalty-program.html) blueprint for lubricant brands. 
 

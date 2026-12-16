@@ -1,13 +1,13 @@
 Title: Mechanic Loyalty Programs for Lubricants, Batteries & Auto Parts
 URL: https://unotags.com/blog/mechanic-loyalty-programs.html
-Updated: 2026-06-04
+Updated: 2026-12-16
 Summary: Mechanic loyalty program design for the automotive aftermarket — lubricant lid codes, battery warranty linkage, garage tiers and more.
 
 Influencer Loyalty 
 
 # Mechanic loyalty programs: the garage floor is the point of sale 
 
-In the aftermarket, the vehicle owner asks one question — 'kaunsa daloon?' — and the mechanic's answer is the sale. Lubricants, batteries, filters, brake parts and spark plugs are mechanic-recommended categories, and mechanic loyalty programs are the aftermarket's core growth lever. 
+A mechanic loyalty program pays garage mechanics by instant UPI when they scan a code on a lubricant cap, battery or part carton during fitment. Typical rewards are ₹10 to ₹60 per lubricant pack and ₹50 to ₹200 per battery. The same scan checks that the product is genuine. 
 
 ## Program mechanics for the garage 
 

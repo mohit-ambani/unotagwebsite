@@ -1,13 +1,13 @@
 Title: How to Create a Tiles Incentive Program for Dealers
 URL: https://unotags.com/blog/how-to-create-tiles-incentive-program.html
-Updated: 2026-10-14
+Updated: 2026-12-16
 Summary: Step-by-step setup of a tiles incentive program: value and range schemes for dealers and showrooms, display incentives with approvals.
 
 Program Design 
 
 # How to create a tiles incentive program 
 
-A tile sale is decided in three places: the showroom, where the customer picks a design from what is on display; the architect's or builder's desk, where large orders are specified; and the site, where the tile mason says whether the tile lays well. A tiles incentive program has to reward the showroom for range and display, keep project pricing under control, and give the mason a reason to favour your boxes. 
+To create a tiles incentive program, reward dealers and showrooms on value and on the range they stock and display, with photo proof of displays. Run project pricing as an approved scheme, prove sub-dealer purchases with invoices or bill photos, and put a QR code on each box so tile masons can earn. 
 
 By [Abhay Singh](https://unotags.com/about.html), CTO, Unotag · Updated 14 October 2026 
 

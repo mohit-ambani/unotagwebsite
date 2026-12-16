@@ -1,6 +1,6 @@
 Title: Plumber Coupons: In-Pack Codes, Scratch Cards and QR
 URL: https://unotags.com/blog/plumber-coupons-and-reward-codes.html
-Updated: 2026-08-01
+Updated: 2026-12-16
 Summary: How plumber coupons work in India — in-pack coupon codes, scratch cards, QR reward codes and SMS codes for pipes, fittings and sanitaryware.
 
 Tax law update: since 1 April 2026, Section 194R is covered by Section 393(1), Table Sl. No. 8(iv) of the Income-tax Act, 2025. The 10% rate and ₹20,000 threshold are unchanged.
@@ -9,7 +9,7 @@ Coupon Mechanics
 
 # Plumber coupons: in-pack codes, scratch cards and QR rewards explained 
 
-Coupons are the oldest trade-incentive mechanic in India and the most misunderstood. A coupon is not a reward — it is a carrier for a reward, and the choice of carrier decides who can claim it, how much of your budget reaches the plumber, and how much leaks to counters, competitors and outright fraud. This guide covers the four carriers used in plumbing, what each costs, and when each is the right answer. 
+Plumber coupons come in four forms: paper scratch cards, printed codes claimed by SMS or WhatsApp, serialised QR coupons, and digital coupons issued after a scan. Serialised QR is the default in 2026, with 55–80% redemption against 25–45% for paper. Place it inside the pack so the plumber claims it, not the counter. 
 
 By [Abhay Singh](https://unotags.com/about.html), CTO, Unotag · Updated 1 August 2026 
 

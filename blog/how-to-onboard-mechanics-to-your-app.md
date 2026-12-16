@@ -1,13 +1,13 @@
 Title: How to Onboard Mechanics to Your App
 URL: https://unotags.com/blog/how-to-onboard-mechanics-to-your-app.html
-Updated: 2026-10-14
+Updated: 2026-12-16
 Summary: A practical plan to bring mechanics and garages into an auto parts loyalty app: where to find them, enrolment through WhatsApp with no download.
 
 Operations 
 
 # How to onboard mechanics to your app 
 
-Mechanics are busy, often work with oil on their hands, and have been signed up to loyalty apps before that never paid. Registration numbers alone mean little. What matters is how many mechanics make a first valid scan, get paid for it the same day, and scan again the next week. This post covers how to reach them and how to turn a registration into a habit. 
+To onboard mechanics, go through the spare-part retailers and field staff they already trust, and let them enrol by scanning a product QR on WhatsApp with no app download. Pay the first reward by UPI on the first valid scan. Judge success by repeat scans and activity at 30 days, not registrations. 
 
 By [Mohit Ambani](https://unotags.com/about.html), Director & Co-founder, Unotag · Updated 14 October 2026 
 

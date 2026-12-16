@@ -1,13 +1,13 @@
 Title: How to Onboard Agro-Dealers to Your App Before the Season Starts
 URL: https://unotags.com/blog/how-to-onboard-agro-dealers-to-your-app.html
-Updated: 2026-10-14
+Updated: 2026-12-16
 Summary: A practical plan to get agro-dealers and krishi kendras onto your scheme app or WhatsApp program: building the dealer list from distributor invoices.
 
 Operations 
 
 # How to get agro-dealers onto your app, and using it 
 
-Agro-dealers are busy for a few weeks a year and quiet for the rest. That makes the timing of onboarding as important as the method. A dealer enrolled in the lean months, who earns something small in his first week, is ready when the season starts. One asked to download an app in the middle of the rush usually is not. 
+To onboard agro-dealers, enrol them in the lean months before the season, starting from the dealer list in your distributors' invoices. Make the first step WhatsApp or a light app with voice in their language, and give a small, real reward in the first week. Measure first claims or scans, not downloads. 
 
 By [Mohit Ambani](https://unotags.com/about.html), Director & Co-founder, Unotag · Updated 14 October 2026 
 

@@ -1,6 +1,6 @@
 Title: How to Create a Solar and Inverter Incentive Program
 URL: https://unotags.com/blog/how-to-create-solar-inverter-incentive-program.html
-Updated: 2026-10-14
+Updated: 2026-12-16
 Summary: A step-by-step guide for inverter, battery and solar brands in India to create an incentive program: rewarding installers and more.
 
 Tax law update: since 1 April 2026, Section 194R is covered by Section 393(1), Table Sl. No. 8(iv) of the Income-tax Act, 2025. The 10% rate and ₹20,000 threshold are unchanged.
@@ -9,7 +9,7 @@ Program Design
 
 # How to create a solar and inverter incentive program 
 
-A household asks the local dealer or electrician which inverter and battery to buy, and on rooftop solar it relies on the installer or EPC partner for almost every choice. These are the people an incentive program has to reach, and every unit they install carries a serial number that can prove it. 
+To create a solar and inverter incentive program, reward installers, electricians and EPC partners for each system they install, using the serial QR scan as proof and warranty registration. Pay installers instantly by UPI, run dealer slabs and exchange schemes on invoices, and pilot through one summer before national rollout. 
 
 By [Abhay Singh](https://unotags.com/about.html), CTO, Unotag · Updated 14 October 2026 
 

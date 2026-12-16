@@ -1,6 +1,6 @@
 Title: How to Start a Plumber Loyalty Program: A Step-by-Step Plan
 URL: https://unotags.com/blog/how-to-start-a-plumber-loyalty-program.html
-Updated: 2026-08-01
+Updated: 2026-12-16
 Summary: A practical step-by-step plan to launch a plumber loyalty program in India — SKU selection, code placement, reward economics, dealer alignment and more.
 
 Tax law update: since 1 April 2026, Section 194R is covered by Section 393(1), Table Sl. No. 8(iv) of the Income-tax Act, 2025. The 10% rate and ₹20,000 threshold are unchanged.
@@ -9,7 +9,7 @@ How-To Guide
 
 # How to start a plumber loyalty program: a step-by-step plan 
 
-The failure mode of a first plumber program is almost never technology. It is launching statewide in month one with rates nobody stress-tested, codes printed where the counter can reach them, and dealers who first hear about the scheme from their customers. This is the sequence that avoids all three, with the decisions laid out in the order you actually have to make them. 
+To start a plumber loyalty program, define one business outcome, choose which SKUs carry codes, fix code placement, then set reward rates from margin. Brief dealers before you announce, and prove the payout system first. Pilot in two districts for six weeks before you scale, and provision for Section 393 (formerly 194R) from day one. 
 
 By [Mehul Jain](https://unotags.com/about.html), Co-founder & COO, Unotag · Updated 1 August 2026 
 

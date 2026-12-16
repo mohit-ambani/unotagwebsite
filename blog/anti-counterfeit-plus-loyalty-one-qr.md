@@ -1,6 +1,6 @@
 Title: Anti-Counterfeit + Loyalty on One QR: Two Problems, One Code
 URL: https://unotags.com/blog/anti-counterfeit-plus-loyalty-one-qr.html
-Updated: 2026-07-21
+Updated: 2026-12-16
 Summary: How one serialised QR pays trade rewards and catches fakes — duplicate-scan detection, geo-anomalies and more.
 
 Tax law update: since 1 April 2026, Section 194R is covered by Section 393(1), Table Sl. No. 8(iv) of the Income-tax Act, 2025. The 10% rate and ₹20,000 threshold are unchanged.
@@ -8,6 +8,8 @@ Tax law update: since 1 April 2026, Section 194R is covered by Section 393(1), T
 QR & Anti-Counterfeit 
 
 # Anti-counterfeit + loyalty on one QR: two problems, one code 
+
+One serialised QR code can handle both anti-counterfeit checks and loyalty rewards. The scan that pays an electrician ₹15 for a coil also checks the code, so every counter gets a paid, motivated inspector. Holograms lack this, because nobody has a reason to verify them. Your loyalty budget then funds brand protection too. 
 
 Brands usually buy brand protection and channel loyalty as separate projects with separate budgets — holograms and lawyers on one side, points and payouts on the other. That is a category error. The same serialised QR that pays an electrician ₹15 for scanning a coil is also the most powerful counterfeit-detection sensor ever deployed in Indian trade, because it puts a paid, motivated inspector at every counter. Here is how [anti-counterfeit](https://unotags.com/solutions/anti-counterfeit.html) and loyalty share one code, one budget and one scan. 
 

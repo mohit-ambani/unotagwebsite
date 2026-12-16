@@ -1,13 +1,13 @@
 Title: Hardware Fittings Channel Loyalty and Incentive Programs
 URL: https://unotags.com/industries/building-materials/hardware-fittings.html
-Updated: 2026-11-10
+Updated: 2026-12-16
 Summary: Door and window fittings, locks and architectural hardware are chosen by carpenters, aluminium fabricators and architects.
 
 Hardware Fittings 
 
 # Channel programs for hardware fittings. 
 
-Door and window fittings, locks and architectural hardware are chosen by carpenters, aluminium fabricators and architects, and stocked by hardware retailers who follow their requests. Unotag rewards the people who fit and specify your hardware, verifies genuine products and runs retailer and dealer schemes on real sales. 
+Unotag helps hardware fittings brands become the default choice of fabricators and carpenters, who scan each pack to earn and to check it is genuine. Retailers get range and mix incentives that put a fuller range on more counters, and a specifier program links architects' projects to orders. 
 
 What we solve
 

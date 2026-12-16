@@ -1,6 +1,6 @@
 Title: Types of Retailer Schemes for Paint Brands
 URL: https://unotags.com/blog/types-of-retailer-schemes-paints.html
-Updated: 2026-07-10
+Updated: 2026-12-16
 Summary: 12 retailer / sub-dealer scheme types for paint brands in India — tinting machine placement, exclusive counter conversion, painter-dealer linkage and more.
 
 Tax law update: since 1 April 2026, Section 194R is covered by Section 393(1), Table Sl. No. 8(iv) of the Income-tax Act, 2025. The 10% rate and ₹20,000 threshold are unchanged.
@@ -8,6 +8,8 @@ Tax law update: since 1 April 2026, Section 194R is covered by Section 393(1), T
 Retailer Schemes · Paints 
 
 # Types of retailer schemes for paint brands 
+
+The main retailer schemes for paint brands are tinting machine placement, exclusive counters, painter linkage, pre-Diwali stocking and premium-mix upgrades. A counter with your tinting machine stocks only neutral bases and colourants, so it can offer a wide range of your shades. 
 
 Paint is the most dealer-intense category in Indian building materials: the counter that houses your tinting machine, stocks your emulsion range and feeds your painters effectively is your distribution. This guide maps every major [retailer scheme](https://unotags.com/solutions/retailer-schemes.html) type paint brands run for dealers and sub-dealers — machine placement, exclusive counters, painter linkage, pre-Diwali stocking, premium-mix upgrades — with typical ₹ economics, when each works, and the gaming risks that drain scheme budgets. 
 

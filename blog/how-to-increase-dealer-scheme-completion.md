@@ -1,13 +1,13 @@
 Title: How to Increase Dealer Scheme Completion: 8 Levers
 URL: https://unotags.com/blog/how-to-increase-dealer-scheme-completion.html
-Updated: 2026-10-14
+Updated: 2026-12-16
 Summary: Most dealers who miss a scheme slab miss it by a small margin and never knew how close they were.
 
 Program Design 
 
 # How to get more dealers to complete the schemes they are in 
 
-A scheme only changes behaviour if the dealer knows where he stands while there is still time to act. In most channels the dealer learns his position when the credit note arrives, weeks after the period closed. The dealers who missed the slab by a few percent are the expensive failure: they were willing, they were close, and nobody told them. 
+To increase dealer scheme completion, show each dealer during the period how far he is from the next slab and what crossing it is worth. Combine all his schemes into one next target, send near-miss nudges in his language, and give sales officers a list of the dealers closest to a slab. 
 
 By [Mehul Jain](https://unotags.com/about.html), Co-founder & COO, Unotag · Updated 14 October 2026 
 

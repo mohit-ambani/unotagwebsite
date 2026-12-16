@@ -1,13 +1,13 @@
 Title: Dealer Scheme Visibility: Show Dealers the Next Target
 URL: https://unotags.com/blog/dealer-app-next-target-scheme-visibility.html
-Updated: 2026-10-04
+Updated: 2026-12-16
 Summary: Dealers running several schemes at once cannot tell which purchase figure pays best.
 
 Program Design 
 
 # Dealer scheme visibility: state the next target, do not make the dealer guess 
 
-A dealer with one scheme knows where he stands. A dealer with a volume slab, a growth scheme, a premium product scheme and a quarterly bonus running together does not, and neither does the sales officer standing in front of him. The purchase that pays best is hidden in the overlap between schemes. This page is about putting that number on the screen. 
+Dealer scheme visibility means your dealer can see, at any point in the period, what he is earning across all schemes and how much more to buy to earn more. Show the nearest target and the two after it, each with the extra quantity needed and the earning it unlocks. 
 
 By [Mohit Ambani](https://unotags.com/about.html), Director & Co-founder, Unotag · Updated 4 October 2026 
 

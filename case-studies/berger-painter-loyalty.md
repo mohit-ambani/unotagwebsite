@@ -1,13 +1,13 @@
 Title: Berger Paints Case Study — Influencer Loyalty Program | Unotag
 URL: https://unotags.com/case-studies/berger-painter-loyalty.html
-Updated: 2026-06-05
+Updated: 2026-12-16
 Summary: How Unotag designed and ran a influencer loyalty program for painters & contractors in paints — the full program architecture, rollout and value delivered.
 
 Paints · Influencer Loyalty 
 
 # Berger Paints: influencer loyalty for painters & contractors 
 
-Paint is India's most influencer-mediated category — the painter or contractor specifies brand, finish and system on the overwhelming majority of repaint jobs. Every major brand runs a painter program, the incumbent's is decades old, and painters hold simultaneous memberships. The competition is not for enrolment but for the next can's scan. 
+Berger Paints used Unotag to compete for painters on payment speed and scheme design, not on higher rates. Painters scan a can and receive UPI in seconds, earn more on premium emulsions, and get a bonus when primer, putty and topcoat are scanned at one site. Contractors earn on their team's scans. 
 
 ## The challenge 
 
