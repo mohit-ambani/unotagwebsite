@@ -17,6 +17,16 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
 # page -> (heading, [(slug, category, title), ...])
 MAP = {
+    "solutions/retailer-incentives.html": ("Further reading on retailer incentives", [
+        ("retailer-incentive-program", "Fundamentals", "Retailer Incentive Program: The Complete Guide"),
+        ("dealer-retailer-franchisee-fos-incentives-compared", "Strategy", "Dealer, Retailer, Franchisee and FOS Incentives Compared"),
+        ("channel-partner-incentive-app", "Platform", "Channel Partner Incentive App"),
+    ]),
+    "solutions/scheme-implementation.html": ("Further reading on scheme implementation", [
+        ("dealer-scheme-digitisation-rollout", "How-To Guide", "Dealer Scheme Digitisation: The Rollout"),
+        ("dealer-scheme-engine", "Fundamentals", "What Is a Dealer Scheme Engine?"),
+        ("dealer-scheme-what-if-cost-projection", "Program Design", "Scheme Cost Projection and What-If Analysis"),
+    ]),
     "features/qr-programs.html": ("Further reading on QR code programs", [
         ("qr-code-program", "Fundamentals", "What Is a QR Code Program?"),
         ("how-to-create-a-qr-code-loyalty-program", "How-To Guide", "How to Create a QR Code Loyalty Program"),
@@ -37,6 +47,9 @@ MAP = {
     ]),
 
     "features/dealer-incentives.html": ("Further reading on channel incentives", [
+        ("dealer-scheme-engine", "Fundamentals", "What Is a Dealer Scheme Engine?"),
+        ("how-to-calculate-dealer-scheme-payout", "How-To Guide", "How to Calculate a Dealer Scheme Payout"),
+        ("types-of-dealer-schemes-india", "Program Design", "Types of Dealer Schemes in India"),
         ("channel-incentive-programs", "Fundamentals", "Channel Incentive Programs: The Complete Guide"),
         ("dealer-incentive-programs", "Program Design", "Dealer Incentive Programs"),
         ("sales-incentive-for-dealers", "Program Design", "15 Sales Incentive Structures for Dealers"),
@@ -45,6 +58,8 @@ MAP = {
         ("incentive-slab", "Program Design", "Incentive Slab Design"),
     ]),
     "solutions/sales-incentive-programs.html": ("Further reading on incentive design", [
+        ("dealer-retailer-franchisee-fos-incentives-compared", "Strategy", "Dealer, Retailer, Franchisee and FOS Incentives Compared"),
+        ("feet-on-street-incentive-program", "Program Design", "Feet on Street Incentive Programs"),
         ("channel-incentive-programs", "Fundamentals", "Channel Incentive Programs: The Complete Guide"),
         ("channel-incentive-vs-channel-loyalty", "Fundamentals", "Channel Incentives vs Channel Loyalty"),
         ("channel-incentive-program-software", "Technology", "Channel Incentive Program Software"),
@@ -95,6 +110,8 @@ MAP = {
         ("what-retailers-want-from-brands", "Retailer Loyalty", "What Retailers Want From Brands"),
     ]),
     "solutions/channel-partner-engagement.html": ("Further reading on partner engagement", [
+        ("channel-partner-scheme-management", "Fundamentals", "Channel Partner Scheme Management"),
+        ("channel-partner-incentive-app", "Platform", "Channel Partner Incentive App"),
         ("channel-partner-engagement-tools", "Technology", "12 Channel Partner Engagement Tools"),
         ("channel-rewards-program", "Program Design", "Channel Rewards Programs"),
         ("dealer-engagement-ideas", "Program Design", "Dealer Engagement Ideas"),

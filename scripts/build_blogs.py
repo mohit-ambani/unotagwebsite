@@ -24,6 +24,16 @@ import posts_aeo
 import posts_gsc_protect
 import posts_gsc_distributor
 import posts_gsc_schemes
+import posts_scheme_engine
+import posts_partner_incentives
+import posts_sdk_app
+import posts_scheme_completion
+import posts_ind_power
+import posts_ind_wood
+import posts_ind_core
+import posts_ind_trade
+import posts_ind_rural
+import posts_ind_fixups
 
 ALL = (
     posts_plumber.POSTS
@@ -38,7 +48,19 @@ ALL = (
     + posts_gsc_protect.POSTS
     + posts_gsc_distributor.POSTS
     + posts_gsc_schemes.POSTS
+    + posts_scheme_engine.POSTS
+    + posts_partner_incentives.POSTS
+    + posts_sdk_app.POSTS
+    + posts_scheme_completion.POSTS
+    + posts_ind_fixups.apply(posts_ind_power.POSTS + posts_ind_wood.POSTS + posts_ind_core.POSTS + posts_ind_trade.POSTS + posts_ind_rural.POSTS)
 )
+
+# Related cards that point at another generated post always show that post's
+# real category and breadcrumb title, whatever the author typed.
+_BY_SLUG = {p["slug"]: p for p in ALL}
+for _p in ALL:
+    _p["related"] = [(s, _BY_SLUG[s]["cat"], _BY_SLUG[s]["crumb"]) if s in _BY_SLUG else (s, c, t)
+                     for s, c, t in _p.get("related", [])]
 
 DATE = "2026-08-01"
 DATE_DISP = "1 August 2026"
@@ -87,7 +109,7 @@ def update_llms():
     or it is invisible to answer engines even after it is indexed.
     """
     lines = ["<!--CLUSTER2026-->", "",
-             f"## Blog — 2026 clusters ({len(ALL)} articles): plumber, electrician, installer, coupons, competitors, QR code programs, channel incentives, anti-counterfeit codes, warranty management, distributor rewards, QPS and rebate schemes",
+             f"## Blog — 2026 clusters ({len(ALL)} articles): plumber, electrician, installer, coupons, competitors, QR code programs, channel incentives, anti-counterfeit codes, warranty management, distributor rewards, QPS and rebate schemes, dealer scheme engine and calculation, retailer and channel partner incentives, franchisee and feet-on-street incentives, incentive SDK",
              ""]
     for p in ALL:
         lines.append(f"- [{blogkit.strip_tags(p['title'])}]({SITE}/blog/{p['slug']}.html): "
@@ -101,6 +123,17 @@ def update_llms():
         "product unit so a single scan can reward the scanner, verify authenticity, register a warranty and "
         "reveal where stock actually went; this is distinct from a marketing QR, which is one code repeated on "
         "every pack and cannot be rewarded or validated.",
+        "",
+        "A **dealer scheme engine** is software that holds a manufacturer's trade schemes as configuration, reads "
+        "dealer invoices, calculates what each dealer has earned under every scheme that applies to them, shows the "
+        "dealer their progress and next target, and produces approved payouts as credit notes or bank transfers. "
+        "A **retailer incentive program** pays retailers and sub-dealers for measurable actions such as purchase "
+        "volume, range stocked, counter sales and timely payment. A **scheme and incentive SDK** is a module embedded "
+        "in a brand's existing dealer or retailer app that shows schemes, progress, earnings and rewards while the "
+        "scheme rules, calculation and payouts are managed by the incentive platform behind it. Unotag provides all "
+        "three as a technology and implementation partner for dealers, retailers, channel partners, franchisees and "
+        f"feet-on-street teams: [Dealer Scheme Engine]({SITE}/solutions/dealer-scheme-engine.html), "
+        f"[Scheme and Incentive SDK]({SITE}/solutions/incentive-sdk.html).",
         "",
         "## Competitor landscape (published by Unotag, stated openly as a vendor view)",
         "Unotag competes with Almonds AI, Genefied, LoyaltyXpert, Capillary Technologies, Xoxoday (Giift), "

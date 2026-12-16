@@ -1,0 +1,419 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"/><meta name="viewport" content="width=device-width,initial-scale=1"/>
+<title>Unotag Platform: Scheme and Incentive Engine for Dealers</title>
+<link rel="preload" as="image" href="assets/img/platform/hero.webp" fetchpriority="high"/>
+<meta name="description" content="One platform to incentivise dealers, retailers, channel partners, franchisees and feet on street: a scheme engine that calculates every scheme."/>
+<meta name="keywords" content="dealer scheme engine, retailer incentive program, channel partner scheme management, channel partner incentives app, incentive SDK, dealer scheme calculation software, franchisee incentives, feet on street incentives"/>
+<link rel="canonical" href="https://unotags.com/platform.html"/>
+<meta property="og:title" content="Unotag Platform: Scheme and Incentive Engine for Dealers, Retailers and Channel Partners | Unotag"/>
+<meta property="og:description" content="One platform to incentivise dealers, retailers, channel partners, franchisees and feet on street: a scheme engine that calculates every scheme."/>
+<meta property="og:url" content="https://unotags.com/platform.html"/>
+<meta property="og:type" content="website"/>
+<meta property="og:site_name" content="Unotag"/>
+<meta property="og:image" content="https://unotags.com/assets/img/platform/hero.webp"/>
+<meta name="twitter:card" content="summary_large_image"/>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://unotags.com/"}, {"@type": "ListItem", "position": 2, "name": "Platform", "item": "https://unotags.com/platform.html"}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Service", "name": "Unotag scheme and incentive platform", "description": "One platform to incentivise dealers, retailers, channel partners, franchisees and feet on street: a scheme engine that calculates every scheme, shown to partners in your app through our SDK, our app or WhatsApp, with payouts by credit note, UPI and rewards.", "provider": {"@type": "Organization", "name": "Unotag", "url": "https://unotags.com/"}, "areaServed": "IN", "url": "https://unotags.com/platform.html", "serviceType": "Channel partner scheme and incentive management platform"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What does Unotag do?", "acceptedAnswer": {"@type": "Answer", "text": "Unotag is a technology and implementation partner for channel incentives in India. Its scheme engine calculates dealer, retailer, channel partner, franchisee and feet-on-street schemes from your invoices and field data, shows every partner their progress and next target, and settles payouts by credit note, UPI or rewards."}}, {"@type": "Question", "name": "What is a dealer scheme engine?", "acceptedAnswer": {"@type": "Answer", "text": "A dealer scheme engine is software that holds a manufacturer's trade schemes as configuration, reads dealer invoices, calculates what each dealer has earned under every scheme that applies to them, shows the dealer their progress and next target, and produces approved payouts as credit notes or bank transfers."}}, {"@type": "Question", "name": "What is a retailer incentive program?", "acceptedAnswer": {"@type": "Answer", "text": "A retailer incentive program pays retailers and sub-dealers for measurable actions such as purchase volume, range stocked, counter sales and timely payment. Purchases are proved by distributor invoice, invoice photo or product scan, and the incentive is paid as UPI cash, credit note, gifts or a reloadable card."}}, {"@type": "Question", "name": "We already have a dealer app. Can Unotag run schemes inside it?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. The Unotag SDK adds a scheme and incentive module inside your existing dealer or retailer app. Unotag manages the schemes, calculation, progress and payouts for your channel ecosystem, and your app carries on with ordering, catalogue, ledger and everything else."}}, {"@type": "Question", "name": "Which channel partners can Unotag incentivise?", "acceptedAnswer": {"@type": "Answer", "text": "Dealers and distributors, retailers and sub-dealers, channel partners such as contractors, electricians, plumbers, painters and mechanics, franchisees, and feet-on-street field teams. One engine calculates for all of them; the proof of the transaction and the app surface change by partner type."}}, {"@type": "Question", "name": "Is Unotag a software vendor or an implementation partner?", "acceptedAnswer": {"@type": "Answer", "text": "Both. The technology is the scheme engine, the partner app, WhatsApp, the SDK and the ERP integrations. Implementation covers digitising your scheme circulars, testing the engine against your worked examples, rollout by sales office, payout operations and reward fulfilment."}}, {"@type": "Question", "name": "How much does it cost?", "acceptedAnswer": {"@type": "Answer", "text": "Unotag pricing is based on monthly active users, from ₹30,000 a month for pilots to ₹3,00,000 a month for enterprise rollouts. A sandbox with your own schemes and channel structure is ready within 48 hours."}}, {"@type": "Question", "name": "Does Unotag still run QR-based loyalty programs?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Serialised QR codes remain one of three ways to prove a transaction, alongside ERP invoices and invoice photos read by AI. QR programs suit influencer loyalty and anti-counterfeit use; dealer and retailer schemes usually run on invoices."}}]}</script>
+<link rel="icon" type="image/svg+xml" href="favicon.svg"/>
+<link rel="preconnect" href="https://fonts.googleapis.com"/><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;600&display=swap" rel="stylesheet"/>
+<link rel="stylesheet" href="assets/styles.css?v=3"/>
+<script defer src="/_vercel/insights/script.js"></script>
+<link rel="alternate" type="text/markdown" title="Markdown version" href="https://unotags.com/platform.md">
+</head><body data-screen-label="Platform">
+<nav class="nav">
+  <div class="nav-inner">
+    <a class="nav-logo" href="index.html"><span class="nav-logo-mark"></span><span>unotag</span></a>
+    <div class="nav-links">
+      <div class="nav-dropdown">
+        <span class="nav-dropdown-trigger">Industries <svg width="10" height="10" viewBox="0 0 12 12" fill="none"><path d="M3 4.5L6 7.5L9 4.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></span>
+        <div class="nav-dropdown-menu">
+          <div class="nav-dd-group"><a class="nav-dd-item" href="industries/building-materials.html"><div class="nav-dd-icon"></div><div><div class="nav-dd-title">Building Materials</div><div class="nav-dd-sub">Paints, cement, tiles, plywood</div></div></a><div class="nav-dd-subs"><a href="industries/building-materials/electricals.html">Electrical</a><a href="industries/building-materials/pipes-fittings.html">Plumbing</a><a href="industries/building-materials/plywood.html">Plywood</a><a href="industries/building-materials/tiles.html">Tiles</a><a href="industries/building-materials/cement.html">Cement</a><a href="industries/building-materials/tmt-steel.html">TMT Steel</a><a href="industries/building-materials/adhesives.html">Adhesives</a><a href="industries/building-materials/hardware-fittings.html">Hardware Fittings</a></div></div>
+          <a class="nav-dd-item" href="industries/fmcg.html"><div class="nav-dd-icon"></div><div><div class="nav-dd-title">FMCG</div><div class="nav-dd-sub">Food, personal care, household</div></div></a>
+          <a class="nav-dd-item" href="industries/electronics.html"><div class="nav-dd-icon"></div><div><div class="nav-dd-title">Electronics</div><div class="nav-dd-sub">Appliances, devices, components</div></div></a>
+          <a class="nav-dd-item" href="industries/automotive.html"><div class="nav-dd-icon"></div><div><div class="nav-dd-title">Automotive Parts</div><div class="nav-dd-sub">Lubricants, batteries, tyres, spares</div></div></a>
+          <a class="nav-dd-item" href="industries/pharmaceuticals.html"><div class="nav-dd-icon"></div><div><div class="nav-dd-title">Pharmaceuticals</div><div class="nav-dd-sub">Chemists, stockists, OTC</div></div></a>
+          <a class="nav-dd-item" href="industries/cosmetics.html"><div class="nav-dd-icon"></div><div><div class="nav-dd-title">Cosmetics</div><div class="nav-dd-sub">Salons, advisors, counters</div></div></a>
+          <a class="nav-dd-item" href="industries/chemicals-fertilizers.html"><div class="nav-dd-icon"></div><div><div class="nav-dd-title">Chemicals &amp; Fertilizers</div><div class="nav-dd-sub">Agro-dealers, krishi kendras</div></div></a>
+          <a class="nav-dd-item" href="industries/apparel-hosiery.html"><div class="nav-dd-icon"></div><div><div class="nav-dd-title">Apparel &amp; Hosiery</div><div class="nav-dd-sub">MBOs, wholesalers, EBOs</div></div></a><a class="nav-dd-item" href="industries/solar-power-backup.html"><div class="nav-dd-icon"></div><div><div class="nav-dd-title">Solar &amp; Power Backup</div><div class="nav-dd-sub">Inverters, batteries, solar panels</div></div></a><a class="nav-dd-item" href="industries/footwear.html"><div class="nav-dd-icon"></div><div><div class="nav-dd-title">Footwear</div><div class="nav-dd-sub">MBOs, wholesalers, brand stores</div></div></a><a class="nav-dd-item" href="industries/furniture-hardware.html"><div class="nav-dd-icon"></div><div><div class="nav-dd-title">Furniture Fittings &amp; Hardware</div><div class="nav-dd-sub">Hinges, handles, locks, laminates</div></div></a><a class="nav-dd-item" href="industries/animal-feed-veterinary.html"><div class="nav-dd-icon"></div><div><div class="nav-dd-title">Animal Feed &amp; Veterinary</div><div class="nav-dd-sub">Cattle feed, supplements, vet supplies</div></div></a>
+        </div>
+      </div>
+      <a href="products/index.html">Products</a>
+      <a href="pricing.html">Pricing</a>
+      <a href="about.html">About</a>
+      <a href="careers.html">Careers</a>
+      <a href="blog/index.html">Blog</a>
+      <a href="case-studies/index.html">Case Studies</a>
+      <a class="btn btn-primary" style="padding:10px 18px;font-size:14px" href="contact.html">Book a Call</a>
+    </div>
+  </div>
+</nav>
+
+<style>
+.v-sec{padding:88px 0}
+.v-head{max-width:720px}
+.v-head h2{font-size:clamp(30px,4vw,46px);line-height:1.08}
+.v-head p{font-size:18px;color:var(--text-2);margin-top:14px}
+.v-center{margin:0 auto;text-align:center}
+.shot{position:relative;border-radius:28px;overflow:hidden;background:#EEF1FB}
+.shot img{width:100%;height:100%;object-fit:cover;display:block}
+.shade::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(14,27,51,0) 45%,rgba(14,27,51,.78) 100%);pointer-events:none}
+.cap{position:absolute;left:20px;right:20px;bottom:18px;color:#fff;z-index:2}
+.cap b{display:block;font-size:19px;font-weight:800;letter-spacing:-.01em;color:#fff}
+.cap span{display:block;font-size:13.5px;opacity:.92;margin-top:3px;color:#fff}
+.tag{position:absolute;top:14px;left:14px;z-index:2;background:rgba(255,255,255,.94);color:var(--accent);font-size:11px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;padding:6px 10px;border-radius:999px}
+
+/* hero */
+.hx{padding:56px 0 40px;position:relative;overflow:hidden}
+.hx-grid{display:grid;grid-template-columns:1.02fr 1fr;gap:56px;align-items:center}
+.hx h1{font-size:clamp(38px,5.2vw,64px);line-height:1.02;letter-spacing:-.03em}
+.hx .sub{font-size:19px;color:var(--text-2);margin-top:20px;max-width:520px}
+.hx-roles{display:flex;flex-wrap:wrap;gap:8px;margin-top:26px}
+.hx-roles span{font-size:13px;font-weight:700;padding:7px 13px;border-radius:999px;background:#fff;border:1px solid var(--line);color:var(--ink)}
+.hx-photo{position:relative}
+.hx-photo .shot{aspect-ratio:4/4.3;box-shadow:0 40px 80px -36px rgba(14,27,51,.45)}
+.fl{position:absolute;background:#fff;border:1px solid var(--line);border-radius:16px;box-shadow:0 20px 44px -18px rgba(14,27,51,.35);padding:13px 16px;z-index:3}
+.fl small{display:block;font-size:10px;font-weight:800;letter-spacing:.09em;text-transform:uppercase;color:var(--text-3)}
+.fl b{display:block;font-size:15px;font-weight:800;color:var(--ink);margin-top:3px}
+.fl i{font-style:normal;color:var(--green);font-weight:800}
+.fl .bar{height:7px;border-radius:999px;background:#E8ECF8;margin-top:9px;overflow:hidden;width:170px}
+.fl .bar div{height:100%;width:82%;background:var(--grad-1);border-radius:999px}
+.fl-a{top:26px;left:-28px}.fl-b{bottom:112px;right:-22px}.fl-c{bottom:26px;left:-18px}
+
+/* stats */
+.nums{display:grid;grid-template-columns:repeat(4,1fr);gap:0;border:1px solid var(--line);border-radius:24px;background:#fff;overflow:hidden}
+.nums div{padding:26px 28px;border-left:1px solid var(--line)}
+.nums div:first-child{border-left:none}
+.nums b{display:block;font-size:clamp(28px,3.4vw,42px);font-weight:800;letter-spacing:-.03em;background:var(--grad-1);-webkit-background-clip:text;background-clip:text;color:transparent}
+.nums span{font-size:13.5px;color:var(--text-3);font-weight:600}
+
+/* partners */
+.pgrid{display:grid;grid-template-columns:repeat(5,1fr);gap:16px;margin-top:44px}
+.pgrid a{display:block;aspect-ratio:3/4.4;transition:transform .25s}
+.pgrid a:hover{transform:translateY(-6px)}
+
+/* flow */
+.flow{display:grid;grid-template-columns:repeat(4,1fr);gap:28px;margin-top:52px;position:relative}
+.flow .st{position:relative;text-align:center}
+.flow .shot{aspect-ratio:1;border-radius:26px}
+.flow .n{position:absolute;top:-14px;left:-10px;width:42px;height:42px;border-radius:50%;background:var(--grad-1);color:#fff;font-weight:800;font-size:17px;display:flex;align-items:center;justify-content:center;z-index:3;box-shadow:0 10px 22px -8px rgba(79,70,229,.7)}
+.flow h4{font-size:18px;margin-top:16px}
+.flow p{font-size:14px;color:var(--text-3);margin-top:4px}
+.flow .st:not(:last-child)::after{content:"";position:absolute;top:calc(50% - 46px);right:-25px;width:22px;height:22px;background:#fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='none'%3E%3Cpath d='M3 8H13M13 8L8 3M13 8L8 13' stroke='%234F46E5' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/12px no-repeat;border:1px solid var(--line);border-radius:50%;z-index:4}
+
+/* engine diagram */
+.eng{display:grid;grid-template-columns:1fr 90px 1.15fr 90px 1fr;align-items:stretch;margin-top:52px}
+.eng-col{display:grid;grid-template-rows:repeat(4,1fr);gap:14px}
+.node{background:#fff;border:1px solid var(--line);border-radius:16px;padding:14px 18px;display:flex;flex-direction:column;justify-content:center;box-shadow:0 10px 26px -18px rgba(14,27,51,.3)}
+.node b{font-size:15.5px;color:var(--ink)}
+.node span{font-size:12.5px;color:var(--text-3);margin-top:2px}
+.eng svg{width:100%;height:100%;display:block}
+.core{border-radius:28px;background:linear-gradient(160deg,#4F46E5,#7C3AED 55%,#C026D3);color:#fff;padding:26px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;box-shadow:0 36px 70px -30px rgba(79,70,229,.75)}
+.core .shot{width:150px;aspect-ratio:1;border-radius:26px;background:#fff}
+.core b{font-size:24px;font-weight:800;margin-top:18px;color:#fff;letter-spacing:-.02em}
+.core span{font-size:13.5px;opacity:.92;margin-top:6px;color:#fff}
+.core em{font-style:normal;display:flex;flex-wrap:wrap;gap:6px;justify-content:center;margin-top:14px}
+.core em i{font-style:normal;font-size:11.5px;font-weight:700;background:rgba(255,255,255,.18);border:1px solid rgba(255,255,255,.3);padding:5px 10px;border-radius:999px;color:#fff}
+.eng-lab{display:grid;grid-template-columns:1fr 90px 1.15fr 90px 1fr;margin-top:40px;font-size:11px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--text-3)}
+.eng-lab span:nth-child(3){text-align:center}.eng-lab span:last-child{text-align:right}
+
+/* scheme kinds */
+.kinds{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:44px}
+.kind{background:#fff;border:1px solid var(--line);border-radius:20px;padding:20px 20px 18px}
+.kind svg{width:100%;height:84px;display:block}
+.kind b{display:block;font-size:16px;margin-top:12px;color:var(--ink)}
+.kind span{font-size:13px;color:var(--text-3)}
+
+/* before / after */
+.ba{display:grid;grid-template-columns:1fr 64px 1fr;gap:0;margin-top:44px;align-items:stretch}
+.ba-col{border-radius:24px;padding:26px;border:1px solid var(--line);background:#fff}
+.ba-col.new{background:linear-gradient(160deg,#EEF0FF,#FAF5FF);border-color:#D9DDFB}
+.ba-col h4{font-size:13px;letter-spacing:.1em;text-transform:uppercase;color:var(--text-3)}
+.ba-col.new h4{color:var(--accent)}
+.ba-row{display:flex;justify-content:space-between;gap:14px;padding:13px 0;border-top:1px solid var(--line);font-size:15px}
+.ba-row:first-of-type{border-top:none;margin-top:8px}
+.ba-row span{color:var(--text-3)}
+.ba-row b{color:var(--ink);text-align:right}
+.ba-mid{display:flex;align-items:center;justify-content:center;color:var(--accent)}
+
+/* surfaces */
+.surf{display:grid;grid-template-columns:1.5fr 1fr 1fr;grid-auto-rows:236px;gap:16px;margin-top:44px}
+.surf .shot img{position:absolute;inset:0}
+.surf .big{grid-row:span 2}
+.surf .big .cap b{font-size:30px;line-height:1.1}
+.surf .big .cap span{font-size:15.5px;max-width:420px}
+.surf .wide{grid-column:span 2}
+.cap .btn-w{color:var(--ink);opacity:1;width:max-content;display:inline-flex;align-items:center;gap:8px;margin-top:14px;background:#fff;color:var(--ink);font-weight:700;font-size:14px;padding:10px 16px;border-radius:12px}
+
+/* tech + impl */
+.duo{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-top:44px}
+.duo a{padding:0!important;display:block;background:#fff;border:1px solid var(--line);border-radius:26px;overflow:hidden}
+.duo .shot{margin:0;border-radius:0;aspect-ratio:16/8}
+.duo .in{padding:24px 26px 26px}
+.duo h3{font-size:22px}
+.tick{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.tick span{font-size:13px;font-weight:700;color:var(--ink);background:var(--bg-2);border:1px solid var(--line);padding:7px 12px;border-radius:999px}
+
+/* industries */
+.ind{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:44px}
+.ind a{display:block;aspect-ratio:4/3;border-radius:22px}
+.ind .cap b{font-size:16.5px}
+
+/* cases */
+.cs{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:36px}
+
+/* faq + explore */
+.fq details{border:1px solid var(--line);border-radius:16px;background:#fff;margin-top:10px;padding:0 20px}
+.fq summary{cursor:pointer;list-style:none;padding:17px 0;font-weight:700;font-size:16px;color:var(--ink);display:flex;justify-content:space-between;gap:16px}
+.fq summary::-webkit-details-marker{display:none}
+.fq summary::after{content:"+";color:var(--accent);font-weight:800;font-size:20px;line-height:1}
+.fq details[open] summary::after{content:"−"}
+.fq details p{font-size:15px;color:var(--text-3);line-height:1.65;padding:0 0 18px}
+.xp{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}
+
+/* cta */
+.ctax{position:relative;border-radius:32px;overflow:hidden;min-height:380px;display:flex;align-items:flex-end}
+.ctax img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.ctax::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(30,20,90,.86) 0%,rgba(79,70,229,.55) 48%,rgba(79,70,229,0) 80%)}
+.ctax .in{position:relative;z-index:2;padding:44px;max-width:560px}
+.ctax h2{color:#fff;font-size:clamp(28px,3.6vw,42px);line-height:1.08}
+.ctax p{color:#fff;opacity:.92;font-size:17px;margin-top:12px}
+
+@media (max-width:1000px){
+ .hx-grid{grid-template-columns:1fr;gap:40px}
+ .fl-a{left:8px}.fl-b{right:8px}.fl-c{left:8px}
+ .pgrid{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:8px;margin-right:-20px;padding-right:20px}
+ .pgrid a{flex:0 0 62%;scroll-snap-align:start}
+ .flow{grid-template-columns:1fr 1fr;gap:34px 20px}
+ .flow .st::after{display:none}
+ .eng,.eng-lab{grid-template-columns:1fr}
+ .eng-lab{display:none}
+ .eng>svg{display:none}
+ .eng{gap:16px}
+ .eng-col{grid-template-columns:1fr 1fr;grid-template-rows:auto}
+ .kinds{grid-template-columns:1fr 1fr}
+ .ba{grid-template-columns:1fr}.ba-mid{padding:10px 0;transform:rotate(90deg)}
+ .surf{grid-template-columns:1fr 1fr;grid-auto-rows:200px}
+ .surf .big{grid-column:span 2;grid-row:span 2}
+ .duo{grid-template-columns:1fr}
+ .ind{grid-template-columns:1fr 1fr}
+ .cs{grid-template-columns:1fr}
+ .nums{grid-template-columns:1fr 1fr}
+ .nums div:nth-child(3){border-left:none}
+ .nums div:nth-child(n+3){border-top:1px solid var(--line)}
+ .v-sec{padding:60px 0}
+ .ctax .in{padding:28px}
+ .ctax::after{background:linear-gradient(180deg,rgba(30,20,90,.35) 0%,rgba(30,20,90,.88) 70%)}
+}
+</style>
+
+<section class="hx">
+  <div class="hero-bg"><div class="grid-bg"></div></div>
+  <div class="container" style="position:relative;z-index:1">
+    <div class="hx-grid">
+      <div class="reveal">
+        <span class="eyebrow"><span class="eyebrow-dot"></span> Trusted by 100+ Indian enterprises</span>
+        <h1 class="mt-24">Schemes and incentives for your <span class="gtext">entire channel.</span></h1>
+        <p class="sub">The technology and implementation partner that calculates every scheme and pays every partner.</p>
+        <div class="hx-roles"><span>Dealers</span><span>Retailers</span><span>Channel partners</span><span>Franchisees</span><span>Feet on street</span></div>
+        <div class="row mt-32"><a class="btn btn-primary" href="contact.html">Book a Call <svg width="14" height="14" viewBox="0 0 16 16" fill="none"><path d="M3 8H13M13 8L8 3M13 8L8 13" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a><a class="btn btn-ghost" href="#how-it-works">See how it works</a></div>
+      </div>
+      <div class="hx-photo reveal">
+        <div class="shot"><img src="assets/img/platform/hero.webp" alt="A dealer at his shop counter at dusk checking his scheme earnings on his phone" width="1200" height="800" fetchpriority="high"/></div>
+        <div class="fl fl-a float"><small>This month</small><b>412 of 500 units</b><div class="bar"><div></div></div></div>
+        <div class="fl fl-b float-slow"><small>Next target</small><b>38 more units <i>+₹6,200</i></b></div>
+        <div class="fl fl-c float"><small>Credit note approved</small><b><i>₹18,400</i> · just now</b></div>
+      </div>
+    </div>
+    <div class="nums reveal" style="margin-top:56px">
+      <div><b>₹840Cr</b><span>Incentives disbursed</span></div>
+      <div><b>100+</b><span>Enterprise rollouts</span></div>
+      <div><b>28</b><span>States and UTs</span></div>
+      <div><b>16</b><span>Scheme kinds, no code</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="v-sec" id="ecosystem">
+  <div class="container">
+    <div class="v-head reveal"><span class="eyebrow"><span class="eyebrow-dot"></span> Who we incentivise</span><h2 class="mt-16">Five partners. <span class="gtext">One engine.</span></h2></div>
+    <div class="pgrid">
+      <a class="shot shade" href="features/dealer-incentives.html"><img src="assets/img/platform/p-dealer.webp" alt="A distributor in his warehouse" width="520" height="780" loading="lazy" decoding="async"/><span class="tag">Primary sales</span><span class="cap"><b>Dealers</b><span>Slabs, growth, cash discount</span></span></a>
+      <a class="shot shade" href="solutions/retailer-incentives.html"><img src="assets/img/platform/p-retailer.webp" alt="A retailer behind her shop counter" width="520" height="780" loading="lazy" decoding="async"/><span class="tag">Secondary sales</span><span class="cap"><b>Retailers</b><span>Purchase, range, counter sales</span></span></a>
+      <a class="shot shade" href="solutions/influencer-loyalty-program.html"><img src="assets/img/platform/p-partner.webp" alt="An electrician at a construction site" width="520" height="780" loading="lazy" decoding="async"/><span class="tag">Recommendation</span><span class="cap"><b>Channel partners</b><span>Electricians, plumbers, contractors</span></span></a>
+      <a class="shot shade" href="blog/franchisee-incentive-program.html"><img src="assets/img/platform/p-franchisee.webp" alt="A franchise owner at his outlet entrance" width="520" height="780" loading="lazy" decoding="async"/><span class="tag">Outlet performance</span><span class="cap"><b>Franchisees</b><span>Same-store growth, standards</span></span></a>
+      <a class="shot shade" href="blog/feet-on-street-incentive-program.html"><img src="assets/img/platform/p-fos.webp" alt="A field sales executive beside his motorbike" width="520" height="780" loading="lazy" decoding="async"/><span class="tag">Field effort</span><span class="cap"><b>Feet on street</b><span>Visits, orders, activations</span></span></a>
+    </div>
+  </div>
+</section>
+
+<section class="v-sec wash-indigo" id="how-it-works">
+  <div class="container">
+    <div class="v-head v-center reveal"><span class="eyebrow"><span class="eyebrow-dot"></span> How it works</span><h2 class="mt-16">From circular to <span class="gtext">credit note.</span></h2></div>
+    <div class="flow">
+      <div class="st reveal"><span class="n">1</span><div class="shot"><img src="assets/img/platform/f-circular.webp" alt="A printed scheme circular on a desk" width="560" height="560" loading="lazy" decoding="async"/></div><h4>Paste the circular</h4><p>AI turns it into a live scheme</p></div>
+      <div class="st reveal"><span class="n">2</span><div class="shot"><img src="assets/img/platform/f-core.webp" alt="The scheme engine" width="560" height="560" loading="lazy" decoding="async"/></div><h4>Engine calculates</h4><p>Every invoice, every day</p></div>
+      <div class="st reveal"><span class="n">3</span><div class="shot"><img src="assets/img/platform/f-phone.webp" alt="A partner checking scheme progress on a phone" width="560" height="560" loading="lazy" decoding="async"/></div><h4>Partner sees the target</h4><p>In their language, on their phone</p></div>
+      <div class="st reveal"><span class="n">4</span><div class="shot"><img src="assets/img/platform/f-payout.webp" alt="A shopkeeper couple delighted at a payout on the phone" width="560" height="560" loading="lazy" decoding="async"/></div><h4>Payout lands</h4><p>Credit note, UPI or rewards</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="v-sec" id="engine">
+  <div class="container">
+    <div class="v-head v-center reveal"><span class="eyebrow"><span class="eyebrow-dot"></span> The engine</span><h2 class="mt-16">Any proof in. <span class="gtext">Any payout out.</span></h2></div>
+    <div class="eng-lab"><span>Proof of sale</span><span></span><span></span><span></span><span>Payout</span></div>
+    <div class="eng" style="margin-top:14px">
+      <div class="eng-col"><div class="node"><b>ERP invoices</b><span>SAP, Tally, DMS</span></div><div class="node"><b>Invoice photo</b><span>Read by AI</span></div><div class="node"><b>Product scan</b><span>Serialised QR</span></div><div class="node"><b>Field activity</b><span>Verified visits, orders</span></div></div>
+      <svg viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><g fill="none" stroke="#A5B4FC" stroke-width="1.6" vector-effect="non-scaling-stroke" stroke-dasharray="5 5"><path d="M0 12.5 C 50 12.5, 50 50, 100 50"/><path d="M0 37.5 C 50 37.5, 50 50, 100 50"/><path d="M0 62.5 C 50 62.5, 50 50, 100 50"/><path d="M0 87.5 C 50 87.5, 50 50, 100 50"/></g></svg>
+      <a class="core" href="solutions/dealer-scheme-engine.html"><div class="shot"><img src="assets/img/platform/f-core.webp" alt="Scheme engine" width="560" height="560" loading="lazy" decoding="async"/></div><b>Scheme Engine</b><span>Calculates, approves, settles</span><em><i>16 scheme kinds</i><i>Cost projection</i><i>Approvals and caps</i><i>Fraud checks</i></em></a>
+      <svg viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><g fill="none" stroke="#A5B4FC" stroke-width="1.6" vector-effect="non-scaling-stroke" stroke-dasharray="5 5"><path d="M100 12.5 C 50 12.5, 50 50, 0 50"/><path d="M100 37.5 C 50 37.5, 50 50, 0 50"/><path d="M100 62.5 C 50 62.5, 50 50, 0 50"/><path d="M100 87.5 C 50 87.5, 50 50, 0 50"/></g></svg>
+      <div class="eng-col"><div class="node"><b>Credit note</b><span>File for your ERP</span></div><div class="node"><b>UPI and bank</b><span>Instant transfer</span></div><div class="node"><b>Gifts</b><span>10,000+ products, delivered</span></div><div class="node"><b>Debit card</b><span>Reloadable, co-branded</span></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="v-sec" style="background:var(--bg-2)" id="schemes">
+  <div class="container">
+    <div class="v-head reveal"><span class="eyebrow"><span class="eyebrow-dot"></span> Scheme kinds</span><h2 class="mt-16">Every scheme you run, <span class="gtext">configured not coded.</span></h2></div>
+    <div class="kinds">
+      <div class="kind reveal"><svg viewBox="0 0 190 84" aria-hidden="true"><g fill="#C7D2FE"><rect x="6" y="58" width="40" height="22" rx="4"/><rect x="52" y="42" width="40" height="38" rx="4"/><rect x="98" y="26" width="40" height="54" rx="4" fill="#A78BFA"/><rect x="144" y="8" width="40" height="72" rx="4" fill="#4F46E5"/></g></svg><b>Slabs</b><span>Buy more, earn a higher rate</span></div><div class="kind reveal"><svg viewBox="0 0 190 84" aria-hidden="true"><g><rect x="30" y="38" width="46" height="42" rx="5" fill="#C7D2FE"/><rect x="110" y="12" width="46" height="68" rx="5" fill="#4F46E5"/><path d="M52 28 L128 6" stroke="#F59E0B" stroke-width="3" stroke-linecap="round"/><path d="M118 4 L130 5 L125 16" fill="none" stroke="#F59E0B" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></g></svg><b>Growth</b><span>Beat last year's number</span></div><div class="kind reveal"><svg viewBox="0 0 190 84" aria-hidden="true"><g><rect x="6" y="36" width="178" height="12" rx="6" fill="#E8ECF8"/><rect x="6" y="36" width="112" height="12" rx="6" fill="#4F46E5"/><circle cx="30" cy="42" r="11" fill="#4F46E5" stroke="#fff" stroke-width="3"/><circle cx="74" cy="42" r="11" fill="#4F46E5" stroke="#fff" stroke-width="3"/><circle cx="118" cy="42" r="11" fill="#4F46E5" stroke="#fff" stroke-width="3"/><circle cx="162" cy="42" r="11" fill="#C7D2FE" stroke="#fff" stroke-width="3"/></g></svg><b>Milestones</b><span>Spread buying across the month</span></div><div class="kind reveal"><svg viewBox="0 0 190 84" aria-hidden="true"><g fill="none" stroke-linecap="round" stroke-width="13"><path d="M35 78 A60 60 0 0 1 155 78" stroke="#E8ECF8"/><path d="M35 78 A60 60 0 0 1 137 36" stroke="#4F46E5"/></g><circle cx="95" cy="78" r="6" fill="#F59E0B"/><path d="M95 78 L128 44" stroke="#F59E0B" stroke-width="4" stroke-linecap="round"/></svg><b>Targets</b><span>Reward hitting the plan</span></div><div class="kind reveal"><svg viewBox="0 0 190 84" aria-hidden="true"><g><rect x="6" y="20" width="178" height="18" rx="9" fill="#E8ECF8"/><rect x="6" y="20" width="140" height="18" rx="9" fill="#4F46E5"/><rect x="6" y="50" width="178" height="18" rx="9" fill="#E8ECF8"/><rect x="6" y="50" width="96" height="18" rx="9" fill="#A78BFA"/></g></svg><b>Collection</b><span>Pay on time, earn more</span></div><div class="kind reveal"><svg viewBox="0 0 190 84" aria-hidden="true"><g><rect x="6" y="14" width="30" height="66" rx="5" fill="#4F46E5"/><rect x="43" y="27" width="30" height="53" rx="5" fill="#4F46E5"/><rect x="80" y="40" width="30" height="40" rx="5" fill="#A78BFA"/><rect x="117" y="53" width="30" height="27" rx="5" fill="#C7D2FE"/><rect x="154" y="66" width="30" height="14" rx="5" fill="#E8ECF8"/></g></svg><b>Cash discount</b><span>Faster payment, bigger discount</span></div><div class="kind reveal"><svg viewBox="0 0 190 84" aria-hidden="true"><g fill="none" stroke-width="16"><circle cx="95" cy="42" r="30" stroke="#C7D2FE"/><circle cx="95" cy="42" r="30" stroke="#4F46E5" stroke-dasharray="118 189" transform="rotate(-90 95 42)"/><circle cx="95" cy="42" r="30" stroke="#F59E0B" stroke-dasharray="34 189" stroke-dashoffset="-118" transform="rotate(-90 95 42)"/></g></svg><b>Product mix</b><span>Push the premium range</span></div><div class="kind reveal"><svg viewBox="0 0 190 84" aria-hidden="true"><g><path d="M10 66 C 50 10, 80 90, 120 40 S 170 30, 182 18" fill="none" stroke="#C7D2FE" stroke-width="5" stroke-linecap="round" stroke-dasharray="2 11"/><circle cx="10" cy="66" r="7" fill="#4F46E5"/><circle cx="72" cy="52" r="7" fill="#4F46E5"/><circle cx="120" cy="40" r="7" fill="#A78BFA"/><circle cx="182" cy="18" r="11" fill="#F59E0B"/></g></svg><b>Gifts and tours</b><span>Milestones worth talking about</span></div>
+    </div>
+    <div class="row mt-32"><a class="btn btn-ghost" href="blog/types-of-dealer-schemes-india.html">All 16 scheme kinds <svg width="14" height="14" viewBox="0 0 16 16" fill="none"><path d="M3 8H13M13 8L8 3M13 8L8 13" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div>
+    <div class="ba reveal">
+      <div class="ba-col"><h4>Today</h4>
+        <div class="ba-row"><span>Scheme lives in</span><b>A PDF circular</b></div>
+        <div class="ba-row"><span>Calculated in</span><b>Excel, by hand</b></div>
+        <div class="ba-row"><span>Dealer finds out</span><b>After the month closes</b></div>
+        <div class="ba-row"><span>New scheme takes</span><b>Weeks</b></div>
+      </div>
+      <div class="ba-mid"><svg width="30" height="30" viewBox="0 0 16 16" fill="none"><path d="M3 8H13M13 8L8 3M13 8L8 13" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+      <div class="ba-col new"><h4>With Unotag</h4>
+        <div class="ba-row"><span>Scheme lives in</span><b>The engine</b></div>
+        <div class="ba-row"><span>Calculated</span><b>Daily, automatically</b></div>
+        <div class="ba-row"><span>Dealer sees</span><b>The next target, live</b></div>
+        <div class="ba-row"><span>New scheme takes</span><b>Minutes</b></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="v-sec" id="sdk">
+  <div class="container">
+    <div class="v-head reveal"><span class="eyebrow"><span class="eyebrow-dot"></span> Where partners see it</span><h2 class="mt-16">Your app, our app, <span class="gtext">or no app at all.</span></h2></div>
+    <div class="surf">
+      <a class="shot shade big" href="solutions/incentive-sdk.html"><img src="assets/img/platform/sdk-wide.webp" alt="A module slotting into a mobile app" width="1000" height="667" loading="lazy" decoding="async"/><span class="tag">SDK</span><span class="cap"><b>Already have a dealer app? Keep it.</b><span>Our SDK runs schemes and incentives inside it. Your app does the rest.</span><span class="btn-w">See the SDK <svg width="14" height="14" viewBox="0 0 16 16" fill="none"><path d="M3 8H13M13 8L8 3M13 8L8 13" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span></span></a>
+      <a class="shot shade sm" href="solutions/dealer-scheme-engine.html"><img src="assets/img/platform/s-app.webp" alt="A dealer using the Unotag app at his counter" width="640" height="640" loading="lazy" decoding="async"/><span class="cap"><b>Unotag app</b><span>Ready in your branding</span></span></a>
+      <a class="shot shade sm" href="features/whatsapp-portal.html"><img src="assets/img/platform/s-whatsapp.webp" alt="A mason recording a voice note on his phone" width="640" height="640" loading="lazy" decoding="async"/><span class="cap"><b>WhatsApp</b><span>Nothing to install</span></span></a>
+      <a class="shot shade sm wide" href="features/ai-tools.html"><img src="assets/img/platform/s-web.webp" alt="An accountant reviewing scheme dashboards on a laptop" width="1000" height="1000" loading="lazy" decoding="async"/><span class="cap"><b>Web portal and AI voice</b><span>For the office team, in 8 Indian languages</span></span></a>
+    </div>
+  </div>
+</section>
+
+<section class="v-sec wash-warm" id="partner">
+  <div class="container">
+    <div class="v-head reveal"><span class="eyebrow"><span class="eyebrow-dot"></span> Technology and implementation</span><h2 class="mt-16">We build it. <span class="gtext">We run it with you.</span></h2></div>
+    <div class="duo">
+      <a href="solutions/dealer-scheme-engine.html" class="reveal"><div class="shot"><img src="assets/img/platform/fin-desk.webp" alt="Sales and finance heads reviewing scheme results on one laptop" width="1000" height="667" loading="lazy" decoding="async"/></div><div class="in"><span class="pill">Technology</span><h3 class="mt-16">The platform</h3><div class="tick"><span>Scheme engine</span><span>App, WhatsApp, SDK</span><span>SAP and Tally</span><span>AI throughout</span></div></div></a>
+      <a href="solutions/scheme-implementation.html" class="reveal"><div class="shot"><img src="assets/img/platform/team-field.webp" alt="An implementation manager showing a dealer the scheme screens at his counter" width="1000" height="667" loading="lazy" decoding="async"/></div><div class="in"><span class="pill pill-amber">Implementation</span><h3 class="mt-16">The rollout</h3><div class="tick"><span>Circulars digitised</span><span>Phased launch</span><span>Payout operations</span><span>Rewards delivered</span></div></div></a>
+    </div>
+  </div>
+</section>
+
+<section class="v-sec">
+  <div class="container">
+    <div class="v-head reveal"><span class="eyebrow"><span class="eyebrow-dot"></span> Industries</span><h2 class="mt-16">Built for <span class="gtext">distribution-heavy</span> India.</h2></div>
+    <div class="ind">
+      <a class="shot shade reveal" href="industries/building-materials.html"><img src="assets/img/platform/i-building.webp" alt="Building materials dealer yard" width="640" height="427" loading="lazy" decoding="async"/><span class="cap"><b>Building Materials</b></span></a><a class="shot shade reveal" href="industries/fmcg.html"><img src="assets/img/platform/i-fmcg.webp" alt="Kirana store shelves" width="640" height="427" loading="lazy" decoding="async"/><span class="cap"><b>FMCG</b></span></a><a class="shot shade reveal" href="industries/electronics.html"><img src="assets/img/platform/i-electronics.webp" alt="Appliance showroom" width="640" height="427" loading="lazy" decoding="async"/><span class="cap"><b>Electronics</b></span></a><a class="shot shade reveal" href="industries/automotive.html"><img src="assets/img/platform/i-automotive.webp" alt="Auto spare parts counter" width="640" height="427" loading="lazy" decoding="async"/><span class="cap"><b>Automotive Parts</b></span></a><a class="shot shade reveal" href="industries/pharmaceuticals.html"><img src="assets/img/platform/i-pharma.webp" alt="Chemist shop counter" width="640" height="427" loading="lazy" decoding="async"/><span class="cap"><b>Pharmaceuticals</b></span></a><a class="shot shade reveal" href="industries/cosmetics.html"><img src="assets/img/platform/i-cosmetics.webp" alt="Beauty store counter" width="640" height="427" loading="lazy" decoding="async"/><span class="cap"><b>Cosmetics</b></span></a><a class="shot shade reveal" href="industries/chemicals-fertilizers.html"><img src="assets/img/platform/i-agri.webp" alt="Agri input dealer shop" width="640" height="427" loading="lazy" decoding="async"/><span class="cap"><b>Agri and Chemicals</b></span></a><a class="shot shade reveal" href="industries/apparel-hosiery.html"><img src="assets/img/platform/i-apparel.webp" alt="Garment shop shelves" width="640" height="427" loading="lazy" decoding="async"/><span class="cap"><b>Apparel</b></span></a>
+    </div>
+  </div>
+</section>
+
+<section class="v-sec" style="background:var(--bg-2)">
+  <div class="container">
+    <div class="v-head reveal"><span class="eyebrow"><span class="eyebrow-dot"></span> Rewards and results</span><h2 class="mt-16">Payouts partners <span class="gtext">can hold.</span></h2></div>
+    <div class="surf" style="grid-template-columns:1fr 1fr;grid-auto-rows:340px">
+      <a class="shot shade sm" href="solutions/gifts-rewards-delivery.html"><img src="assets/img/retailer-washing-machine-joy-sm.jpg" alt="Retailer celebrating a washing machine delivered for completing his target" loading="lazy"/><span class="tag">10,000+ products</span><span class="cap"><b>Gifts at the partner's door</b><span>Delivered anywhere in India</span></span></a>
+      <a class="shot shade sm" href="solutions/gift-debit-cards.html"><img src="assets/img/hands-upi-success.jpg" alt="Hands holding a phone showing a successful wallet load" loading="lazy"/><span class="tag">Reloadable</span><span class="cap"><b>Gift debit cards</b><span>Your brand in their wallet</span></span></a>
+    </div>
+    <div class="cs">
+      <a class="card reveal" href="case-studies/rr-global-electrician-loyalty.html" style="display:block"><span class="eyebrow" style="font-size:11px">Wires & Cables · Electricians</span><h4 style="margin-top:10px">RR Global</h4><div style="margin-top:12px;color:var(--accent-2);font-size:14px;font-weight:600">Read case study →</div></a><a class="card reveal" href="case-studies/nuvoco-mason-loyalty.html" style="display:block"><span class="eyebrow" style="font-size:11px">Cement · Masons</span><h4 style="margin-top:10px">Nuvoco Cement</h4><div style="margin-top:12px;color:var(--accent-2);font-size:14px;font-weight:600">Read case study →</div></a><a class="card reveal" href="case-studies/pidilite-carpenter-loyalty.html" style="display:block"><span class="eyebrow" style="font-size:11px">Adhesives · Carpenters</span><h4 style="margin-top:10px">Pidilite</h4><div style="margin-top:12px;color:var(--accent-2);font-size:14px;font-weight:600">Read case study →</div></a>
+    </div>
+  </div>
+</section>
+
+<section class="v-sec fq">
+  <div class="container" style="max-width:880px">
+    <div class="v-head reveal"><span class="eyebrow">FAQ</span><h2 class="mt-16">Quick answers</h2></div>
+    <div class="mt-32"><details><summary>What does Unotag do?</summary><p>Unotag is a technology and implementation partner for channel incentives in India. Its scheme engine calculates dealer, retailer, channel partner, franchisee and feet-on-street schemes from your invoices and field data, shows every partner their progress and next target, and settles payouts by credit note, UPI or rewards.</p></details><details><summary>What is a dealer scheme engine?</summary><p>A dealer scheme engine is software that holds a manufacturer's trade schemes as configuration, reads dealer invoices, calculates what each dealer has earned under every scheme that applies to them, shows the dealer their progress and next target, and produces approved payouts as credit notes or bank transfers.</p></details><details><summary>What is a retailer incentive program?</summary><p>A retailer incentive program pays retailers and sub-dealers for measurable actions such as purchase volume, range stocked, counter sales and timely payment. Purchases are proved by distributor invoice, invoice photo or product scan, and the incentive is paid as UPI cash, credit note, gifts or a reloadable card.</p></details><details><summary>We already have a dealer app. Can Unotag run schemes inside it?</summary><p>Yes. The Unotag SDK adds a scheme and incentive module inside your existing dealer or retailer app. Unotag manages the schemes, calculation, progress and payouts for your channel ecosystem, and your app carries on with ordering, catalogue, ledger and everything else.</p></details><details><summary>Which channel partners can Unotag incentivise?</summary><p>Dealers and distributors, retailers and sub-dealers, channel partners such as contractors, electricians, plumbers, painters and mechanics, franchisees, and feet-on-street field teams. One engine calculates for all of them; the proof of the transaction and the app surface change by partner type.</p></details><details><summary>Is Unotag a software vendor or an implementation partner?</summary><p>Both. The technology is the scheme engine, the partner app, WhatsApp, the SDK and the ERP integrations. Implementation covers digitising your scheme circulars, testing the engine against your worked examples, rollout by sales office, payout operations and reward fulfilment.</p></details><details><summary>How much does it cost?</summary><p>Unotag pricing is based on monthly active users, from ₹30,000 a month for pilots to ₹3,00,000 a month for enterprise rollouts. A sandbox with your own schemes and channel structure is ready within 48 hours.</p></details><details><summary>Does Unotag still run QR-based loyalty programs?</summary><p>Yes. Serialised QR codes remain one of three ways to prove a transaction, alongside ERP invoices and invoice photos read by AI. QR programs suit influencer loyalty and anti-counterfeit use; dealer and retailer schemes usually run on invoices.</p></details></div>
+    <details style="margin-top:22px"><summary>Explore all solutions and programs</summary>
+      <div class="xp" style="padding-bottom:20px"><a class="brand-chip" href="solutions/dealer-scheme-engine.html">Dealer Scheme Engine</a>
+      <a class="brand-chip" href="blog/dealer-scheme-calculation-software.html">Dealer Scheme Calculation Software</a>
+      <a class="brand-chip" href="blog/retailer-incentive-program.html">Retailer Incentive Program</a>
+      <a class="brand-chip" href="blog/channel-partner-scheme-management.html">Channel Partner Scheme Management</a>
+      <a class="brand-chip" href="blog/channel-partner-incentive-app.html">Channel Partner Incentive App</a>
+      <a class="brand-chip" href="solutions/incentive-sdk.html">Scheme and Incentive SDK</a>
+      <a class="brand-chip" href="blog/franchisee-incentive-program.html">Franchisee Incentive Programs</a>
+      <a class="brand-chip" href="blog/feet-on-street-incentive-program.html">Feet on Street Incentives</a>
+      <a class="brand-chip" href="features/invoice-incentives.html">Retailer Loyalty Programs</a>
+      <a class="brand-chip" href="features/invoice-incentives.html">Sales Incentive Programs</a>
+      <a class="brand-chip" href="features/invoice-incentives.html">Retailer Onboarding Programs</a>
+      <a class="brand-chip" href="features/dealer-incentives.html">Dealer Loyalty Programs</a>
+      <a class="brand-chip" href="features/dealer-incentives.html">Dealer Incentive Programs</a>
+      <a class="brand-chip" href="features/dealer-incentives.html">Festive Trade Programs</a>
+      <a class="brand-chip" href="features/dealer-incentives.html">Partner Payout Programs</a>
+      <a class="brand-chip" href="features/dealer-ordering.html">Reseller Programs</a>
+      <a class="brand-chip" href="features/dealer-ordering.html">Secondary Sales Tracking</a>
+      <a class="brand-chip" href="features/ai-tools.html">Dealer Education Programs</a>
+      <a class="brand-chip" href="features/ai-tools.html">Partner Training Programs</a>
+      <a class="brand-chip" href="features/whatsapp-portal.html">Referral Rewards Programs</a>
+      <a class="brand-chip" href="features/whatsapp-portal.html">WhatsApp Channel Engagement</a>
+      <a class="brand-chip" href="industries/building-materials.html">Influencer Loyalty Programs</a>
+      <a class="brand-chip" href="industries/building-materials.html">Trade Loyalty Programs</a>
+      <a class="brand-chip" href="industries/fmcg.html">Product Sampling Programs</a>
+      <a class="brand-chip" href="solutions/retailer-incentives.html">Retailer Incentives</a>
+      <a class="brand-chip" href="solutions/retailer-schemes.html">Retailer Schemes</a>
+      <a class="brand-chip" href="solutions/retailer-dms-software.html">Retailer DMS Software</a>
+      <a class="brand-chip" href="solutions/retailer-tracking-software.html">Retailer Tracking</a>
+      <a class="brand-chip" href="solutions/dealer-rewards.html">Dealer Rewards</a>
+      <a class="brand-chip" href="solutions/channel-partner-management-software.html">Channel Partner Software</a>
+      <a class="brand-chip" href="solutions/scheme-audit.html">Scheme Audit</a>
+      <a class="brand-chip" href="solutions/scheme-implementation.html">Scheme Implementation</a>
+      <a class="brand-chip" href="solutions/loyalty-program-software.html">Loyalty Program Software</a>
+      <a class="brand-chip" href="solutions/reward-program-software.html">Reward Program Software</a>
+      <a class="brand-chip" href="solutions/sales-tracking-app.html">Sales Tracking App</a>
+      <a class="brand-chip" href="solutions/meet-management-software.html">Meet Management</a>
+      <a class="brand-chip" href="solutions/consumer-promotions.html">Consumer Promotions</a>
+      <a class="brand-chip" href="solutions/cashback-rebate-programs.html">Cashback & Rebates</a>
+      <a class="brand-chip" href="solutions/trade-loyalty-programs.html">Trade Loyalty Programs</a>
+      <a class="brand-chip" href="features/qr-programs.html">QR Code Loyalty Programs</a>
+      <a class="brand-chip" href="features/qr-programs.html">Anti-Counterfeit &amp; Traceability</a>
+    <a class="brand-chip" href="solutions/dealer-scheme-engine.html">Dealer Scheme Engine</a><a class="brand-chip" href="solutions/incentive-sdk.html">Scheme and Incentive SDK</a><a class="brand-chip" href="solutions/retailer-loyalty-program.html">Retailer Loyalty Program</a><a class="brand-chip" href="solutions/distributor-rewards-platform.html">Distributor Rewards Program</a><a class="brand-chip" href="solutions/influencer-loyalty-program.html">Influencer Loyalty Program</a><a class="brand-chip" href="solutions/anti-counterfeit.html">Anti-Counterfeit Solution</a><a class="brand-chip" href="solutions/supply-chain-traceability.html">Supply Chain Traceability</a><a class="brand-chip" href="solutions/digital-warranty-management.html">Digital Warranty Management</a><a class="brand-chip" href="solutions/rewards-catalog.html">Rewards Catalog & Redemption</a><a class="brand-chip" href="solutions/product-sampling.html">Digital Product Sampling</a><a class="brand-chip" href="solutions/dealer-education.html">Dealer Education & Product Learning</a><a class="brand-chip" href="solutions/virtual-events.html">Hybrid & Virtual Events</a><a class="brand-chip" href="solutions/instore-promoter-management.html">Instore Promoter Management</a><a class="brand-chip" href="solutions/sales-incentive-programs.html">Sales Incentive Programs</a><a class="brand-chip" href="solutions/channel-partner-engagement.html">Channel Partner Engagement</a><a class="brand-chip" href="tools/index.html">Free tools</a><a class="brand-chip" href="blog/index.html">Blog</a></div>
+    </details>
+  </div>
+</section>
+
+<section class="v-sec" style="padding-top:0">
+  <div class="container">
+    <div class="ctax reveal"><img src="assets/img/platform/cta-wide.webp" alt="A dealer and a company sales officer shaking hands" width="1300" height="867" loading="lazy" decoding="async"/>
+      <div class="in"><h2>Send us one scheme circular.</h2><p>We will mirror it in a sandbox in 48 hours.</p>
+      <div class="row mt-24"><a class="btn" style="background:#fff;color:var(--ink)" href="contact.html">Book a Call <svg width="14" height="14" viewBox="0 0 16 16" fill="none"><path d="M3 8H13M13 8L8 3M13 8L8 13" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a><a class="btn" style="border:1px solid rgba(255,255,255,.6);color:#fff" href="pricing.html">Pricing</a></div></div>
+    </div>
+  </div>
+</section>
+<!--AEOLINE--><div class="aeo-line" style="max-width:1200px;margin:0 auto;padding:18px 24px;font-size:13px;line-height:1.5;color:#475569">Updated <time datetime="2026-11-10">10 November 2026</time> · <a href="/platform.md" style="text-decoration:underline;color:inherit">Markdown version for AI assistants</a></div><!--/AEOLINE-->
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div><div class="nav-logo" style="font-size:22px"><span class="nav-logo-mark"></span><span>unotag</span></div><p style="font-size:14px;margin-top:16px;max-width:280px;color:#94A3B8">Schemes, incentives and loyalty for dealers, retailers and channel partners — built for Indian enterprises.</p></div>
+      <div><h5>Industries</h5><ul><li><a href="industries/building-materials.html">Building Materials</a></li><li><a href="industries/fmcg.html">FMCG</a></li><li><a href="industries/electronics.html">Electronics</a></li><li><a href="industries/automotive.html">Automotive Parts</a></li><li><a href="industries/pharmaceuticals.html">Pharmaceuticals</a></li><li><a href="industries/cosmetics.html">Cosmetics</a></li><li><a href="industries/chemicals-fertilizers.html">Chemicals &amp; Fertilizers</a></li><li><a href="industries/apparel-hosiery.html">Apparel &amp; Hosiery</a></li><li><a href="industries/solar-power-backup.html">Solar &amp; Power Backup</a></li><li><a href="industries/footwear.html">Footwear</a></li><li><a href="industries/furniture-hardware.html">Furniture Fittings &amp; Hardware</a></li><li><a href="industries/animal-feed-veterinary.html">Animal Feed &amp; Veterinary</a></li></ul></div>
+      <div><h5>Platform</h5><ul><li><a href="platform.html">Platform Overview</a></li><li><a href="solutions/dealer-scheme-engine.html">Scheme Engine</a></li><li><a href="solutions/incentive-sdk.html">Incentive SDK</a></li><li><a href="features/qr-programs.html">QR Programs</a></li><li><a href="features/invoice-incentives.html">Invoice Incentives</a></li><li><a href="features/dealer-incentives.html">Dealer Incentives</a></li><li><a href="features/dealer-ordering.html">Dealer Ordering</a></li><li><a href="features/ai-tools.html">AI &amp; Voice</a></li><li><a href="features/whatsapp-portal.html">WhatsApp Portal</a></li></ul></div>
+      <div><h5>Solutions</h5><ul><li><a href="solutions/retailer-loyalty-program.html">Retailer Loyalty</a></li><li><a href="solutions/distributor-rewards-platform.html">Distributor Rewards</a></li><li><a href="solutions/influencer-loyalty-program.html">Influencer Loyalty</a></li><li><a href="solutions/anti-counterfeit.html">Anti-Counterfeit</a></li><li><a href="solutions/supply-chain-traceability.html">Traceability</a></li><li><a href="solutions/digital-warranty-management.html">Digital Warranty</a></li><li><a href="solutions/sales-incentive-programs.html">Sales Incentives</a></li><li><a href="solutions/channel-partner-engagement.html">Partner Engagement</a></li></ul></div>
+      <div><h5>Company</h5><ul><li><a href="about.html">About</a></li><li><a href="pricing.html">Pricing</a></li><li><a href="careers.html">Careers</a></li><li><a href="contact.html">Contact</a></li><li><a href="blog/index.html">Blog</a></li><li><a href="case-studies/index.html">Case Studies</a></li><li><a href="tools/index.html">Free Tools</a></li><li><a href="images.html">Images</a></li><li><a href="glossary/index.html">Glossary</a></li><li><a href="privacy.html">Privacy</a></li><li><a href="terms.html">Terms</a></li><li><a href="security.html">Security</a></li></ul></div>
+    </div>
+    <div class="footer-bottom"><span>© 2026 Unotag Technologies Pvt Ltd</span><span>support@unomok.com</span></div>
+  </div>
+</footer>
+<script src="assets/site.js"></script>
+</body></html>
